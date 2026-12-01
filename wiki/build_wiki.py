@@ -675,7 +675,7 @@ def view_index(specs: list[dict], anchor: dict | None) -> str:
         f'<p class="issues">Site issue: <a href="{issue}">Add issue</a> · '
         f'<a href="{update}">Update issue</a></p>'
         f'<p class="meta"><a href="/system/sitemap.json">system/sitemap.json</a> · '
-        f'<a href="/anchors/">anchors.json</a> · <a href="/">Interactive reader</a></p>'
+        f'<a href="/anchors/">Anchor proof</a> · <a href="/">Interactive reader</a></p>'
     )
     return static_shell(
         "All Pages",
