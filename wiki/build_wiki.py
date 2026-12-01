@@ -360,6 +360,17 @@ def render_story(page: dict, title_to_slug: dict[str, str]) -> str:
     return "\n".join(out)
 
 
+def page_links(page: dict, title_to_slug: dict[str, str]) -> dict[str, str]:
+    """fedWiki's sitemap `links`: linked slug -> the item id carrying the link."""
+    links: dict[str, str] = {}
+    for item in page["story"]:
+        for match in re.finditer(r"\[\[([^\]]+)\]\]", item.get("text", "")):
+            slug = title_to_slug.get(match.group(1))
+            if slug:
+                links.setdefault(slug, item["id"])
+    return links
+
+
 STATIC_CSS = """
 :root {
   color-scheme: light dark;
@@ -636,7 +647,7 @@ def main() -> None:
     if len({p["slug"] for p in built}) != len(built):
         raise SystemExit("duplicate slug")
 
-    sitemap = []
+    sitemap, catalog = [], []
     for p in sorted(built, key=lambda x: x["order"]):
         page = p["page"]
         raw = json.dumps(page, indent=2, ensure_ascii=False) + "\n"
@@ -656,6 +667,15 @@ def main() -> None:
                 "title": page["title"],
                 "date": page["journal"][-1]["date"],
                 "synopsis": p["synopsis"],
+                "links": page_links(page, title_to_slug),
+            }
+        )
+        catalog.append(
+            {
+                "slug": p["slug"],
+                "title": page["title"],
+                "date": page["journal"][-1]["date"],
+                "synopsis": p["synopsis"],
                 "group": p["group"],
                 "order": p["order"],
             }
@@ -670,7 +690,7 @@ def main() -> None:
     )
 
     groups: list[dict] = []
-    for entry in sitemap:
+    for entry in catalog:
         if not groups or groups[-1]["title"] != entry["group"]:
             groups.append({"title": entry["group"], "slugs": []})
         groups[-1]["slugs"].append(entry["slug"])
@@ -678,7 +698,7 @@ def main() -> None:
         json.dumps({"groups": groups}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
     (ROOT / "wiki" / "index.json").write_text(
-        json.dumps(sitemap, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+        json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
     print(f"built {len(built)} pages; {len(sitemap)} sitemap entries")
 

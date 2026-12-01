@@ -4,207 +4,326 @@
     "title": "Welcome Visitors",
     "date": 1796083205000,
     "synopsis": "Jim Whitescarver's federated wiki: My Story, current work and the QLF origin story.",
-    "group": "Start",
-    "order": 0
+    "links": {
+      "my-story": "6483be3c2370ce32",
+      "current-work": "6483be3c2370ce32",
+      "origin-story": "6483be3c2370ce32"
+    }
   },
   {
     "slug": "my-story",
     "title": "My Story",
     "date": 1796169603000,
     "synopsis": "The personal route from the knee lessons to QuantumOS, in twelve sections.",
-    "group": "My Story",
-    "order": 100
+    "links": {
+      "the-knee-lessons": "b798815ee9fcc8fa",
+      "school-days-and-the-family-business": "b798815ee9fcc8fa",
+      "widener-college": "b798815ee9fcc8fa",
+      "marriage-and-the-next-chapter": "b798815ee9fcc8fa",
+      "njit-eies-murray-turoff--roxanne-hiltz": "b798815ee9fcc8fa",
+      "ultimate-reality-conference": "b798815ee9fcc8fa",
+      "consulting-shannon-labs-and-the-patent": "b798815ee9fcc8fa",
+      "att-shannon-research-labs": "b798815ee9fcc8fa",
+      "retirement--and-the-real-work-begins": "b798815ee9fcc8fa",
+      "rho-calculus-and-rchain": "b798815ee9fcc8fa",
+      "today": "b798815ee9fcc8fa",
+      "the-dream-running": "b798815ee9fcc8fa",
+      "current-work": "b798815ee9fcc8fa",
+      "origin-story": "b798815ee9fcc8fa",
+      "welcome-visitors": "b798815ee9fcc8fa"
+    }
   },
   {
     "slug": "the-knee-lessons",
     "title": "The Knee Lessons",
     "date": 1796169605000,
     "synopsis": "I learned quantum physics and general relativity on my father’s knee.",
-    "group": "My Story",
-    "order": 101
+    "links": {
+      "my-story": "58e795903d6a3498",
+      "school-days-and-the-family-business": "58e795903d6a3498",
+      "welcome-visitors": "58e795903d6a3498"
+    }
   },
   {
     "slug": "school-days-and-the-family-business",
     "title": "School Days and the Family Business",
     "date": 1796169664000,
     "synopsis": "I didn’t excel in mathematics until 8th grade.",
-    "group": "My Story",
-    "order": 102
+    "links": {
+      "the-knee-lessons": "42084ba1c011507b",
+      "my-story": "42084ba1c011507b",
+      "widener-college": "42084ba1c011507b",
+      "welcome-visitors": "42084ba1c011507b"
+    }
   },
   {
     "slug": "widener-college",
     "title": "Widener College",
     "date": 1796169723000,
     "synopsis": "After high school I headed to Widener College (now Widener University).",
-    "group": "My Story",
-    "order": 103
+    "links": {
+      "school-days-and-the-family-business": "5b36029fede5f9cd",
+      "my-story": "5b36029fede5f9cd",
+      "marriage-and-the-next-chapter": "5b36029fede5f9cd",
+      "welcome-visitors": "5b36029fede5f9cd"
+    }
   },
   {
     "slug": "marriage-and-the-next-chapter",
     "title": "Marriage and the Next Chapter",
     "date": 1796169783000,
     "synopsis": "After a year I bicycled home through Wyoming and Nebraska, then hitched back and stopped at Widener, where I met the woman who would become my wife.",
-    "group": "My Story",
-    "order": 104
+    "links": {
+      "widener-college": "76a3e445c228059b",
+      "my-story": "76a3e445c228059b",
+      "njit-eies-murray-turoff--roxanne-hiltz": "76a3e445c228059b",
+      "welcome-visitors": "76a3e445c228059b"
+    }
   },
   {
     "slug": "njit-eies-murray-turoff--roxanne-hiltz",
     "title": "NJIT, EIES, Murray Turoff & Roxanne Hiltz",
     "date": 1796169851000,
     "synopsis": "Then came NJIT — New Jersey Institute of Technology.",
-    "group": "My Story",
-    "order": 105
+    "links": {
+      "marriage-and-the-next-chapter": "f7a607d91a569068",
+      "my-story": "f7a607d91a569068",
+      "ultimate-reality-conference": "f7a607d91a569068",
+      "welcome-visitors": "f7a607d91a569068"
+    }
   },
   {
     "slug": "ultimate-reality-conference",
     "title": "Ultimate Reality conference",
     "date": 1796169904000,
     "synopsis": "I attended the Science and Ultimate Reality conference held in March 2002 at Princeton University to honor John Archibald Wheeler's 90th birthday.",
-    "group": "My Story",
-    "order": 106
+    "links": {
+      "njit-eies-murray-turoff--roxanne-hiltz": "8174a23d7c7697da",
+      "my-story": "8174a23d7c7697da",
+      "consulting-shannon-labs-and-the-patent": "8174a23d7c7697da",
+      "welcome-visitors": "8174a23d7c7697da"
+    }
   },
   {
     "slug": "consulting-shannon-labs-and-the-patent",
     "title": "Consulting, Shannon Labs, and the Patent",
     "date": 1796169962000,
     "synopsis": "After NJIT I went into consulting with NJIT cohorts.",
-    "group": "My Story",
-    "order": 107
+    "links": {
+      "ultimate-reality-conference": "a27c59f323dfe0ec",
+      "my-story": "a27c59f323dfe0ec",
+      "att-shannon-research-labs": "a27c59f323dfe0ec",
+      "welcome-visitors": "a27c59f323dfe0ec"
+    }
   },
   {
     "slug": "att-shannon-research-labs",
     "title": "AT&T Shannon Research Labs",
     "date": 1796170022000,
     "synopsis": "One of the highlights was my time at AT&T Shannon Research Labs.",
-    "group": "My Story",
-    "order": 108
+    "links": {
+      "consulting-shannon-labs-and-the-patent": "edf92ad92b26f3db",
+      "my-story": "edf92ad92b26f3db",
+      "retirement--and-the-real-work-begins": "edf92ad92b26f3db",
+      "welcome-visitors": "edf92ad92b26f3db"
+    }
   },
   {
     "slug": "retirement--and-the-real-work-begins",
     "title": "Retirement — and the Real Work Begins",
     "date": 1796170083000,
     "synopsis": "When I retired, I was done.",
-    "group": "My Story",
-    "order": 109
+    "links": {
+      "att-shannon-research-labs": "5822ced3ab8b57a2",
+      "my-story": "5822ced3ab8b57a2",
+      "rho-calculus-and-rchain": "5822ced3ab8b57a2",
+      "welcome-visitors": "5822ced3ab8b57a2"
+    }
   },
   {
     "slug": "rho-calculus-and-rchain",
     "title": "Rho calculus and RChain",
     "date": 1796170142000,
     "synopsis": "I was always seeking a better communication language both for human communication and modeling of quantum communication.",
-    "group": "My Story",
-    "order": 110
+    "links": {
+      "retirement--and-the-real-work-begins": "6061a35bcc86429e",
+      "my-story": "6061a35bcc86429e",
+      "today": "6061a35bcc86429e",
+      "welcome-visitors": "6061a35bcc86429e"
+    }
   },
   {
     "slug": "today",
     "title": "Today",
     "date": 1796170204000,
     "synopsis": "With no more dayjob distractions, I sat down and started writing profusely, and then the code, the proofs, and the documents that became the Quantum Logical Framework.",
-    "group": "My Story",
-    "order": 111
+    "links": {
+      "rho-calculus-and-rchain": "cb43ebedd43415cd",
+      "my-story": "cb43ebedd43415cd",
+      "the-dream-running": "cb43ebedd43415cd",
+      "welcome-visitors": "cb43ebedd43415cd"
+    }
   },
   {
     "slug": "the-dream-running",
     "title": "The dream, running",
     "date": 1796170267000,
     "synopsis": "I have to add this in June 2026, because the other half of my life just came back from the dead.",
-    "group": "My Story",
-    "order": 112
+    "links": {
+      "today": "aea2ce81ca43e363",
+      "my-story": "aea2ce81ca43e363",
+      "welcome-visitors": "aea2ce81ca43e363"
+    }
   },
   {
     "slug": "current-work",
     "title": "Current Work",
     "date": 1796256002000,
     "synopsis": "The projects running now: QLF, QuantumOS, RhoGov, rholo and collective intelligence.",
-    "group": "Current Work",
-    "order": 200
+    "links": {
+      "quantum-logical-framework": "6063846a8e7a0161",
+      "quantumos": "6063846a8e7a0161",
+      "rhogov": "6063846a8e7a0161",
+      "rholo": "6063846a8e7a0161",
+      "collective-intelligence": "6063846a8e7a0161",
+      "my-story": "6063846a8e7a0161",
+      "welcome-visitors": "6063846a8e7a0161"
+    }
   },
   {
     "slug": "quantum-logical-framework",
     "title": "Quantum Logical Framework",
     "date": 1796256065000,
     "synopsis": "One conjecture, ZFA, and the closure-first account of space, time, matter and gravity.",
-    "group": "Current Work",
-    "order": 201
+    "links": {
+      "origin-story": "f20d3aee8ecd660c",
+      "my-story": "f20d3aee8ecd660c",
+      "current-work": "35246bbb89747f9d",
+      "welcome-visitors": "35246bbb89747f9d"
+    }
   },
   {
     "slug": "quantumos",
     "title": "QuantumOS",
     "date": 1796256185000,
     "synopsis": "Serverless peer-to-peer rooms where people and AI agents share a ZFA process space.",
-    "group": "Current Work",
-    "order": 203
+    "links": {
+      "current-work": "7de74dbb1285cba0",
+      "welcome-visitors": "7de74dbb1285cba0"
+    }
   },
   {
     "slug": "rhogov",
     "title": "RhoGov",
     "date": 1796256305000,
     "synopsis": "Groups, liquid democracy, trust and councils over rholo's governance contracts.",
-    "group": "Current Work",
-    "order": 205
+    "links": {
+      "current-work": "9a0ac73bec7cfa16",
+      "welcome-visitors": "9a0ac73bec7cfa16"
+    }
   },
   {
     "slug": "rholo",
     "title": "rholo",
     "date": 1796256425000,
     "synopsis": "The RChain/Rho-calculus node in Rust behind the playground, testnet and history chains.",
-    "group": "Current Work",
-    "order": 207
+    "links": {
+      "current-work": "879cb07635c9ffd3",
+      "welcome-visitors": "879cb07635c9ffd3"
+    }
   },
   {
     "slug": "collective-intelligence",
     "title": "Collective Intelligence",
     "date": 1796256545000,
     "synopsis": "From EIES to QuantumOS: keeping plurality, trust and judgment in a group that thinks together.",
-    "group": "Current Work",
-    "order": 209
+    "links": {
+      "my-story": "364e67dee333efe8",
+      "current-work": "364e67dee333efe8",
+      "welcome-visitors": "21b6bc8b096c4247"
+    }
   },
   {
     "slug": "origin-story",
     "title": "Origin Story",
     "date": 1796342645000,
     "synopsis": "The proof-status path from the three rules to local time, the Planck scale and gravity.",
-    "group": "Origin Story",
-    "order": 300
+    "links": {
+      "my-dads-physics": "a3a2c86b2c07c96d",
+      "the-ladder-of-principles": "41ef510e335397a7",
+      "kitada-local-time-and-electrodynamic-closure": "3d6c05a3886620da",
+      "why-space-is-not-a-planck-lattice": "3d6c05a3886620da",
+      "from-quantum-logic-to-collective-intelligence": "3d6c05a3886620da",
+      "welcome-visitors": "516abc1734d0f1c1",
+      "my-story": "516abc1734d0f1c1",
+      "current-work": "516abc1734d0f1c1"
+    }
   },
   {
     "slug": "from-quantum-logic-to-collective-intelligence",
     "title": "From Quantum Logic to Collective Intelligence",
     "date": 1796342404000,
     "synopsis": "The pattern that gives nature no central clock also lets people and AI agents coordinate without central servers.",
-    "group": "Origin Story",
-    "order": 301
+    "links": {
+      "my-dads-physics": "a4bbc9f92eb35979",
+      "the-ladder-of-principles": "a4bbc9f92eb35979",
+      "welcome-visitors": "bbaf559f4cccded3",
+      "my-story": "3ccd20ab8b82bff9",
+      "current-work": "3ccd20ab8b82bff9"
+    }
   },
   {
     "slug": "kitada-local-time-and-electrodynamic-closure",
     "title": "Kitada Local Time and Electrodynamic Closure",
     "date": 1796342465000,
     "synopsis": "Steps 2 and 3 of The Ladder of Principles: how separate rhythms become one shared, measurable world without a background clock.",
-    "group": "Origin Story",
-    "order": 302
+    "links": {
+      "the-ladder-of-principles": "d092a42e8c6477dd",
+      "my-dads-physics": "903962013b668ec2",
+      "why-space-is-not-a-planck-lattice": "d3b3f607456a6f7d",
+      "welcome-visitors": "d3aac7f813971fcb",
+      "my-story": "d3aac7f813971fcb",
+      "current-work": "d3aac7f813971fcb"
+    }
   },
   {
     "slug": "my-dads-physics",
     "title": "My Dad's Physics",
     "date": 1796342526000,
     "synopsis": "When I was a child, my dad taught me three rules about how the physical world works:",
-    "group": "Origin Story",
-    "order": 303
+    "links": {
+      "kitada-local-time-and-electrodynamic-closure": "0a8da5a7f502838d",
+      "the-ladder-of-principles": "3774ca3b0d842338",
+      "welcome-visitors": "27e79bb29c32bbba",
+      "my-story": "27e79bb29c32bbba",
+      "current-work": "27e79bb29c32bbba"
+    }
   },
   {
     "slug": "the-ladder-of-principles",
     "title": "The Ladder of Principles",
     "date": 1796342589000,
     "synopsis": "Seven steps from My Dad's Physics to QLF's results on spacetime, with no continuum or Planck grid smuggled in.",
-    "group": "Origin Story",
-    "order": 304
+    "links": {
+      "my-dads-physics": "43c39219e64aa7a5",
+      "kitada-local-time-and-electrodynamic-closure": "960cf99e8b262ee8",
+      "why-space-is-not-a-planck-lattice": "489e0ea5dcbc9908",
+      "welcome-visitors": "2e344703c954a295",
+      "my-story": "2e344703c954a295",
+      "current-work": "2e344703c954a295"
+    }
   },
   {
     "slug": "why-space-is-not-a-planck-lattice",
     "title": "Why Space Is Not a Planck Lattice",
     "date": 1796342707000,
     "synopsis": "A common assumption is that because action comes in quanta of ħ, space must be tiled with Plancklength cells (ℓP ≈ 1.6 × 10⁻³⁵ m).",
-    "group": "Origin Story",
-    "order": 305
+    "links": {
+      "the-ladder-of-principles": "3fd12b80eea3ba8a",
+      "from-quantum-logic-to-collective-intelligence": "3fd12b80eea3ba8a",
+      "welcome-visitors": "3d32dafe1cf1e8a7",
+      "my-story": "3d32dafe1cf1e8a7",
+      "current-work": "3d32dafe1cf1e8a7"
+    }
   }
 ]
