@@ -24,6 +24,7 @@ Rooms carry chat, polls, estimates, trust-weighted governance, lemmas, consensus
 
 The wiki pages you are reading are the same `{ title, story, journal }` JSON the room uses. A room can load this site with `/wiki import-site https://jimscarver.com/system/sitemap.json`; edits and forks stay in the room's Voices until they are proposed and merged.
 
+- [Open a QuantumOS room](https://rhovision-org.github.io/quantum-os/)
 - [QuantumOS repository](https://github.com/rhovision-org/quantum-os)
 - [Room wiki documentation](https://github.com/rhovision-org/quantum-os/blob/main/docs/wiki.md)
 - [The QuantumOS section of the portfolio](https://jimscarver.com/about/#quantumos)
