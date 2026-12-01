@@ -1,0 +1,62 @@
+{
+  "title": "Marriage and the Next Chapter",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "b1e01eb21054b750",
+      "text": "After a year I bicycled home through Wyoming and Nebraska, then hitched back and stopped at Widener, where I met the woman who would become my wife. We eventually had five children. When I got home my mother demanded that I stay, so I went back to work as a programmer for the family business."
+    },
+    {
+      "type": "markdown",
+      "id": "980aee38cd5ca0a0",
+      "text": "Eventually I grew tired of writing the same payroll, accounts payable, general ledger, etc. that thousands of other programmers were writing. Shouldn’t computers eliminate this redundancy? Maybe AI was the answer. I wrote an Eliza-like program that passed the Turing test trivially by including specific information about people in the office. In 1970 I decided to go back to school to learn real AI."
+    },
+    {
+      "type": "markdown",
+      "id": "76a3e445c228059b",
+      "text": "[[Widener College]] · [[My Story]] · [[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "Marriage and the Next Chapter",
+        "story": []
+      },
+      "date": 1796169780000
+    },
+    {
+      "type": "add",
+      "id": "b1e01eb21054b750",
+      "item": {
+        "type": "markdown",
+        "id": "b1e01eb21054b750",
+        "text": "After a year I bicycled home through Wyoming and Nebraska, then hitched back and stopped at Widener, where I met the woman who would become my wife. We eventually had five children. When I got home my mother demanded that I stay, so I went back to work as a programmer for the family business."
+      },
+      "date": 1796169781000
+    },
+    {
+      "type": "add",
+      "id": "980aee38cd5ca0a0",
+      "item": {
+        "type": "markdown",
+        "id": "980aee38cd5ca0a0",
+        "text": "Eventually I grew tired of writing the same payroll, accounts payable, general ledger, etc. that thousands of other programmers were writing. Shouldn’t computers eliminate this redundancy? Maybe AI was the answer. I wrote an Eliza-like program that passed the Turing test trivially by including specific information about people in the office. In 1970 I decided to go back to school to learn real AI."
+      },
+      "date": 1796169782000,
+      "after": "b1e01eb21054b750"
+    },
+    {
+      "type": "add",
+      "id": "76a3e445c228059b",
+      "item": {
+        "type": "markdown",
+        "id": "76a3e445c228059b",
+        "text": "[[Widener College]] · [[My Story]] · [[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[Welcome Visitors]]"
+      },
+      "date": 1796169783000,
+      "after": "980aee38cd5ca0a0"
+    }
+  ]
+}

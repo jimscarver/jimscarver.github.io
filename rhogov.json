@@ -1,0 +1,94 @@
+{
+  "title": "RhoGov",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "00c1d6429aae80aa",
+      "text": "RhoGov is the governance UI for rholo: groups, liquid democracy, a web of trust with censure, multi-stakeholder councils, and inboxes. The facts live in the Inbox, Group and Issue contracts from quantum-os's rgov-core; the policy is computed by rholo's `rho:gov:*` natives; the browser holds the key and signs locally."
+    },
+    {
+      "type": "markdown",
+      "id": "5543dd8181d6cfb7",
+      "text": "It runs serverless at [rhovision-org.github.io/rhogov](https://rhovision-org.github.io/rhogov/) and opens on the Rholang playground at `playground.rhobot.net`. A community is three contract addresses; an invite link carries the node and the addresses."
+    },
+    {
+      "type": "markdown",
+      "id": "006d856b9cbdb214",
+      "text": "The same contracts are usable from a QuantumOS room through `/gov chain`. The current work is the shared path between the room and the browser, and the governance pages of this wiki."
+    },
+    {
+      "type": "markdown",
+      "id": "a740dcac0cbda6e2",
+      "text": "- [RhoGov repository](https://github.com/rhovision-org/rhogov)\n- [RhoGov user guide](https://github.com/rhovision-org/rhogov/blob/main/docs/user-guide.md)\n- [The live app](https://rhovision-org.github.io/rhogov/)"
+    },
+    {
+      "type": "markdown",
+      "id": "9a0ac73bec7cfa16",
+      "text": "[[Current Work]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "RhoGov",
+        "story": []
+      },
+      "date": 1796256300000
+    },
+    {
+      "type": "add",
+      "id": "00c1d6429aae80aa",
+      "item": {
+        "type": "markdown",
+        "id": "00c1d6429aae80aa",
+        "text": "RhoGov is the governance UI for rholo: groups, liquid democracy, a web of trust with censure, multi-stakeholder councils, and inboxes. The facts live in the Inbox, Group and Issue contracts from quantum-os's rgov-core; the policy is computed by rholo's `rho:gov:*` natives; the browser holds the key and signs locally."
+      },
+      "date": 1796256301000
+    },
+    {
+      "type": "add",
+      "id": "5543dd8181d6cfb7",
+      "item": {
+        "type": "markdown",
+        "id": "5543dd8181d6cfb7",
+        "text": "It runs serverless at [rhovision-org.github.io/rhogov](https://rhovision-org.github.io/rhogov/) and opens on the Rholang playground at `playground.rhobot.net`. A community is three contract addresses; an invite link carries the node and the addresses."
+      },
+      "date": 1796256302000,
+      "after": "00c1d6429aae80aa"
+    },
+    {
+      "type": "add",
+      "id": "006d856b9cbdb214",
+      "item": {
+        "type": "markdown",
+        "id": "006d856b9cbdb214",
+        "text": "The same contracts are usable from a QuantumOS room through `/gov chain`. The current work is the shared path between the room and the browser, and the governance pages of this wiki."
+      },
+      "date": 1796256303000,
+      "after": "5543dd8181d6cfb7"
+    },
+    {
+      "type": "add",
+      "id": "a740dcac0cbda6e2",
+      "item": {
+        "type": "markdown",
+        "id": "a740dcac0cbda6e2",
+        "text": "- [RhoGov repository](https://github.com/rhovision-org/rhogov)\n- [RhoGov user guide](https://github.com/rhovision-org/rhogov/blob/main/docs/user-guide.md)\n- [The live app](https://rhovision-org.github.io/rhogov/)"
+      },
+      "date": 1796256304000,
+      "after": "006d856b9cbdb214"
+    },
+    {
+      "type": "add",
+      "id": "9a0ac73bec7cfa16",
+      "item": {
+        "type": "markdown",
+        "id": "9a0ac73bec7cfa16",
+        "text": "[[Current Work]] · [[Welcome Visitors]]"
+      },
+      "date": 1796256305000,
+      "after": "a740dcac0cbda6e2"
+    }
+  ]
+}

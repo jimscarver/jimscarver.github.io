@@ -1,0 +1,94 @@
+{
+  "title": "rholo",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "8dda6ac7d598475f",
+      "text": "rholo is the RChain/Rho-calculus node in Rust. It runs the playground, the testnet and the history snapshot; it provides the HTTP API, exploratory reads, deploy signing and the `rho:gov:*` natives that RhoGov and QuantumOS use."
+    },
+    {
+      "type": "markdown",
+      "id": "f9638a5b1a5cea20",
+      "text": "The node's resource policy is explicit: a memory floor and a permit budget bound execution, while admission and production are reported separately. The playground is a one-validator dev chain; its contracts are the communities RhoGov reads."
+    },
+    {
+      "type": "markdown",
+      "id": "17397331d6679fe1",
+      "text": "Current work: keep the playground replayable and admission healthy, keep the testnet validators finalizing, and keep the browser clients honest about what the node is doing."
+    },
+    {
+      "type": "markdown",
+      "id": "741e01c0067e64f0",
+      "text": "- [rholo repository](https://github.com/rhovision-org/rholo)\n- [Testnet and playground documentation](https://github.com/rhovision-org/rholo/blob/dev/docs/src/node/testnet.md)"
+    },
+    {
+      "type": "markdown",
+      "id": "879cb07635c9ffd3",
+      "text": "[[Current Work]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "rholo",
+        "story": []
+      },
+      "date": 1796256420000
+    },
+    {
+      "type": "add",
+      "id": "8dda6ac7d598475f",
+      "item": {
+        "type": "markdown",
+        "id": "8dda6ac7d598475f",
+        "text": "rholo is the RChain/Rho-calculus node in Rust. It runs the playground, the testnet and the history snapshot; it provides the HTTP API, exploratory reads, deploy signing and the `rho:gov:*` natives that RhoGov and QuantumOS use."
+      },
+      "date": 1796256421000
+    },
+    {
+      "type": "add",
+      "id": "f9638a5b1a5cea20",
+      "item": {
+        "type": "markdown",
+        "id": "f9638a5b1a5cea20",
+        "text": "The node's resource policy is explicit: a memory floor and a permit budget bound execution, while admission and production are reported separately. The playground is a one-validator dev chain; its contracts are the communities RhoGov reads."
+      },
+      "date": 1796256422000,
+      "after": "8dda6ac7d598475f"
+    },
+    {
+      "type": "add",
+      "id": "17397331d6679fe1",
+      "item": {
+        "type": "markdown",
+        "id": "17397331d6679fe1",
+        "text": "Current work: keep the playground replayable and admission healthy, keep the testnet validators finalizing, and keep the browser clients honest about what the node is doing."
+      },
+      "date": 1796256423000,
+      "after": "f9638a5b1a5cea20"
+    },
+    {
+      "type": "add",
+      "id": "741e01c0067e64f0",
+      "item": {
+        "type": "markdown",
+        "id": "741e01c0067e64f0",
+        "text": "- [rholo repository](https://github.com/rhovision-org/rholo)\n- [Testnet and playground documentation](https://github.com/rhovision-org/rholo/blob/dev/docs/src/node/testnet.md)"
+      },
+      "date": 1796256424000,
+      "after": "17397331d6679fe1"
+    },
+    {
+      "type": "add",
+      "id": "879cb07635c9ffd3",
+      "item": {
+        "type": "markdown",
+        "id": "879cb07635c9ffd3",
+        "text": "[[Current Work]] · [[Welcome Visitors]]"
+      },
+      "date": 1796256425000,
+      "after": "741e01c0067e64f0"
+    }
+  ]
+}

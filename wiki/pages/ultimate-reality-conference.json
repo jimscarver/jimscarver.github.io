@@ -1,0 +1,80 @@
+{
+  "title": "Ultimate Reality conference",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "29adf61a8a409b66",
+      "text": "I attended the Science and Ultimate Reality conference held in March 2002 at Princeton University to honor John Archibald Wheeler's 90th birthday. Wheeler was my hero. He asked all the tough questions, named black holes and wrote the book on gravity. The gathering celebrated Wheeler's visionary work in Information Physics. Over 300 world-class scientists, including Freeman Dyson, Anton Zeilinger, and David Deutsch (who presented his paper \"It from Qubit\").\nI met discussions with many of them. Few were responsive to my ideas. At breakfast with the leaders in the field, I mentioned that the number of dimensions is the number of variables. surprisingly, nobody seemed to know what I was talking about until Wheeler chimed in."
+    },
+    {
+      "type": "markdown",
+      "id": "2c5f8142aca1adb6",
+      "text": "After the conference, I visited him and had Sherri with He and his wife. we walked along the river sharing ideas. he's loved my idea that ([time](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Time.md)) was local and everything is a clock. \nHe commanded me to \"carry the torch\"."
+    },
+    {
+      "type": "image",
+      "id": "869992ff61b1e48f",
+      "text": "https://jimscarver.com/mystory/JimXmas2006.jpg",
+      "caption": "2006"
+    },
+    {
+      "type": "markdown",
+      "id": "8174a23d7c7697da",
+      "text": "[[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[My Story]] · [[Consulting, Shannon Labs, and the Patent]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "Ultimate Reality conference",
+        "story": []
+      },
+      "date": 1796169900000
+    },
+    {
+      "type": "add",
+      "id": "29adf61a8a409b66",
+      "item": {
+        "type": "markdown",
+        "id": "29adf61a8a409b66",
+        "text": "I attended the Science and Ultimate Reality conference held in March 2002 at Princeton University to honor John Archibald Wheeler's 90th birthday. Wheeler was my hero. He asked all the tough questions, named black holes and wrote the book on gravity. The gathering celebrated Wheeler's visionary work in Information Physics. Over 300 world-class scientists, including Freeman Dyson, Anton Zeilinger, and David Deutsch (who presented his paper \"It from Qubit\").\nI met discussions with many of them. Few were responsive to my ideas. At breakfast with the leaders in the field, I mentioned that the number of dimensions is the number of variables. surprisingly, nobody seemed to know what I was talking about until Wheeler chimed in."
+      },
+      "date": 1796169901000
+    },
+    {
+      "type": "add",
+      "id": "2c5f8142aca1adb6",
+      "item": {
+        "type": "markdown",
+        "id": "2c5f8142aca1adb6",
+        "text": "After the conference, I visited him and had Sherri with He and his wife. we walked along the river sharing ideas. he's loved my idea that ([time](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Time.md)) was local and everything is a clock. \nHe commanded me to \"carry the torch\"."
+      },
+      "date": 1796169902000,
+      "after": "29adf61a8a409b66"
+    },
+    {
+      "type": "add",
+      "id": "869992ff61b1e48f",
+      "item": {
+        "type": "image",
+        "id": "869992ff61b1e48f",
+        "text": "https://jimscarver.com/mystory/JimXmas2006.jpg",
+        "caption": "2006"
+      },
+      "date": 1796169903000,
+      "after": "2c5f8142aca1adb6"
+    },
+    {
+      "type": "add",
+      "id": "8174a23d7c7697da",
+      "item": {
+        "type": "markdown",
+        "id": "8174a23d7c7697da",
+        "text": "[[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[My Story]] · [[Consulting, Shannon Labs, and the Patent]] · [[Welcome Visitors]]"
+      },
+      "date": 1796169904000,
+      "after": "869992ff61b1e48f"
+    }
+  ]
+}

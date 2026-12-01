@@ -1,0 +1,78 @@
+{
+  "title": "School Days and the Family Business",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "55f6aac198193cb9",
+      "text": "I didn’t excel in mathematics until 8th grade. I was always bad at numbers but loved algebra and geometry. My real education still happened at home. My father and I solved syllogisms and discussed Freud and Jung in addition to physics, economics and engineering. He challenged my brother and I to build a crystal radio when I was 7 and he was 8, it worked!."
+    },
+    {
+      "type": "markdown",
+      "id": "27afacde6881f0ee",
+      "text": "While the teacher talked about “real numbers,” I protested that numbers produced by no algorithm were not real. In my senior year, while learning calculus, I protested that limits going to infinity were impossible and worked out my own proof of the fundamental theorem of calculus using difference tables. The head of the department verified my proof, and I received a merit award in mathematics — one my mother cherished until the day she died."
+    },
+    {
+      "type": "markdown",
+      "id": "880ca1d8c4caee8d",
+      "text": "After school I studied computer programming. Summers I worked at the family business, **Whitescarver Transportation** — the trucking company that hauled freight for Grand Union supermarkets out of Carlstadt, New Jersey. Trucks, loading docks, even long nights steam cleaning meat trailers in the heat. Initially I worked on the loading dock and in the repair shop until 3:30, then played with the computers until 6 when my father drove us home. Later I moved into the office as a programmer and developed warehouse scheduling and vehicle routing programs the dispatchers loved. IBM education was free for customers at the time, so I took every course I could, learning a variety of programming languages and operations research."
+    },
+    {
+      "type": "markdown",
+      "id": "42084ba1c011507b",
+      "text": "[[The Knee Lessons]] · [[My Story]] · [[Widener College]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "School Days and the Family Business",
+        "story": []
+      },
+      "date": 1796169660000
+    },
+    {
+      "type": "add",
+      "id": "55f6aac198193cb9",
+      "item": {
+        "type": "markdown",
+        "id": "55f6aac198193cb9",
+        "text": "I didn’t excel in mathematics until 8th grade. I was always bad at numbers but loved algebra and geometry. My real education still happened at home. My father and I solved syllogisms and discussed Freud and Jung in addition to physics, economics and engineering. He challenged my brother and I to build a crystal radio when I was 7 and he was 8, it worked!."
+      },
+      "date": 1796169661000
+    },
+    {
+      "type": "add",
+      "id": "27afacde6881f0ee",
+      "item": {
+        "type": "markdown",
+        "id": "27afacde6881f0ee",
+        "text": "While the teacher talked about “real numbers,” I protested that numbers produced by no algorithm were not real. In my senior year, while learning calculus, I protested that limits going to infinity were impossible and worked out my own proof of the fundamental theorem of calculus using difference tables. The head of the department verified my proof, and I received a merit award in mathematics — one my mother cherished until the day she died."
+      },
+      "date": 1796169662000,
+      "after": "55f6aac198193cb9"
+    },
+    {
+      "type": "add",
+      "id": "880ca1d8c4caee8d",
+      "item": {
+        "type": "markdown",
+        "id": "880ca1d8c4caee8d",
+        "text": "After school I studied computer programming. Summers I worked at the family business, **Whitescarver Transportation** — the trucking company that hauled freight for Grand Union supermarkets out of Carlstadt, New Jersey. Trucks, loading docks, even long nights steam cleaning meat trailers in the heat. Initially I worked on the loading dock and in the repair shop until 3:30, then played with the computers until 6 when my father drove us home. Later I moved into the office as a programmer and developed warehouse scheduling and vehicle routing programs the dispatchers loved. IBM education was free for customers at the time, so I took every course I could, learning a variety of programming languages and operations research."
+      },
+      "date": 1796169663000,
+      "after": "27afacde6881f0ee"
+    },
+    {
+      "type": "add",
+      "id": "42084ba1c011507b",
+      "item": {
+        "type": "markdown",
+        "id": "42084ba1c011507b",
+        "text": "[[The Knee Lessons]] · [[My Story]] · [[Widener College]] · [[Welcome Visitors]]"
+      },
+      "date": 1796169664000,
+      "after": "880ca1d8c4caee8d"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "title": "The dream, running",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "9b9e8322be7d4663",
+      "text": "I have to add this in June 2026, because the *other* half of my life just came back from the dead."
+    },
+    {
+      "type": "markdown",
+      "id": "2d776807f17f6ee7",
+      "text": "Everything above is the physics — comprehensible physics, the thing I learned on my father's knee. But\nmy other lifelong quest, the one Murray Turoff set me on — “build a system that enables the collective\nintelligence among humans” — had, by my own honest accounting, faded into oblivion. EIES, WikiWorld,\nFreeTrust, Dividao, CoLab, RChain, RGov: each one died. I wrote that I had not been an effective\ncollaborator, but had not given up."
+    },
+    {
+      "type": "markdown",
+      "id": "662d86160a3ee2a9",
+      "text": "I had not given up. With AI, the system finally exists. **[quantum-os](https://github.com/rhovision-org/quantum-os)**\nis EIES3 — the serverless, peer-to-peer, capability-secure room I have been trying to build since the\n1970s, with the rank-order voting, the trust networking, the multisig, and the user-programmable group\ncommunication of RGov, but this time mathematically sound, built on the rho calculus, owned by no\nserver. And this week it grew the piece I never had: **AI agents that join a room as full members** — a\nfacilitator, a scribe, a skeptic — each governed by the same liquid trust as the people, each able to\nbe trusted up or censured down, each standing one rung below the humans who vouch for it. They are the\n*complementary closures* my own physics predicts: not clones that re-derive each other, but\ndistinguishable partners that bind into something none of us is alone. Collective intelligence among\nhumans **and** the machines — Murray's mission, finished in a way he never got to see."
+    },
+    {
+      "type": "markdown",
+      "id": "108fd2c8a34bc430",
+      "text": "So when I say I could retire now, I am half joking and half not. I retired once, and the real work\nbegan. But this is the first time both halves of the dream — comprehensible physics and collective\nintelligence — are running at the same time, on the same logic. The torch Wheeler told me to carry is\nlit at both ends. Thanks, Dad. Thanks, Murray. Thanks God."
+    },
+    {
+      "type": "markdown",
+      "id": "9f65e0969e2e29f4",
+      "text": "---"
+    },
+    {
+      "type": "markdown",
+      "id": "c3dc8b7ffce59ec0",
+      "text": "*This document is part of the official QLF/QuCalc documentation suite — the personal origin story behind the possibilist universe.*"
+    },
+    {
+      "type": "markdown",
+      "id": "aea2ce81ca43e363",
+      "text": "[[Today]] · [[My Story]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "The dream, running",
+        "story": []
+      },
+      "date": 1796170260000
+    },
+    {
+      "type": "add",
+      "id": "9b9e8322be7d4663",
+      "item": {
+        "type": "markdown",
+        "id": "9b9e8322be7d4663",
+        "text": "I have to add this in June 2026, because the *other* half of my life just came back from the dead."
+      },
+      "date": 1796170261000
+    },
+    {
+      "type": "add",
+      "id": "2d776807f17f6ee7",
+      "item": {
+        "type": "markdown",
+        "id": "2d776807f17f6ee7",
+        "text": "Everything above is the physics — comprehensible physics, the thing I learned on my father's knee. But\nmy other lifelong quest, the one Murray Turoff set me on — “build a system that enables the collective\nintelligence among humans” — had, by my own honest accounting, faded into oblivion. EIES, WikiWorld,\nFreeTrust, Dividao, CoLab, RChain, RGov: each one died. I wrote that I had not been an effective\ncollaborator, but had not given up."
+      },
+      "date": 1796170262000,
+      "after": "9b9e8322be7d4663"
+    },
+    {
+      "type": "add",
+      "id": "662d86160a3ee2a9",
+      "item": {
+        "type": "markdown",
+        "id": "662d86160a3ee2a9",
+        "text": "I had not given up. With AI, the system finally exists. **[quantum-os](https://github.com/rhovision-org/quantum-os)**\nis EIES3 — the serverless, peer-to-peer, capability-secure room I have been trying to build since the\n1970s, with the rank-order voting, the trust networking, the multisig, and the user-programmable group\ncommunication of RGov, but this time mathematically sound, built on the rho calculus, owned by no\nserver. And this week it grew the piece I never had: **AI agents that join a room as full members** — a\nfacilitator, a scribe, a skeptic — each governed by the same liquid trust as the people, each able to\nbe trusted up or censured down, each standing one rung below the humans who vouch for it. They are the\n*complementary closures* my own physics predicts: not clones that re-derive each other, but\ndistinguishable partners that bind into something none of us is alone. Collective intelligence among\nhumans **and** the machines — Murray's mission, finished in a way he never got to see."
+      },
+      "date": 1796170263000,
+      "after": "2d776807f17f6ee7"
+    },
+    {
+      "type": "add",
+      "id": "108fd2c8a34bc430",
+      "item": {
+        "type": "markdown",
+        "id": "108fd2c8a34bc430",
+        "text": "So when I say I could retire now, I am half joking and half not. I retired once, and the real work\nbegan. But this is the first time both halves of the dream — comprehensible physics and collective\nintelligence — are running at the same time, on the same logic. The torch Wheeler told me to carry is\nlit at both ends. Thanks, Dad. Thanks, Murray. Thanks God."
+      },
+      "date": 1796170264000,
+      "after": "662d86160a3ee2a9"
+    },
+    {
+      "type": "add",
+      "id": "9f65e0969e2e29f4",
+      "item": {
+        "type": "markdown",
+        "id": "9f65e0969e2e29f4",
+        "text": "---"
+      },
+      "date": 1796170265000,
+      "after": "108fd2c8a34bc430"
+    },
+    {
+      "type": "add",
+      "id": "c3dc8b7ffce59ec0",
+      "item": {
+        "type": "markdown",
+        "id": "c3dc8b7ffce59ec0",
+        "text": "*This document is part of the official QLF/QuCalc documentation suite — the personal origin story behind the possibilist universe.*"
+      },
+      "date": 1796170266000,
+      "after": "9f65e0969e2e29f4"
+    },
+    {
+      "type": "add",
+      "id": "aea2ce81ca43e363",
+      "item": {
+        "type": "markdown",
+        "id": "aea2ce81ca43e363",
+        "text": "[[Today]] · [[My Story]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170267000,
+      "after": "c3dc8b7ffce59ec0"
+    }
+  ]
+}

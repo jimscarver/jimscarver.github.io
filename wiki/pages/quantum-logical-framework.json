@@ -1,0 +1,94 @@
+{
+  "title": "Quantum Logical Framework",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "efff50ad64a15bed",
+      "text": "QLF begins with one conjecture: **Zero Free Action (ZFA)**. Every quantum event is an equal and opposite act of construction and destruction; no event gets free action from anywhere. Space, time, matter and gravity are read from the closures that result, not assumed as a background."
+    },
+    {
+      "type": "markdown",
+      "id": "280b5063785f735a",
+      "text": "The program follows the three rules Jim learned from his father: only events happen, energy is inverse size, and everything waves like a clock. Local time is Kitada's; joint closures synchronize clocks; one action quantum belongs to a closure rather than a step; Planck-localized closures are priced out of ordinary matter; gravity is read from delay."
+    },
+    {
+      "type": "markdown",
+      "id": "f20d3aee8ecd660c",
+      "text": "The results are machine-checked in Lean 4 with no `sorry`, with a combinatorial core inside RCA₀, and executable in Python. [[Origin Story]] follows the path from the three rules to the Planck scale; [[My Story]] gives the personal route. The repository records what is proved, what is a named bridge, and what is still open."
+    },
+    {
+      "type": "markdown",
+      "id": "2b62706b8f250f93",
+      "text": "- [Quantum Logical Framework repository](https://github.com/rhovision-org/quantum-logical-framework)\n- [Origin_Story.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Origin_Story.md)\n- [The QLF section of the portfolio](https://jimscarver.com/about/#qlf)"
+    },
+    {
+      "type": "markdown",
+      "id": "35246bbb89747f9d",
+      "text": "[[Current Work]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "Quantum Logical Framework",
+        "story": []
+      },
+      "date": 1796256060000
+    },
+    {
+      "type": "add",
+      "id": "efff50ad64a15bed",
+      "item": {
+        "type": "markdown",
+        "id": "efff50ad64a15bed",
+        "text": "QLF begins with one conjecture: **Zero Free Action (ZFA)**. Every quantum event is an equal and opposite act of construction and destruction; no event gets free action from anywhere. Space, time, matter and gravity are read from the closures that result, not assumed as a background."
+      },
+      "date": 1796256061000
+    },
+    {
+      "type": "add",
+      "id": "280b5063785f735a",
+      "item": {
+        "type": "markdown",
+        "id": "280b5063785f735a",
+        "text": "The program follows the three rules Jim learned from his father: only events happen, energy is inverse size, and everything waves like a clock. Local time is Kitada's; joint closures synchronize clocks; one action quantum belongs to a closure rather than a step; Planck-localized closures are priced out of ordinary matter; gravity is read from delay."
+      },
+      "date": 1796256062000,
+      "after": "efff50ad64a15bed"
+    },
+    {
+      "type": "add",
+      "id": "f20d3aee8ecd660c",
+      "item": {
+        "type": "markdown",
+        "id": "f20d3aee8ecd660c",
+        "text": "The results are machine-checked in Lean 4 with no `sorry`, with a combinatorial core inside RCA₀, and executable in Python. [[Origin Story]] follows the path from the three rules to the Planck scale; [[My Story]] gives the personal route. The repository records what is proved, what is a named bridge, and what is still open."
+      },
+      "date": 1796256063000,
+      "after": "280b5063785f735a"
+    },
+    {
+      "type": "add",
+      "id": "2b62706b8f250f93",
+      "item": {
+        "type": "markdown",
+        "id": "2b62706b8f250f93",
+        "text": "- [Quantum Logical Framework repository](https://github.com/rhovision-org/quantum-logical-framework)\n- [Origin_Story.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Origin_Story.md)\n- [The QLF section of the portfolio](https://jimscarver.com/about/#qlf)"
+      },
+      "date": 1796256064000,
+      "after": "f20d3aee8ecd660c"
+    },
+    {
+      "type": "add",
+      "id": "35246bbb89747f9d",
+      "item": {
+        "type": "markdown",
+        "id": "35246bbb89747f9d",
+        "text": "[[Current Work]] · [[Welcome Visitors]]"
+      },
+      "date": 1796256065000,
+      "after": "2b62706b8f250f93"
+    }
+  ]
+}

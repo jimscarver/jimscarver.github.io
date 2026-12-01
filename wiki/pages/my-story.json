@@ -1,0 +1,64 @@
+{
+  "title": "My Story",
+  "story": [
+    {
+      "type": "image",
+      "id": "c47899508c295d2f",
+      "text": "https://jimscarver.com/mystory/Jim1954.jpg",
+      "caption": "1954"
+    },
+    {
+      "type": "markdown",
+      "id": "8f3adb18d92b1289",
+      "text": "I never set out to build a new way of seeing the universe. I was just a kid who liked asking “why?” — and my dad was the guy who seemingly knew everything and never got tired of answering. He read everything, but his real passion was science. I was already in my twenties when he finally answered one of my questions with the honest reply, “I don’t know.”. I was shocked."
+    },
+    {
+      "type": "markdown",
+      "id": "b798815ee9fcc8fa",
+      "text": "### The sections\n\n* [[The Knee Lessons]] — I learned quantum physics and general relativity on my father’s knee.\n* [[School Days and the Family Business]] — I didn’t excel in mathematics until 8th grade.\n* [[Widener College]] — After high school I headed to Widener College (now Widener University).\n* [[Marriage and the Next Chapter]] — After a year I bicycled home through Wyoming and Nebraska, then hitched back and stopped at Widener, where I met the…\n* [[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] — Then came NJIT — New Jersey Institute of Technology.\n* [[Ultimate Reality conference]] — I attended the Science and Ultimate Reality conference held in March 2002 at Princeton University to honor John…\n* [[Consulting, Shannon Labs, and the Patent]] — After NJIT I went into consulting with NJIT cohorts.\n* [[AT&T Shannon Research Labs]] — One of the highlights was my time at AT&T Shannon Research Labs.\n* [[Retirement — and the Real Work Begins]] — When I retired, I was done.\n* [[Rho calculus and RChain]] — I was always seeking a better communication language both for human communication and modeling of quantum communication.\n* [[Today]] — With no more dayjob distractions, I sat down and started writing profusely, and then the code, the proofs, and the…\n* [[The dream, running]] — I have to add this in June 2026, because the other half of my life just came back from the dead.\n\n[[Current Work]] · [[Origin Story]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "My Story",
+        "story": []
+      },
+      "date": 1796169600000
+    },
+    {
+      "type": "add",
+      "id": "c47899508c295d2f",
+      "item": {
+        "type": "image",
+        "id": "c47899508c295d2f",
+        "text": "https://jimscarver.com/mystory/Jim1954.jpg",
+        "caption": "1954"
+      },
+      "date": 1796169601000
+    },
+    {
+      "type": "add",
+      "id": "8f3adb18d92b1289",
+      "item": {
+        "type": "markdown",
+        "id": "8f3adb18d92b1289",
+        "text": "I never set out to build a new way of seeing the universe. I was just a kid who liked asking “why?” — and my dad was the guy who seemingly knew everything and never got tired of answering. He read everything, but his real passion was science. I was already in my twenties when he finally answered one of my questions with the honest reply, “I don’t know.”. I was shocked."
+      },
+      "date": 1796169602000,
+      "after": "c47899508c295d2f"
+    },
+    {
+      "type": "add",
+      "id": "b798815ee9fcc8fa",
+      "item": {
+        "type": "markdown",
+        "id": "b798815ee9fcc8fa",
+        "text": "### The sections\n\n* [[The Knee Lessons]] — I learned quantum physics and general relativity on my father’s knee.\n* [[School Days and the Family Business]] — I didn’t excel in mathematics until 8th grade.\n* [[Widener College]] — After high school I headed to Widener College (now Widener University).\n* [[Marriage and the Next Chapter]] — After a year I bicycled home through Wyoming and Nebraska, then hitched back and stopped at Widener, where I met the…\n* [[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] — Then came NJIT — New Jersey Institute of Technology.\n* [[Ultimate Reality conference]] — I attended the Science and Ultimate Reality conference held in March 2002 at Princeton University to honor John…\n* [[Consulting, Shannon Labs, and the Patent]] — After NJIT I went into consulting with NJIT cohorts.\n* [[AT&T Shannon Research Labs]] — One of the highlights was my time at AT&T Shannon Research Labs.\n* [[Retirement — and the Real Work Begins]] — When I retired, I was done.\n* [[Rho calculus and RChain]] — I was always seeking a better communication language both for human communication and modeling of quantum communication.\n* [[Today]] — With no more dayjob distractions, I sat down and started writing profusely, and then the code, the proofs, and the…\n* [[The dream, running]] — I have to add this in June 2026, because the other half of my life just came back from the dead.\n\n[[Current Work]] · [[Origin Story]] · [[Welcome Visitors]]"
+      },
+      "date": 1796169603000,
+      "after": "8f3adb18d92b1289"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "AT&T Shannon Research Labs",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "70c2002fa6151c5e",
+      "text": "One of the highlights was my time at **AT&T Shannon Research Labs**. (Yes, *that* Shannon — information theory.) I worked on problems that lived right at the boundary between classical bits and something deeper. Out of that work came a patent for multifactor risk analysis and the first voice and video and device authentication system."
+    },
+    {
+      "type": "markdown",
+      "id": "edf92ad92b26f3db",
+      "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[Retirement — and the Real Work Begins]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "AT&T Shannon Research Labs",
+        "story": []
+      },
+      "date": 1796170020000
+    },
+    {
+      "type": "add",
+      "id": "70c2002fa6151c5e",
+      "item": {
+        "type": "markdown",
+        "id": "70c2002fa6151c5e",
+        "text": "One of the highlights was my time at **AT&T Shannon Research Labs**. (Yes, *that* Shannon — information theory.) I worked on problems that lived right at the boundary between classical bits and something deeper. Out of that work came a patent for multifactor risk analysis and the first voice and video and device authentication system."
+      },
+      "date": 1796170021000
+    },
+    {
+      "type": "add",
+      "id": "edf92ad92b26f3db",
+      "item": {
+        "type": "markdown",
+        "id": "edf92ad92b26f3db",
+        "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[Retirement — and the Real Work Begins]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170022000,
+      "after": "70c2002fa6151c5e"
+    }
+  ]
+}

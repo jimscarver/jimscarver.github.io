@@ -1,0 +1,46 @@
+{
+  "title": "Current Work",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "c9379c7424cc8b15",
+      "text": "What is running now: the physics and the tools that make it collaborative. Each page links to the repository and to the longer treatment on the portfolio."
+    },
+    {
+      "type": "markdown",
+      "id": "6063846a8e7a0161",
+      "text": "### The work\n\n* [[Quantum Logical Framework]] — One conjecture, ZFA, and the closure-first account of space, time, matter and gravity.\n* [[QuantumOS]] — Serverless peer-to-peer rooms where people and AI agents share a ZFA process space.\n* [[RhoGov]] — Groups, liquid democracy, trust and councils over rholo's governance contracts.\n* [[rholo]] — The RChain/Rho-calculus node in Rust behind the playground, testnet and history chains.\n* [[Collective Intelligence]] — From EIES to QuantumOS: keeping plurality, trust and judgment in a group that thinks together.\n\n[[My Story]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "Current Work",
+        "story": []
+      },
+      "date": 1796256000000
+    },
+    {
+      "type": "add",
+      "id": "c9379c7424cc8b15",
+      "item": {
+        "type": "markdown",
+        "id": "c9379c7424cc8b15",
+        "text": "What is running now: the physics and the tools that make it collaborative. Each page links to the repository and to the longer treatment on the portfolio."
+      },
+      "date": 1796256001000
+    },
+    {
+      "type": "add",
+      "id": "6063846a8e7a0161",
+      "item": {
+        "type": "markdown",
+        "id": "6063846a8e7a0161",
+        "text": "### The work\n\n* [[Quantum Logical Framework]] — One conjecture, ZFA, and the closure-first account of space, time, matter and gravity.\n* [[QuantumOS]] — Serverless peer-to-peer rooms where people and AI agents share a ZFA process space.\n* [[RhoGov]] — Groups, liquid democracy, trust and councils over rholo's governance contracts.\n* [[rholo]] — The RChain/Rho-calculus node in Rust behind the playground, testnet and history chains.\n* [[Collective Intelligence]] — From EIES to QuantumOS: keeping plurality, trust and judgment in a group that thinks together.\n\n[[My Story]] · [[Welcome Visitors]]"
+      },
+      "date": 1796256002000,
+      "after": "c9379c7424cc8b15"
+    }
+  ]
+}
