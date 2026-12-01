@@ -200,6 +200,8 @@
       }
       .issues a { font-weight: 600; }
       .footer-links { font-size: 0.84rem; }
+      .anchor { font-size: 0.88rem; color: var(--fg); }
+      .anchor code { font-size: 0.84em; }
       .error {
         padding: 1rem 1.1rem;
         border: 1px solid var(--rule);
@@ -249,6 +251,7 @@
         <div id="article" class="article" aria-live="polite"></div>
         <footer class="page-foot">
           <p class="principle">Equal and opposite action. The universe cannot get free action from nowhere.</p>
+          <p class="anchor" id="anchor">Checking the on-chain anchor…</p>
           <p class="issues">
             Page issue:
             <a id="issue-add" href="https://github.com/jimscarver/jimscarver.github.io/issues/new">Add issue</a>
@@ -269,7 +272,7 @@
     </div>
     <script>
       (() => {
-        const state = { sitemap: [], byTitle: new Map(), bySlug: new Map() };
+        const state = { sitemap: [], byTitle: new Map(), bySlug: new Map(), anchor: null };
         const $ = (s) => document.querySelector(s);
 
         const esc = (s) =>
@@ -302,6 +305,26 @@
           return m ? decodeURIComponent(m[1]) : "welcome-visitors";
         }
 
+        function renderAnchor(entry) {
+          const line = $("#anchor");
+          if (!line) return;
+          const a = state.anchor;
+          if (!a) {
+            line.textContent = "No on-chain anchor is published yet.";
+            return;
+          }
+          const page = a.pages?.[entry.slug];
+          if (!page) {
+            line.innerHTML = `This page is not in the current <a href="/anchors/">on-chain anchor</a>.`;
+            return;
+          }
+          const block = a.blockNumber ?? "pending";
+          const short = esc(String(a.deployId || "").slice(0, 18)) + "…";
+          line.innerHTML =
+            `Anchored on ${esc(a.chain || "rholo")} at block ${esc(block)} · ` +
+            `deploy <code>${short}</code> · <a href="/anchors/">verify</a>`;
+        }
+
         async function route() {
           const slug = currentSlug();
           const entry = state.bySlug.get(slug) || state.sitemap[0];
@@ -314,6 +337,7 @@
           document.title = `${entry.title} — Jim Whitescarver’s Wiki`;
           $("#title").textContent = entry.title;
           $("#crumb").textContent = entry.title;
+          renderAnchor(entry);
           const encoded = encodeURIComponent(entry.slug);
           const viewUrl = `https://jimscarver.com/view/${encoded}/`;
           const jsonUrl = `https://jimscarver.com/${encoded}.json`;
@@ -348,14 +372,18 @@
         }
 
         async function boot() {
-          const [sitemap, nav] = await Promise.all([
+          const [sitemap, nav, anchor] = await Promise.all([
             fetch("/system/sitemap.json", { cache: "no-cache" }).then((r) => {
               if (!r.ok) throw new Error(`sitemap HTTP ${r.status}`);
               return r.json();
             }),
             fetch("/wiki/nav.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+            fetch("/system/anchors.json", { cache: "no-cache" })
+              .then((r) => (r.ok ? r.json() : null))
+              .catch(() => null),
           ]);
           state.sitemap = sitemap;
+          state.anchor = anchor;
           state.bySlug = new Map(sitemap.map((e) => [e.slug, e]));
           state.byTitle = new Map(sitemap.map((e) => [e.title, e.slug]));
           renderNav(nav);

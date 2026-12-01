@@ -1,0 +1,230 @@
+{
+  "format": "fedwiki-wikiheads/1",
+  "site": "https://jimscarver.com",
+  "chain": "playground",
+  "node": "https://playground.rhobot.net",
+  "shard": "/playground",
+  "registry": "rho:id:x6n5zhpaj1tk1nau19khk77hsyrac5nnedqiq79fc6wsoexe87ry",
+  "deployer": "0473e46d50d7a2e34d7d174871c2659405217006c0bf33c4f5df49b44edbe133fca14c726dd53b44e350c4bc6e59e6ba2f70396ab414f66ba115898577aab5c9dd",
+  "revAddress": "11118bN2SsP4XmqvieeWF5ihnx5uRj8tvBcpHqq89ZvJv6LQfALjm",
+  "deployId": "304402206523283e09b50f6d22eab09cbd6d5728ae2507e35cb449c1d5d695a4409b34c902200ff89f747a6841f66b7f6cde56575ea2482a2ff99c5a7703b55f9a877cba2e55",
+  "blockNumber": 7495,
+  "blockHash": "b246970f9a0301dda243b269dd3f08cdf54e5047713f9b8804b16175d20d9b63",
+  "anchoredAt": 1796139149260,
+  "seq": 2,
+  "previous": "3044022060a4d701120d6e01a7ff061e41c6998a705a027abce93684b52490ecd527175602205ed830490e196176551d3dfff1407297743ccc82b371bf71461ef37ff98ad89f",
+  "valueEncoding": "base64",
+  "valueBase64": "eyJmb3JtYXQiOiJmZWR3aWtpLXdpa2loZWFkcy8xIiwic2l0ZSI6Imh0dHBzOi8vamltc2NhcnZlci5jb20iLCJvd25lciI6IjA0NzNlNDZkNTBkN2EyZTM0ZDdkMTc0ODcxYzI2NTk0MDUyMTcwMDZjMGJmMzNjNGY1ZGY0OWI0NGVkYmUxMzNmY2ExNGM3MjZkZDUzYjQ0ZTM1MGM0YmM2ZTU5ZTZiYTJmNzAzOTZhYjQxNGY2NmJhMTE1ODk4NTc3YWFiNWM5ZGQiLCJyZWdpc3RyeSI6InJobzppZDp4Nm41emhwYWoxdGsxbmF1MTlraGs3N2hzeXJhYzVubmVkcWlxNzlmYzZ3c29leGU4N3J5Iiwic2VxIjoyLCJwcmV2aW91cyI6IjMwNDQwMjIwNjBhNGQ3MDExMjBkNmUwMWE3ZmYwNjFlNDFjNjk5OGE3MDVhMDI3YWJjZTkzNjg0YjUyNDkwZWNkNTI3MTc1NjAyMjA1ZWQ4MzA0OTBlMTk2MTc2NTUxZDNkZmZmMTQwNzI5Nzc0M2NjYzgyYjM3MWJmNzE0NjFlZjM3ZmY5OGFkODlmIiwiYW5jaG9yZWRBdCI6MTc5NjEzOTE0OTI2MCwicGFnZXMiOnsid2VsY29tZS12aXNpdG9ycyI6eyJ0aXRsZSI6IldlbGNvbWUgVmlzaXRvcnMiLCJoZWFkIjoic2hhMjU2Ojc1NWM0MzgyNDkyYTA3ZmU0ZjU5Y2RiY2QyZjcwNTRjNDEwZmIyODQwOWE1NWQwMTZhNmY1N2UyYTcyMWIzYjMiLCJqb3VybmFsSGVhZCI6InNoYTI1Njo2OGNjZTRkNmU5NTE3MmNmYTA1NTllN2M0YzA0NTVlZTdhODE4ZGY2MTFhYWExYWU4OWUwOTNiZWM5NzM4ZmJhIiwic2VxIjo2LCJ1cGRhdGVkIjoxNzk2MDgzMjA1MDAwLCJ1cmkiOiJodHRwczovL2ppbXNjYXJ2ZXIuY29tL3dlbGNvbWUtdmlzaXRvcnMuanNvbiJ9LCJteS1zdG9yeSI6eyJ0aXRsZSI6Ik15IFN0b3J5IiwiaGVhZCI6InNoYTI1NjoyYTI3ZjQzMjMzZjJhNzBkZGYwY2Y4Zjg0MmUzNjgyMWE3ZGQ0NTUzNmEwMGNkYWEyNGY1NDlmMTUxOWVlM2YzIiwiam91cm5hbEhlYWQiOiJzaGEyNTY6N2U4YjUyN2VjOGE1Mzc0Mjc4YjM3Yjc0ZjYwMzgxZDUwYTMwODRkMjRhMzU4NjExMzFhZWMwNDk1MWRmZjc2YiIsInNlcSI6NCwidXBkYXRlZCI6MTc5NjE2OTYwMzAwMCwidXJpIjoiaHR0cHM6Ly9qaW1zY2FydmVyLmNvbS9teS1zdG9yeS5qc29uIn0sInRoZS1rbmVlLWxlc3NvbnMiOnsidGl0bGUiOiJUaGUgS25lZSBMZXNzb25zIiwiaGVhZCI6InNoYTI1NjozYWI4MDUwNDg5M2FkY2UyMmY3NTdjY2E0MDQ3Yjg1ZDUxZTA0Mjk3MjFjZGViYWNhYTkwYTI3NjhhNGU0MGFjIiwiam91cm5hbEhlYWQiOiJzaGEyNTY6NzFiNzg3ZTZjN2Q5MDY1NzBiNDgyODgxOWRlODE2ZmU2ZmYzNDQyMGUxNGZmNjRhZWJjNGI4ZmU2YjA5MWUyYyIsInNlcSI6NiwidXBkYXRlZCI6MTc5NjE2OTYwNTAwMCwidXJpIjoiaHR0cHM6Ly9qaW1zY2FydmVyLmNvbS90aGUta25lZS1sZXNzb25zLmpzb24ifSwic2Nob29sLWRheXMtYW5kLXRoZS1mYW1pbHktYnVzaW5lc3MiOnsidGl0bGUiOiJTY2hvb2wgRGF5cyBhbmQgdGhlIEZhbWlseSBCdXNpbmVzcyIsImhlYWQiOiJzaGEyNTY6ODI2ZmJmYjFjNjY2NGE5MWViYjBjNDVhNWQ3ZDNiMTFkOTgxZGQ1YTZhYWE5ZjlmYTdiYmJlYzllODg0YjFjMCIsImpvdXJuYWxIZWFkIjoic2hhMjU2Ojc3OGIwOGVjNzIwNTYyN2FhYjE3OTI4YTIyNmI2ODU3ZmQ2YTJkYzNmNzY0NTU0ODliNGYwYjRjMmM2Y2Q2YzciLCJzZXEiOjUsInVwZGF0ZWQiOjE3OTYxNjk2NjQwMDAsInVyaSI6Imh0dHBzOi8vamltc2NhcnZlci5jb20vc2Nob29sLWRheXMtYW5kLXRoZS1mYW1pbHktYnVzaW5lc3MuanNvbiJ9LCJ3aWRlbmVyLWNvbGxlZ2UiOnsidGl0bGUiOiJXaWRlbmVyIENvbGxlZ2UiLCJoZWFkIjoic2hhMjU2OjMzOWRkNTcwNWMzZDlkZmZiNjI3YTQ0OTM3NWE4Y2EzNzQ3MDM0OTYxMmE1NjEzZjEwZGZmZmY3NWQ1ZmVmMTgiLCJqb3VybmFsSGVhZCI6InNoYTI1Njo3NzhmMTMzYjU4YjQ4MDRjYTY3YTc4ZmQ4YmY5M2I2NDU4OWE2MzQ0Zjc4NTVhYWRlZTdkMWQ3YmYzMTc4NDkzIiwic2VxIjo0LCJ1cGRhdGVkIjoxNzk2MTY5NzIzMDAwLCJ1cmkiOiJodHRwczovL2ppbXNjYXJ2ZXIuY29tL3dpZGVuZXItY29sbGVnZS5qc29uIn0sIm1hcnJpYWdlLWFuZC10aGUtbmV4dC1jaGFwdGVyIjp7InRpdGxlIjoiTWFycmlhZ2UgYW5kIHRoZSBOZXh0IENoYXB0ZXIiLCJoZWFkIjoic2hhMjU2OjdkNTU4OGI5ZDlhNjUxNTE5ZjJkMDU1Yjc3NWY1NDFkZTUzN2UyZjBhODk2MGM5YTIwMDk2MTE0YTVkN2JjNjUiLCJqb3VybmFsSGVhZCI6InNoYTI1Njo0N2YwNWEwZDMzZmQ1YWE1YjEwMThlNzQxZDI0ZGMxZWY2NzAzY2E3ZGZjMjA5NDE5MWE4NzExM2VlYTQ5OTUxIiwic2VxIjo0LCJ1cGRhdGVkIjoxNzk2MTY5NzgzMDAwLCJ1cmkiOiJodHRwczovL2ppbXNjYXJ2ZXIuY29tL21hcnJpYWdlLWFuZC10aGUtbmV4dC1jaGFwdGVyLmpzb24ifSwibmppdC1laWVzLW11cnJheS10dXJvZmYtLXJveGFubmUtaGlsdHoiOnsidGl0bGUiOiJOSklULCBFSUVTLCBNdXJyYXkgVHVyb2ZmICYgUm94YW5uZSBIaWx0eiIsImhlYWQiOiJzaGEyNTY6MDkxZGFhZGE1OGY3ZDliYzEzNzRmNmEwZjNkN2EzMTQ1YmE5NmM3NTRkZmFjNWZmZmI4MWYzMjY3ZjZhOGUxMCIsImpvdXJuYWxIZWFkIjoic2hhMjU2OjJmZjA0ZWNjNTEwYWUxZmQzNmRjNzY2M2FhZDcyNDg5MmFmNzNiMmU2MWU0MTdkMTliZWQwZDE0YjgzZmNjMTciLCJzZXEiOjEyLCJ1cGRhdGVkIjoxNzk2MTY5ODUxMDAwLCJ1cmkiOiJodHRwczovL2ppbXNjYXJ2ZXIuY29tL25qaXQtZWllcy1tdXJyYXktdHVyb2ZmLS1yb3hhbm5lLWhpbHR6Lmpzb24ifSwidWx0aW1hdGUtcmVhbGl0eS1jb25mZXJlbmNlIjp7InRpdGxlIjoiVWx0aW1hdGUgUmVhbGl0eSBjb25mZXJlbmNlIiwiaGVhZCI6InNoYTI1Njo5NWY4ZjBhOTYyYmQyZGUxZjU2NTJhYjYxMmU4MzFmNTFhNWQ0ZGVhOWM4YzZhMzNlOTc1NzllNmNiYmRlZDU5Iiwiam91cm5hbEhlYWQiOiJzaGEyNTY6M2IzYjMzMjczODE0Nzk0MmI2MGZkZjFmYWYwNWYyYjI5NTBjMDI3MGZlYmIyMTFiOWZjZWU2YjlmNzNlNmE0ZCIsInNlcSI6NSwidXBkYXRlZCI6MTc5NjE2OTkwNDAwMCwidXJpIjoiaHR0cHM6Ly9qaW1zY2FydmVyLmNvbS91bHRpbWF0ZS1yZWFsaXR5LWNvbmZlcmVuY2UuanNvbiJ9LCJjb25zdWx0aW5nLXNoYW5ub24tbGFicy1hbmQtdGhlLXBhdGVudCI6eyJ0aXRsZSI6IkNvbnN1bHRpbmcsIFNoYW5ub24gTGFicywgYW5kIHRoZSBQYXRlbnQiLCJoZWFkIjoic2hhMjU2OmM4Y2Q2OTlhYzExZDkyYzJhNDJhNjljNTMxYWQ0Mjg0MTgyOTkwZTUyZDgyZjk2MTgxYmY5ZjNhODQyMTI2OTIiLCJqb3VybmFsSGVhZCI6InNoYTI1NjozNzQ3Mzg1MzhmNmM1ODNkMzYwZjFkNjAzZWZlNzhhYjI4MWNhYzk1Y2NiZjRiZWU4ODFlM2IzYTc5MjdhYjQxIiwic2VxIjozLCJ1cGRhdGVkIjoxNzk2MTY5OTYyMDAwLCJ1cmkiOiJodHRwczovL2ppbXNjYXJ2ZXIuY29tL2NvbnN1bHRpbmctc2hhbm5vbi1sYWJzLWFuZC10aGUtcGF0ZW50Lmpzb24ifSwiYXR0LXNoYW5ub24tcmVzZWFyY2gtbGFicyI6eyJ0aXRsZSI6IkFUJlQgU2hhbm5vbiBSZXNlYXJjaCBMYWJzIiwiaGVhZCI6InNoYTI1NjpiNDZlMWJkZmNlMGQ1MDIyNTdjZTM3OGI4ZDJiMzQyZDFmYWY4YzFjNDU4YzZjZGU5M2Q3MDg4NzQ4YjBmYTdkIiwiam91cm5hbEhlYWQiOiJzaGEyNTY6NmQ5YzYwYTUwMzQzODg4MDk3MTg1MGE4MGE5YTMxMTI2ZTg1NDZlMjBjZGUxNTJjOTBmNjRmN2JjYmY1ZmQ3NCIsInNlcSI6MywidXBkYXRlZCI6MTc5NjE3MDAyMjAwMCwidXJpIjoiaHR0cHM6Ly9qaW1zY2FydmVyLmNvbS9hdHQtc2hhbm5vbi1yZXNlYXJjaC1sYWJzLmpzb24ifSwicmV0aXJlbWVudC0tYW5kLXRoZS1yZWFsLXdvcmstYmVnaW5zIjp7InRpdGxlIjoiUmV0aXJlbWVudCDigJQgYW5kIHRoZSBSZWFsIFdvcmsgQmVnaW5zIiwiaGVhZCI6InNoYTI1NjoxNmExOTg2MDRkMjMwMDQ2MmRlODUyMWVjY2E4ZGYwMGI5MjQ2ZTQ4MmY4MzQyM2ZjY2I3ODFhOTIxYzhjY2JiIiwiam91cm5hbEhlYWQiOiJzaGEyNTY6ZTc4MzM4NGE5YmFlMjYxMjFlNWE3NDI2ZjIyYzE5YTQ5YzY4YTU5MzkwYmI2NThhNDRiMjhlYTFhYjY2ODg3YiIsInNlcSI6NCwidXBkYXRlZCI6MTc5NjE3MDA4MzAwMCwidXJpIjoiaHR0cHM6Ly9qaW1zY2FydmVyLmNvbS9yZXRpcmVtZW50LS1hbmQtdGhlLXJlYWwtd29yay1iZWdpbnMuanNvbiJ9LCJyaG8tY2FsY3VsdXMtYW5kLXJjaGFpbiI6eyJ0aXRsZSI6IlJobyBjYWxjdWx1cyBhbmQgUkNoYWluIiwiaGVhZCI6InNoYTI1NjplMjYxYjc0OTFjMjVlYWQzNWE1ODA0MzdkNjhmYjRiMjJkODMwZmI5MjMwZGZmYmRhYjkxMWE1MjQ0ZmEzYzdhIiwiam91cm5hbEhlYWQiOiJzaGEyNTY6MjA5NmVkMzBhYTQzODJkY2Y2ZTM5MzgzODUzMGRhYzZkYmQ0NTdhMGJiYWZhMjYwMzZjMjVlNzVjNGI4M2ZiYyIsInNlcSI6MywidXBkYXRlZCI6MTc5NjE3MDE0MjAwMCwidXJpIjoiaHR0cHM6Ly9qaW1zY2FydmVyLmNvbS9yaG8tY2FsY3VsdXMtYW5kLXJjaGFpbi5qc29uIn0sInRvZGF5Ijp7InRpdGxlIjoiVG9kYXkiLCJoZWFkIjoic2hhMjU2OjA5MzE0NmMyMWY5YmI1MGQ3ZjNjNjA0ZTE1OGE5YzFlMGU4NTlhZmQ3NjRjN2FmNGFiNTUyNGY5NTg0ZTY0ZjUiLCJqb3VybmFsSGVhZCI6InNoYTI1NjowNjZiOTRmMWY3YTc0NTFhNmYyMzRhMWEwZTUxZDQ4Yjk4YjI3MWUwM2U4MjZmYjU0MjhlM2M3YTdjMjdhODM3Iiwic2VxIjo1LCJ1cGRhdGVkIjoxNzk2MTcwMjA0MDAwLCJ1cmkiOiJodHRwczovL2ppbXNjYXJ2ZXIuY29tL3RvZGF5Lmpzb24ifSwidGhlLWRyZWFtLXJ1bm5pbmciOnsidGl0bGUiOiJUaGUgZHJlYW0sIHJ1bm5pbmciLCJoZWFkIjoic2hhMjU2OmZiMDRmZDI2NGY3N2JhNGQ2NzY4NmZjMzRkNGVmZDE0ZTZkMTcxN2I5ZGIzZWMxNDUyZGQwZGU1ZGUyMDUyODQiLCJqb3VybmFsSGVhZCI6InNoYTI1Njo0MWRkNWM2YTdiNmU0ZjZiMmE3OTYxY2E2NmM5YWRlNzNiNDliOGM4YzgyOWMyMzMzZGRlODYwNjA2ZmNiZDZjIiwic2VxIjo4LCJ1cGRhdGVkIjoxNzk2MTcwMjY3MDAwLCJ1cmkiOiJodHRwczovL2ppbXNjYXJ2ZXIuY29tL3RoZS1kcmVhbS1ydW5uaW5nLmpzb24ifSwiY3VycmVudC13b3JrIjp7InRpdGxlIjoiQ3VycmVudCBXb3JrIiwiaGVhZCI6InNoYTI1Njo0YmIxNTg2ZGQ0ZWIyNmUwZjkwMzY5ZjQwY2FmZThhNzY4YTdiYzUxYTc1YWIxNDA0NmFkMTNhNTI1NmMwODIwIiwiam91cm5hbEhlYWQiOiJzaGEyNTY6ZTI0M2NjMWQ4ODBlODQyNzk3YTE2OWU5YTE5YzllNmUzYzQ1OGRhZWFmZDYxNDNhZTA4OGFkZGQ2YmQxYWViMCIsInNlcSI6MywidXBkYXRlZCI6MTc5NjI1NjAwMjAwMCwidXJpIjoiaHR0cHM6Ly9qaW1zY2FydmVyLmNvbS9jdXJyZW50LXdvcmsuanNvbiJ9LCJxdWFudHVtLWxvZ2ljYWwtZnJhbWV3b3JrIjp7InRpdGxlIjoiUXVhbnR1bSBMb2dpY2FsIEZyYW1ld29yayIsImhlYWQiOiJzaGEyNTY6MjcyNmFjYzBiYTFkNGM2YmU3ZGY1YWMyOWU0ZjhiZDY4NTFiYzhlYTUzOWUyZWQxNmJhNDJiOGJhNDcyMmNlOCIsImpvdXJuYWxIZWFkIjoic2hhMjU2OjY5ZGRmOGRhY2U5ZjUxODk3NTdjNmVmOTE4MzI3NWQyYmE4YjI4NjhlYzBhMDhiMDk4MzI3M2RkOTkxYjdjYzciLCJzZXEiOjYsInVwZGF0ZWQiOjE3OTYyNTYwNjUwMDAsInVyaSI6Imh0dHBzOi8vamltc2NhcnZlci5jb20vcXVhbnR1bS1sb2dpY2FsLWZyYW1ld29yay5qc29uIn0sInF1YW50dW1vcyI6eyJ0aXRsZSI6IlF1YW50dW1PUyIsImhlYWQiOiJzaGEyNTY6MzdmNGNmZDQxNjA5MTgwNmJjNzZmM2I5NTlmNWU3MTc0ZThjOTE2YTZkZmFiYzk5MjI3NWI0MzRiOGZkM2Q5ZiIsImpvdXJuYWxIZWFkIjoic2hhMjU2OmE5MTVhZTI3ZmJiMDZmYjZhOTY0NDA5NGQ1Y2NkYjM2NDg0OWJkZTczZWE2OWUzNmYxNTdmZDk0MTNlOTkzZDQiLCJzZXEiOjYsInVwZGF0ZWQiOjE3OTYyNTYxODUwMDAsInVyaSI6Imh0dHBzOi8vamltc2NhcnZlci5jb20vcXVhbnR1bW9zLmpzb24ifSwicmhvZ292Ijp7InRpdGxlIjoiUmhvR292IiwiaGVhZCI6InNoYTI1Njo3OGQ4YmVjZjFhMmMwZWY3YWRjNzhiZjhjZTQwYzQ5ZDFhMGVjYjg2Yjg2M2JjZWU2NDMyMzRlNzljNjVmZjFjIiwiam91cm5hbEhlYWQiOiJzaGEyNTY6YTc1OTQ1ZTNiYTEzZDRmY2E0YmVmYzBmZjEzNTY5MDUxOTg5ZjViODY5YTYxNDE5MTIxMmIxYTYxZTllMDY3OSIsInNlcSI6NiwidXBkYXRlZCI6MTc5NjI1NjMwNTAwMCwidXJpIjoiaHR0cHM6Ly9qaW1zY2FydmVyLmNvbS9yaG9nb3YuanNvbiJ9LCJyaG9sbyI6eyJ0aXRsZSI6InJob2xvIiwiaGVhZCI6InNoYTI1NjowNDk3NTU5ZDliMWI1N2VjNzFjNTVlODEwOWM0NWIxMmJkOTUyYjg2ZWQxZmIyYjU2MzBlYTg0MTBhYzg4ZjM4Iiwiam91cm5hbEhlYWQiOiJzaGEyNTY6YmU5OTdiODg1NDE5ODE1YjZjZmNiYTRmZGM1ZGY4NmUzYmIwOGEyODgyY2NiMjNmMzI4OTM5MTgxZTM2YzNkMCIsInNlcSI6NiwidXBkYXRlZCI6MTc5NjI1NjQyNTAwMCwidXJpIjoiaHR0cHM6Ly9qaW1zY2FydmVyLmNvbS9yaG9sby5qc29uIn0sImNvbGxlY3RpdmUtaW50ZWxsaWdlbmNlIjp7InRpdGxlIjoiQ29sbGVjdGl2ZSBJbnRlbGxpZ2VuY2UiLCJoZWFkIjoic2hhMjU2OjViOGVhMGNhMTFkODg4ZDA5OGQ1NGZlNjAwMDI4MDE5NzllMDEwOWNlZGRkYjEzOWE2OTk4OWMyNDRhNDU5NmIiLCJqb3VybmFsSGVhZCI6InNoYTI1NjphZGRlYzljYTkyOTJjMTljZGY0MzYzZjMzZWZkMWI0NmEyOTBjODc0M2RhYjE1M2VmZjY5MTZmMDUzN2EyZWM4Iiwic2VxIjo2LCJ1cGRhdGVkIjoxNzk2MjU2NTQ1MDAwLCJ1cmkiOiJodHRwczovL2ppbXNjYXJ2ZXIuY29tL2NvbGxlY3RpdmUtaW50ZWxsaWdlbmNlLmpzb24ifSwib3JpZ2luLXN0b3J5Ijp7InRpdGxlIjoiT3JpZ2luIFN0b3J5IiwiaGVhZCI6InNoYTI1NjplOGM1ZTkyMGU2Zjk0OTk4NmIzYWIxYzM1ODViNjg0NjNlYWZhZjY5MWVhNzY3ZGI1MjFiODUwY2Q2YWFkZWY5Iiwiam91cm5hbEhlYWQiOiJzaGEyNTY6ZTNkYjI0ZDNmMDJkYTI4OTRjMWMyZjA5OGZhNjQ5MzE2Y2JkMWVlOTdkZmQ0NTEwMDZmZTA3ZmU3ODg2MjllMiIsInNlcSI6NiwidXBkYXRlZCI6MTc5NjM0MjY0NTAwMCwidXJpIjoiaHR0cHM6Ly9qaW1zY2FydmVyLmNvbS9vcmlnaW4tc3RvcnkuanNvbiJ9LCJmcm9tLXF1YW50dW0tbG9naWMtdG8tY29sbGVjdGl2ZS1pbnRlbGxpZ2VuY2UiOnsidGl0bGUiOiJGcm9tIFF1YW50dW0gTG9naWMgdG8gQ29sbGVjdGl2ZSBJbnRlbGxpZ2VuY2UiLCJoZWFkIjoic2hhMjU2OmNkM2E5YWNmYzdkNWVlZWFlNzU4YzUxODM1Yjc1MDg3ZTVmYzgwMDcwMjI1NWUzZjg1MjExNTNlNDgxYTM1M2EiLCJqb3VybmFsSGVhZCI6InNoYTI1NjphM2U1NGZjZDIzNTJmMThjYmQzM2NjNzliNjQ2OTJkNzczZTJlZjk1ZmJhM2Q0OWNhMzRlODAxMDhiMDNkNjkwIiwic2VxIjo1LCJ1cGRhdGVkIjoxNzk2MzQyNDA0MDAwLCJ1cmkiOiJodHRwczovL2ppbXNjYXJ2ZXIuY29tL2Zyb20tcXVhbnR1bS1sb2dpYy10by1jb2xsZWN0aXZlLWludGVsbGlnZW5jZS5qc29uIn0sImtpdGFkYS1sb2NhbC10aW1lLWFuZC1lbGVjdHJvZHluYW1pYy1jbG9zdXJlIjp7InRpdGxlIjoiS2l0YWRhIExvY2FsIFRpbWUgYW5kIEVsZWN0cm9keW5hbWljIENsb3N1cmUiLCJoZWFkIjoic2hhMjU2OjhkOTNiMjljNDA3YzgxNDI5MmNiZTcyNTM1NjQyODczYzU0MWYzYjVjNGEwNzY1MjQxMWIwNGNhMGRmZWU1ZjQiLCJqb3VybmFsSGVhZCI6InNoYTI1NjpiZGRhYmE3OGIwMzhlN2QwYWEwZTIwYmY2ZjIwMDRiM2Q5NWY5MjJlZTZjMjIwODA0NDQ2ZmM0NWNmMTc2ZDE2Iiwic2VxIjo2LCJ1cGRhdGVkIjoxNzk2MzQyNDY1MDAwLCJ1cmkiOiJodHRwczovL2ppbXNjYXJ2ZXIuY29tL2tpdGFkYS1sb2NhbC10aW1lLWFuZC1lbGVjdHJvZHluYW1pYy1jbG9zdXJlLmpzb24ifSwibXktZGFkcy1waHlzaWNzIjp7InRpdGxlIjoiTXkgRGFkJ3MgUGh5c2ljcyIsImhlYWQiOiJzaGEyNTY6ZWEyNjg4OTg4Y2MzZDI1YTA0NzMyMjczYTU2NTEzMjM5YWFlNDkwZTZiYTA4ODE4NDczNjdjN2VkMGQ1M2UwYSIsImpvdXJuYWxIZWFkIjoic2hhMjU2OmZkZjViZGUwMjczNzEwMjQ3NDk3Njk3MjhiNWFmMTE0ZTAyNjkwMDIyYmRjYmY3ZWViZTUzOWQ2NTIyZWQ1ODQiLCJzZXEiOjcsInVwZGF0ZWQiOjE3OTYzNDI1MjYwMDAsInVyaSI6Imh0dHBzOi8vamltc2NhcnZlci5jb20vbXktZGFkcy1waHlzaWNzLmpzb24ifSwidGhlLWxhZGRlci1vZi1wcmluY2lwbGVzIjp7InRpdGxlIjoiVGhlIExhZGRlciBvZiBQcmluY2lwbGVzIiwiaGVhZCI6InNoYTI1NjphYmVlN2Y1ZjliZjE1MmFlMGRlZTRmN2Q5M2Y0YzljN2I3MGZkYWNjNjc4YzFjOTM5Y2MwOWViMjFjNzlhMDZiIiwiam91cm5hbEhlYWQiOiJzaGEyNTY6YmUyM2VkMWY5YTkzOTMzNzMxMTk3NGY0YjUxYWFkODdjNTdhY2I0Zjc5YzYzNWNjOGZkZGQ4MWVlZTE5NzAzYSIsInNlcSI6MTAsInVwZGF0ZWQiOjE3OTYzNDI1ODkwMDAsInVyaSI6Imh0dHBzOi8vamltc2NhcnZlci5jb20vdGhlLWxhZGRlci1vZi1wcmluY2lwbGVzLmpzb24ifSwid2h5LXNwYWNlLWlzLW5vdC1hLXBsYW5jay1sYXR0aWNlIjp7InRpdGxlIjoiV2h5IFNwYWNlIElzIE5vdCBhIFBsYW5jayBMYXR0aWNlIiwiaGVhZCI6InNoYTI1NjozZGZmODIxYWQwMDQyMWMzYjE5ZmQ4N2JjNmMzODZmM2QxNjE4MTdiMzMxNWM0NjgyNTMyZDEzZWI1NDU4NDczIiwiam91cm5hbEhlYWQiOiJzaGEyNTY6ZDdiMjc5ZmMxNTJiNzg5ZjA1NTk4YWQwY2VjMmYyM2JlYjgwOTJmYjA3NTYwN2EzNzM1MzBlZGQ5Y2U3MjVlZSIsInNlcSI6OCwidXBkYXRlZCI6MTc5NjM0MjcwNzAwMCwidXJpIjoiaHR0cHM6Ly9qaW1zY2FydmVyLmNvbS93aHktc3BhY2UtaXMtbm90LWEtcGxhbmNrLWxhdHRpY2UuanNvbiJ9fX0=",
+  "valueHash": "sha256:19ca3a44dce997704f0773906597c386f835f286608389f535bc460d803b1f40",
+  "onchainVerified": true,
+  "pages": {
+    "welcome-visitors": {
+      "title": "Welcome Visitors",
+      "head": "sha256:755c4382492a07fe4f59cdbcd2f7054c410fb28409a55d016a6f57e2a721b3b3",
+      "journalHead": "sha256:68cce4d6e95172cfa0559e7c4c0455ee7a818df611aaa1ae89e093bec9738fba",
+      "seq": 6,
+      "updated": 1796083205000,
+      "uri": "https://jimscarver.com/welcome-visitors.json"
+    },
+    "my-story": {
+      "title": "My Story",
+      "head": "sha256:2a27f43233f2a70ddf0cf8f842e36821a7dd45536a00cdaa24f549f1519ee3f3",
+      "journalHead": "sha256:7e8b527ec8a5374278b37b74f60381d50a3084d24a35861131aec04951dff76b",
+      "seq": 4,
+      "updated": 1796169603000,
+      "uri": "https://jimscarver.com/my-story.json"
+    },
+    "the-knee-lessons": {
+      "title": "The Knee Lessons",
+      "head": "sha256:3ab80504893adce22f757cca4047b85d51e0429721cdebacaa90a2768a4e40ac",
+      "journalHead": "sha256:71b787e6c7d906570b4828819de816fe6ff34420e14ff64aebc4b8fe6b091e2c",
+      "seq": 6,
+      "updated": 1796169605000,
+      "uri": "https://jimscarver.com/the-knee-lessons.json"
+    },
+    "school-days-and-the-family-business": {
+      "title": "School Days and the Family Business",
+      "head": "sha256:826fbfb1c6664a91ebb0c45a5d7d3b11d981dd5a6aaa9f9fa7bbbec9e884b1c0",
+      "journalHead": "sha256:778b08ec7205627aab17928a226b6857fd6a2dc3f76455489b4f0b4c2c6cd6c7",
+      "seq": 5,
+      "updated": 1796169664000,
+      "uri": "https://jimscarver.com/school-days-and-the-family-business.json"
+    },
+    "widener-college": {
+      "title": "Widener College",
+      "head": "sha256:339dd5705c3d9dffb627a449375a8ca37470349612a5613f10dffff75d5fef18",
+      "journalHead": "sha256:778f133b58b4804ca67a78fd8bf93b64589a6344f7855aadee7d1d7bf3178493",
+      "seq": 4,
+      "updated": 1796169723000,
+      "uri": "https://jimscarver.com/widener-college.json"
+    },
+    "marriage-and-the-next-chapter": {
+      "title": "Marriage and the Next Chapter",
+      "head": "sha256:7d5588b9d9a651519f2d055b775f541de537e2f0a8960c9a20096114a5d7bc65",
+      "journalHead": "sha256:47f05a0d33fd5aa5b1018e741d24dc1ef6703ca7dfc2094191a87113eea49951",
+      "seq": 4,
+      "updated": 1796169783000,
+      "uri": "https://jimscarver.com/marriage-and-the-next-chapter.json"
+    },
+    "njit-eies-murray-turoff--roxanne-hiltz": {
+      "title": "NJIT, EIES, Murray Turoff & Roxanne Hiltz",
+      "head": "sha256:091daada58f7d9bc1374f6a0f3d7a3145ba96c754dfac5fffb81f3267f6a8e10",
+      "journalHead": "sha256:2ff04ecc510ae1fd36dc7663aad724892af73b2e61e417d19bed0d14b83fcc17",
+      "seq": 12,
+      "updated": 1796169851000,
+      "uri": "https://jimscarver.com/njit-eies-murray-turoff--roxanne-hiltz.json"
+    },
+    "ultimate-reality-conference": {
+      "title": "Ultimate Reality conference",
+      "head": "sha256:95f8f0a962bd2de1f5652ab612e831f51a5d4dea9c8c6a33e97579e6cbbded59",
+      "journalHead": "sha256:3b3b332738147942b60fdf1faf05f2b2950c0270febb211b9fcee6b9f73e6a4d",
+      "seq": 5,
+      "updated": 1796169904000,
+      "uri": "https://jimscarver.com/ultimate-reality-conference.json"
+    },
+    "consulting-shannon-labs-and-the-patent": {
+      "title": "Consulting, Shannon Labs, and the Patent",
+      "head": "sha256:c8cd699ac11d92c2a42a69c531ad4284182990e52d82f96181bf9f3a84212692",
+      "journalHead": "sha256:374738538f6c583d360f1d603efe78ab281cac95ccbf4bee881e3b3a7927ab41",
+      "seq": 3,
+      "updated": 1796169962000,
+      "uri": "https://jimscarver.com/consulting-shannon-labs-and-the-patent.json"
+    },
+    "att-shannon-research-labs": {
+      "title": "AT&T Shannon Research Labs",
+      "head": "sha256:b46e1bdfce0d502257ce378b8d2b342d1faf8c1c458c6cde93d7088748b0fa7d",
+      "journalHead": "sha256:6d9c60a503438880971850a80a9a31126e8546e20cde152c90f64f7bcbf5fd74",
+      "seq": 3,
+      "updated": 1796170022000,
+      "uri": "https://jimscarver.com/att-shannon-research-labs.json"
+    },
+    "retirement--and-the-real-work-begins": {
+      "title": "Retirement — and the Real Work Begins",
+      "head": "sha256:16a198604d2300462de8521ecca8df00b9246e482f83423fccb781a921c8ccbb",
+      "journalHead": "sha256:e783384a9bae26121e5a7426f22c19a49c68a59390bb658a44b28ea1ab66887b",
+      "seq": 4,
+      "updated": 1796170083000,
+      "uri": "https://jimscarver.com/retirement--and-the-real-work-begins.json"
+    },
+    "rho-calculus-and-rchain": {
+      "title": "Rho calculus and RChain",
+      "head": "sha256:e261b7491c25ead35a580437d68fb4b22d830fb9230dffbdab911a5244fa3c7a",
+      "journalHead": "sha256:2096ed30aa4382dcf6e393838530dac6dbd457a0bbafa26036c25e75c4b83fbc",
+      "seq": 3,
+      "updated": 1796170142000,
+      "uri": "https://jimscarver.com/rho-calculus-and-rchain.json"
+    },
+    "today": {
+      "title": "Today",
+      "head": "sha256:093146c21f9bb50d7f3c604e158a9c1e0e859afd764c7af4ab5524f9584e64f5",
+      "journalHead": "sha256:066b94f1f7a7451a6f234a1a0e51d48b98b271e03e826fb5428e3c7a7c27a837",
+      "seq": 5,
+      "updated": 1796170204000,
+      "uri": "https://jimscarver.com/today.json"
+    },
+    "the-dream-running": {
+      "title": "The dream, running",
+      "head": "sha256:fb04fd264f77ba4d67686fc34d4efd14e6d1717b9db3ec1452dd0de5de205284",
+      "journalHead": "sha256:41dd5c6a7b6e4f6b2a7961ca66c9ade73b49b8c8c829c2333dde860606fcbd6c",
+      "seq": 8,
+      "updated": 1796170267000,
+      "uri": "https://jimscarver.com/the-dream-running.json"
+    },
+    "current-work": {
+      "title": "Current Work",
+      "head": "sha256:4bb1586dd4eb26e0f90369f40cafe8a768a7bc51a75ab14046ad13a5256c0820",
+      "journalHead": "sha256:e243cc1d880e842797a169e9a19c9e6e3c458daeafd6143ae088addd6bd1aeb0",
+      "seq": 3,
+      "updated": 1796256002000,
+      "uri": "https://jimscarver.com/current-work.json"
+    },
+    "quantum-logical-framework": {
+      "title": "Quantum Logical Framework",
+      "head": "sha256:2726acc0ba1d4c6be7df5ac29e4f8bd6851bc8ea539e2ed16ba42b8ba4722ce8",
+      "journalHead": "sha256:69ddf8dace9f5189757c6ef9183275d2ba8b2868ec0a08b0983273dd991b7cc7",
+      "seq": 6,
+      "updated": 1796256065000,
+      "uri": "https://jimscarver.com/quantum-logical-framework.json"
+    },
+    "quantumos": {
+      "title": "QuantumOS",
+      "head": "sha256:37f4cfd416091806bc76f3b959f5e7174e8c916a6dfabc992275b434b8fd3d9f",
+      "journalHead": "sha256:a915ae27fbb06fb6a9644094d5ccdb364849bde73ea69e36f157fd9413e993d4",
+      "seq": 6,
+      "updated": 1796256185000,
+      "uri": "https://jimscarver.com/quantumos.json"
+    },
+    "rhogov": {
+      "title": "RhoGov",
+      "head": "sha256:78d8becf1a2c0ef7adc78bf8ce40c49d1a0ecb86b863bcee643234e79c65ff1c",
+      "journalHead": "sha256:a75945e3ba13d4fca4befc0ff13569051989f5b869a614191212b1a61e9e0679",
+      "seq": 6,
+      "updated": 1796256305000,
+      "uri": "https://jimscarver.com/rhogov.json"
+    },
+    "rholo": {
+      "title": "rholo",
+      "head": "sha256:0497559d9b1b57ec71c55e8109c45b12bd952b86ed1fb2b5630ea8410ac88f38",
+      "journalHead": "sha256:be997b885419815b6cfcba4fdc5df86e3bb08a2882ccb23f328939181e36c3d0",
+      "seq": 6,
+      "updated": 1796256425000,
+      "uri": "https://jimscarver.com/rholo.json"
+    },
+    "collective-intelligence": {
+      "title": "Collective Intelligence",
+      "head": "sha256:5b8ea0ca11d888d098d54fe60002801979e0109cedddb139a69989c244a4596b",
+      "journalHead": "sha256:addec9ca9292c19cdf4363f33efd1b46a290c8743dab153eff6916f0537a2ec8",
+      "seq": 6,
+      "updated": 1796256545000,
+      "uri": "https://jimscarver.com/collective-intelligence.json"
+    },
+    "origin-story": {
+      "title": "Origin Story",
+      "head": "sha256:e8c5e920e6f949986b3ab1c3585b68463eafaf691ea767db521b850cd6aadef9",
+      "journalHead": "sha256:e3db24d3f02da2894c1c2f098fa649316cbd1ee97dfd451006fe07fe788629e2",
+      "seq": 6,
+      "updated": 1796342645000,
+      "uri": "https://jimscarver.com/origin-story.json"
+    },
+    "from-quantum-logic-to-collective-intelligence": {
+      "title": "From Quantum Logic to Collective Intelligence",
+      "head": "sha256:cd3a9acfc7d5eeeae758c51835b75087e5fc800702255e3f8521153e481a353a",
+      "journalHead": "sha256:a3e54fcd2352f18cbd33cc79b64692d773e2ef95fba3d49ca34e80108b03d690",
+      "seq": 5,
+      "updated": 1796342404000,
+      "uri": "https://jimscarver.com/from-quantum-logic-to-collective-intelligence.json"
+    },
+    "kitada-local-time-and-electrodynamic-closure": {
+      "title": "Kitada Local Time and Electrodynamic Closure",
+      "head": "sha256:8d93b29c407c814292cbe72535642873c541f3b5c4a07652411b04ca0dfee5f4",
+      "journalHead": "sha256:bddaba78b038e7d0aa0e20bf6f2004b3d95f922ee6c220804446fc45cf176d16",
+      "seq": 6,
+      "updated": 1796342465000,
+      "uri": "https://jimscarver.com/kitada-local-time-and-electrodynamic-closure.json"
+    },
+    "my-dads-physics": {
+      "title": "My Dad's Physics",
+      "head": "sha256:ea2688988cc3d25a04732273a56513239aae490e6ba0881847367c7ed0d53e0a",
+      "journalHead": "sha256:fdf5bde027371024749769728b5af114e02690022bdcbf7eebe539d6522ed584",
+      "seq": 7,
+      "updated": 1796342526000,
+      "uri": "https://jimscarver.com/my-dads-physics.json"
+    },
+    "the-ladder-of-principles": {
+      "title": "The Ladder of Principles",
+      "head": "sha256:abee7f5f9bf152ae0dee4f7d93f4c9c7b70fdacc678c1c939cc09eb21c79a06b",
+      "journalHead": "sha256:be23ed1f9a939337311974f4b51aad87c57acb4f79c635cc8fddd81eee19703a",
+      "seq": 10,
+      "updated": 1796342589000,
+      "uri": "https://jimscarver.com/the-ladder-of-principles.json"
+    },
+    "why-space-is-not-a-planck-lattice": {
+      "title": "Why Space Is Not a Planck Lattice",
+      "head": "sha256:3dff821ad00421c3b19fd87bc6c386f3d161817b3315c4682532d13eb5458473",
+      "journalHead": "sha256:d7b279fc152b789f05598ad0cec2f23beb8092fb075607a373530edd9ce725ee",
+      "seq": 8,
+      "updated": 1796342707000,
+      "uri": "https://jimscarver.com/why-space-is-not-a-planck-lattice.json"
+    }
+  }
+}

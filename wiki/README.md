@@ -8,6 +8,8 @@ own `{ title, story, journal }` JSON, served at the domain root:
 - `https://jimscarver.com/<slug>.html` — that page, rendered without JavaScript
 - `https://jimscarver.com/view/<slug>/` — the standard FedWiki HTML view
 - `https://jimscarver.com/view/` — every page
+- `https://jimscarver.com/anchors/` — the on-chain page-head proof and verifier
+- `https://jimscarver.com/system/anchors.json` — the signed anchor snapshot
 - `https://jimscarver.com/` — the read-only wiki reader
 - `https://jimscarver.com/about/` — the portfolio
 - `https://jimscarver.com/mystory/` — the rendered `MyStory.md`
@@ -58,6 +60,33 @@ To publish a room page back to the site:
 
 There is no live publish-back bridge yet. The room is where updates are saved;
 the site is the published copy until a page is exported and committed.
+
+## On-chain anchor
+
+The chain stores the **proof**, not the wiki. One signed `WikiHeads` value holds,
+for every page, its canonical JSON head, journal head, journal sequence, last
+edit time and JSON URI. The pages themselves stay at the root as ordinary fedWiki
+JSON, so any FedWiki interface still reads them without knowing about the chain.
+
+From `quantum-os/scripts/qos-cli`:
+
+    node anchor-wiki.mjs --site /path/to/jimscarver.github.io \
+      --key-file ~/.config/quantum-os/wiki-anchor.key
+
+The key is a dedicated secp256k1 test key, kept outside the repository. On a
+fresh key, add `--faucet` to request test REV first. The tool writes
+`system/anchors.json`; run the site build afterwards to bake the badge into the
+static pages and regenerate `/anchors/`. The anchor’s `seq` increments on each
+run, and the new record names the previous deploy.
+
+The on-chain value is base64 of the canonical WikiHeads JSON: Rholang string
+literals have no escape sequences. `/anchors/` decodes the snapshot, fetches all
+26 page JSONs, canonicalizes each one and compares its SHA-256 with the anchored
+head — 26/26 is the healthy result. The deploy and block are named on every page
+footer.
+
+Update the anchor after any page JSON change. HTML-only changes (the badge, the
+verifier) do not move a page head.
 
 ## Footer and issues
 

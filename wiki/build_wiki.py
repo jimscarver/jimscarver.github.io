@@ -21,6 +21,7 @@ exported from the quantum-os room is not overwritten by the next build.
 import argparse
 import hashlib
 import html
+from datetime import datetime, timezone
 import json
 import re
 import sys
@@ -46,6 +47,7 @@ BASE_DATE = 1796083200000  # 2026-12-01T00:00:00Z, in ms
 MAX_PAGE_BYTES = 120_000
 ISSUE_REPO = "https://github.com/jimscarver/jimscarver.github.io"
 PRINCIPLE = "Equal and opposite action. The universe cannot get free action from nowhere."
+ANCHORS = ROOT / "system" / "anchors.json"
 
 
 def as_slug(title: str) -> str:
@@ -498,6 +500,47 @@ h1 { margin: 0 0 1.5rem; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.08; f
 }
 .issues a { font-weight: 600; }
 .meta { font-size: 0.84rem; }
+.anchor {
+  color: var(--fg);
+  font-size: 0.88rem;
+}
+.anchor code { font-size: 0.84em; }
+.proof {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.25rem 1rem;
+  margin: 1.2rem 0 1.5rem;
+  font: 0.86rem/1.5 ui-sans-serif, system-ui, sans-serif;
+}
+.proof dt { color: var(--muted); }
+.proof dd { margin: 0; overflow-wrap: anywhere; }
+table.anchors {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  font: 0.84rem/1.45 ui-sans-serif, system-ui, sans-serif;
+}
+table.anchors th, table.anchors td {
+  padding: 0.45rem 0.4rem;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+table.anchors th { color: var(--muted); font-weight: 600; }
+.verify {
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--rule);
+  background: var(--card);
+  color: var(--accent);
+  font: 600 0.8rem/1.2 ui-sans-serif, system-ui, sans-serif;
+  cursor: pointer;
+}
+.match { color: #2e7d32; font-weight: 600; }
+.mismatch { color: #b3261e; font-weight: 600; }
+@media (prefers-color-scheme: dark) {
+  .match { color: #81c784; }
+  .mismatch { color: #f28b82; }
+}
 @media print {
   .top, .page-foot { display: none; }
   body { background: #fff; color: #000; font-size: 11pt; }
@@ -513,6 +556,35 @@ def issue_links(title: str, slug: str) -> tuple[str, str, str, str]:
     add = f"{ISSUE_REPO}/issues/new?title={quote('Wiki: ' + title, safe='')}&body={quote(body, safe='')}"
     update = f"{ISSUE_REPO}/issues?q={quote('is:issue \"' + title + '\"', safe='')}"
     return view, json_url, add, update
+
+
+def anchor_line(anchor: dict | None, slug: str) -> str:
+    if not anchor:
+        return '<p class="anchor">Not anchored on chain yet.</p>'
+    page = (anchor.get("pages") or {}).get(slug)
+    if not page:
+        return '<p class="anchor">Not in the current on-chain anchor.</p>'
+    chain = html.escape(str(anchor.get("chain") or "rholo"))
+    block = anchor.get("blockNumber")
+    short = html.escape(str(anchor.get("deployId") or "")[:18] + "…")
+    at_block = f"block {block}" if block is not None else "a pending block"
+    return (
+        f'<p class="anchor">Anchored on {chain} at {at_block} · '
+        f'deploy <code>{short}</code> · <a href="/anchors/">verify</a></p>'
+    )
+
+
+def anchor_site_line(anchor: dict | None) -> str:
+    if not anchor:
+        return '<p class="anchor">Not anchored on chain yet.</p>'
+    chain = html.escape(str(anchor.get("chain") or "rholo"))
+    block = anchor.get("blockNumber")
+    short = html.escape(str(anchor.get("deployId") or "")[:18] + "…")
+    at_block = f"block {block}" if block is not None else "a pending block"
+    return (
+        f'<p class="anchor">The wiki is anchored on {chain} at {at_block} · '
+        f'deploy <code>{short}</code> · <a href="/anchors/">verify</a></p>'
+    )
 
 
 def static_shell(
@@ -556,12 +628,13 @@ def static_shell(
 """
 
 
-def static_page(page: dict, slug: str, synopsis: str, story_html: str) -> str:
+def static_page(page: dict, slug: str, synopsis: str, story_html: str, anchor: dict | None) -> str:
     view, json_url, add, update = issue_links(page["title"], slug)
     story_html = re.sub(r'href="#/([^"]+)"', lambda m: f'href="/view/{m.group(1)}/"', story_html)
     body = f'<article class="article">{story_html}</article>'
     footer = (
         f'<p class="principle">{PRINCIPLE}</p>'
+        f'{anchor_line(anchor, slug)}'
         f'<p class="issues">Page issue: <a href="{add}">Add issue</a> · '
         f'<a href="{update}">Update issue</a></p>'
         f'<p class="meta"><a href="/{slug}.json">Page JSON</a> · '
@@ -570,7 +643,7 @@ def static_page(page: dict, slug: str, synopsis: str, story_html: str) -> str:
     return static_shell(page["title"], synopsis, view, body, footer, json_url)
 
 
-def view_index(specs: list[dict]) -> str:
+def view_index(specs: list[dict], anchor: dict | None) -> str:
     groups: list[tuple[str, list[dict]]] = []
     for spec in sorted(specs, key=lambda s: s["order"]):
         if not groups or groups[-1][0] != spec["group"]:
@@ -598,10 +671,11 @@ def view_index(specs: list[dict]) -> str:
     update = f"{ISSUE_REPO}/issues?q={quote('is:issue \"Wiki\"', safe='')}"
     footer = (
         f'<p class="principle">{PRINCIPLE}</p>'
+        f'{anchor_site_line(anchor)}'
         f'<p class="issues">Site issue: <a href="{issue}">Add issue</a> · '
         f'<a href="{update}">Update issue</a></p>'
         f'<p class="meta"><a href="/system/sitemap.json">system/sitemap.json</a> · '
-        f'<a href="/">Interactive reader</a></p>'
+        f'<a href="/anchors/">anchors.json</a> · <a href="/">Interactive reader</a></p>'
     )
     return static_shell(
         "All Pages",
@@ -612,10 +686,204 @@ def view_index(specs: list[dict]) -> str:
     )
 
 
+VERIFY_JS = r"""
+<script>
+(() => {
+  const canonicalJson = (v) => {
+    if (Array.isArray(v)) return '[' + v.map(canonicalJson).join(',') + ']';
+    if (v && typeof v === 'object') {
+      return '{' + Object.keys(v).sort().map((k) => JSON.stringify(k) + ':' + canonicalJson(v[k])).join(',') + '}';
+    }
+    return JSON.stringify(v ?? null);
+  };
+  const sha256Hex = async (s) => {
+    const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));
+    return Array.from(new Uint8Array(digest), (b) => b.toString(16).padStart(2, '0')).join('');
+  };
+  let anchor = null;
+  let running = false;
+  const setResult = (slug, text, cls) => {
+    const row = document.querySelector(`tr[data-slug="${CSS.escape(slug)}"]`);
+    const cell = row?.querySelector('[data-result]');
+    if (cell) { cell.textContent = text; cell.className = 'result ' + cls; }
+  };
+  const verify = async (slug) => {
+    if (!anchor) anchor = await fetch('/system/anchors.json', { cache: 'no-cache' }).then((r) => r.json());
+    const expected = anchor.pages?.[slug]?.head;
+    if (!expected) { setResult(slug, 'not anchored', 'mismatch'); return false; }
+    try {
+      const res = await fetch('/' + encodeURIComponent(slug) + '.json', { cache: 'no-cache' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const page = await res.json();
+      const head = 'sha256:' + await sha256Hex(canonicalJson(page));
+      const ok = head === expected;
+      setResult(slug, ok ? 'match' : 'MISMATCH', ok ? 'match' : 'mismatch');
+      return ok;
+    } catch (e) {
+      setResult(slug, 'error: ' + e.message, 'mismatch');
+      return false;
+    }
+  };
+  const verifyAll = async () => {
+    if (running) return;
+    running = true;
+    const button = document.getElementById('verify-all');
+    const status = document.getElementById('verify-status');
+    if (button) { button.disabled = true; button.textContent = 'Verifying…'; }
+    const slugs = Array.from(document.querySelectorAll('tr[data-slug]'), (r) => r.dataset.slug);
+    let good = 0;
+    for (const slug of slugs) if (await verify(slug)) good++;
+    if (status) status.textContent = `${good}/${slugs.length} page heads match the anchored record`;
+    if (button) { button.disabled = false; button.textContent = 'Verify all page hashes'; }
+    running = false;
+  };
+  document.getElementById('verify-all')?.addEventListener('click', verifyAll);
+  for (const button of document.querySelectorAll('button.verify')) {
+    button.addEventListener('click', () => verify(button.dataset.slug));
+  }
+  verifyAll();
+})();
+</script>
+"""
+
+
+def anchors_page(anchor: dict | None, specs: list[dict]) -> str:
+    if not anchor:
+        body = (
+            '<p class="lede">No on-chain anchor has been published yet. The site is fully '
+            'readable; the anchor only adds a signed page-head record on rholo.</p>'
+            '<p>Run <code>node scripts/qos-cli/anchor-wiki.mjs --site &lt;site&gt;</code> '
+            'from quantum-os to publish one.</p>'
+        )
+        issue = (
+            f"{ISSUE_REPO}/issues/new?title={quote('Wiki anchors', safe='')}"
+            f"&body={quote('Page: anchors\nURL: ' + SITE + '/anchors/\n\nWhat should change?\n', safe='')}"
+        )
+        footer = (
+            f'<p class="principle">{PRINCIPLE}</p>'
+            f'<p class="issues">Anchor issue: <a href="{issue}">Add issue</a></p>'
+            f'<p class="meta"><a href="/system/sitemap.json">system/sitemap.json</a> · '
+            f'<a href="/view/">All pages</a></p>'
+        )
+        return static_shell(
+            "Wiki Anchors",
+            "On-chain WikiHeads record for Jim Whitescarver’s Federated Wiki.",
+            f"{SITE}/anchors/",
+            body,
+            footer,
+        )
+
+    def proof(label: str, value: str) -> str:
+        return f"<dt>{html.escape(label)}</dt><dd>{value}</dd>"
+
+    def short(value: str, n: int = 28) -> str:
+        return html.escape(value[:n] + "…" if len(value) > n else value)
+
+    anchored_at = datetime.fromtimestamp(anchor["anchoredAt"] / 1000, timezone.utc).strftime(
+        "%Y-%m-%d %H:%M UTC"
+    )
+    deploy = html.escape(str(anchor.get("deployId") or ""))
+    block = anchor.get("blockNumber")
+    block_hash = html.escape(str(anchor.get("blockHash") or ""))
+    registry = html.escape(str(anchor.get("registry") or ""))
+    node = html.escape(str(anchor.get("node") or ""))
+    proof_html = "".join(
+        [
+            proof("Site", html.escape(str(anchor.get("site") or ""))),
+            proof("Chain", html.escape(f"{anchor.get('chain', 'rholo')} · {anchor.get('node', '')}")),
+            proof("Shard", html.escape(str(anchor.get("shard") or ""))),
+            proof("Registry", f"<code>{registry}</code>"),
+            proof("Deployer", f"<code>{html.escape(str(anchor.get('deployer') or ''))}</code>"),
+            proof("REV address", f"<code>{html.escape(str(anchor.get('revAddress') or ''))}</code>"),
+            proof("Deploy", f"<code>{deploy}</code>"),
+            proof("Block", f"{block if block is not None else '—'} · <code>{block_hash}</code>"),
+            proof("Anchored at", html.escape(anchored_at)),
+            proof("Sequence", str(anchor.get("seq", "—"))),
+            proof("Previous", f"<code>{html.escape(str(anchor.get('previous') or '—'))}</code>"),
+            proof("Encoding", html.escape(str(anchor.get("valueEncoding") or "base64"))),
+            proof("Value size", f"{len(anchor.get('valueBase64') or '')} base64 chars"),
+            proof("Value hash", f"<code>{html.escape(str(anchor.get('valueHash') or ''))}</code>"),
+            proof("Verified", "yes — the registry value at this block equals the snapshot" if anchor.get("onchainVerified") else "no"),
+        ]
+    )
+
+    rows = []
+    anchor_pages = anchor.get("pages") or {}
+    for spec in sorted(specs, key=lambda s: s["order"]):
+        slug = spec["slug"]
+        page = anchor_pages.get(slug)
+        if not page:
+            rows.append(
+                f'<tr data-slug="{html.escape(slug)}"><td><a href="/view/{html.escape(slug)}/">'
+                f'{html.escape(spec["title"])}</a></td><td>—</td><td>—</td><td>—</td>'
+                f'<td><span data-result class="result mismatch">not anchored</span></td></tr>'
+            )
+            continue
+        head = str(page.get("head") or "")
+        updated = page.get("updated")
+        updated_text = (
+            datetime.fromtimestamp(updated / 1000, timezone.utc).strftime("%Y-%m-%d")
+            if isinstance(updated, (int, float))
+            else "—"
+        )
+        rows.append(
+            f'<tr data-slug="{html.escape(slug)}">'
+            f'<td><a href="/view/{html.escape(slug)}/">{html.escape(spec["title"])}</a></td>'
+            f'<td><code title="{html.escape(head)}">{html.escape(head[:21] + "…" if len(head) > 21 else head)}</code></td>'
+            f'<td>{page.get("seq", "—")}</td><td>{updated_text}</td>'
+            f'<td><button class="verify" type="button" data-slug="{html.escape(slug)}">Verify</button> '
+            f'<span data-result class="result">…</span></td></tr>'
+        )
+
+    body = (
+        '<p class="lede">The chain stores one signed <strong>WikiHeads</strong> record for this '
+        'wiki, not the wiki itself. Each row is a page’s canonical JSON head; <em>Verify</em> '
+        'fetches <code>/&lt;slug&gt;.json</code>, canonicalizes it, and compares its SHA-256 to '
+        'the head in the anchored record.</p>'
+        f'<dl class="proof">{proof_html}</dl>'
+        '<p class="meta">'
+        f'<a href="{node}/api/v1/deploy-status/{deploy}" target="_blank" rel="noopener noreferrer">deploy status</a> · '
+        '<a href="/system/anchors.json">system/anchors.json</a> · '
+        '<a href="/system/sitemap.json">system/sitemap.json</a> · '
+        '<a href="/view/">All pages</a></p>'
+        '<p>The on-chain value is base64 of the canonical WikiHeads JSON because Rholang '
+        'string literals have no escape sequences. Decode <code>valueBase64</code> from '
+        '<code>system/anchors.json</code> to read it; its canonical SHA-256 is '
+        '<code>valueHash</code>.</p>'
+        '<p><button id="verify-all" class="verify" type="button">Verify all page hashes</button> '
+        '<span id="verify-status">Starting…</span></p>'
+        '<table class="anchors"><thead><tr><th>Page</th><th>Head</th><th>Seq</th>'
+        '<th>Updated</th><th>Check</th></tr></thead><tbody>'
+        + "".join(rows)
+        + "</tbody></table>"
+        + VERIFY_JS
+    )
+    issue = (
+        f"{ISSUE_REPO}/issues/new?title={quote('Wiki anchors', safe='')}"
+        f"&body={quote('Page: anchors\nURL: ' + SITE + '/anchors/\n\nWhat should change?\n', safe='')}"
+    )
+    update = f"{ISSUE_REPO}/issues?q={quote('is:issue \"anchors\"', safe='')}"
+    footer = (
+        f'<p class="principle">{PRINCIPLE}</p>'
+        f'<p class="issues">Anchor issue: <a href="{issue}">Add issue</a> · '
+        f'<a href="{update}">Update issue</a></p>'
+        f'<p class="meta"><a href="/system/anchors.json">anchors.json</a> · '
+        f'<a href="/system/sitemap.json">sitemap.json</a> · <a href="/view/">All pages</a></p>'
+    )
+    return static_shell(
+        "Wiki Anchors",
+        "The signed on-chain WikiHeads record for Jim Whitescarver’s Federated Wiki.",
+        f"{SITE}/anchors/",
+        body,
+        footer,
+    )
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--refresh", action="store_true", help="regenerate pages from sources")
     args = ap.parse_args()
+    anchor = json.loads(ANCHORS.read_text(encoding="utf-8")) if ANCHORS.exists() else None
 
     PAGES.mkdir(parents=True, exist_ok=True)
     RENDER.mkdir(parents=True, exist_ok=True)
@@ -659,7 +927,7 @@ def main() -> None:
         (ROOT / f"{p['slug']}.json").write_text(raw, encoding="utf-8")
         story_html = render_story(page, title_to_slug)
         (RENDER / f"{p['slug']}.html").write_text(story_html, encoding="utf-8")
-        static_html = static_page(page, p["slug"], p["synopsis"], story_html)
+        static_html = static_page(page, p["slug"], p["synopsis"], story_html, anchor)
         (ROOT / f"{p['slug']}.html").write_text(static_html, encoding="utf-8")
         (ROOT / "view" / p["slug"]).mkdir(parents=True, exist_ok=True)
         (ROOT / "view" / p["slug"] / "index.html").write_text(static_html, encoding="utf-8")
@@ -684,7 +952,9 @@ def main() -> None:
         )
 
     (ROOT / "view").mkdir(parents=True, exist_ok=True)
-    (ROOT / "view" / "index.html").write_text(view_index(built), encoding="utf-8")
+    (ROOT / "view" / "index.html").write_text(view_index(built, anchor), encoding="utf-8")
+    (ROOT / "anchors").mkdir(parents=True, exist_ok=True)
+    (ROOT / "anchors" / "index.html").write_text(anchors_page(anchor, built), encoding="utf-8")
 
 
     (ROOT / "system" / "sitemap.json").write_text(
