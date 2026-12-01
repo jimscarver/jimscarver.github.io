@@ -192,6 +192,14 @@
       }
       .page-foot p { margin: 0 0 0.5rem; }
       .page-foot code { font-size: 0.86em; overflow-wrap: anywhere; }
+      .principle {
+        padding-left: 0.8rem;
+        border-left: 3px solid var(--accent);
+        color: var(--fg);
+        font-style: italic;
+      }
+      .issues a { font-weight: 600; }
+      .footer-links { font-size: 0.84rem; }
       .error {
         padding: 1rem 1.1rem;
         border: 1px solid var(--rule);
@@ -221,6 +229,7 @@
       <a class="brand" href="#/welcome-visitors">Jim Whitescarver<span>’s Wiki</span></a>
       <nav class="top-links" aria-label="Site">
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Pages</button>
+        <a href="/view/">All pages</a>
         <a href="/about/">About Jim</a>
         <a href="/mystory/">MyStory.md</a>
         <a href="https://rhovision-org.github.io/quantum-os/">QuantumOS room</a>
@@ -239,7 +248,18 @@
         <h1 id="title">Reading…</h1>
         <div id="article" class="article" aria-live="polite"></div>
         <footer class="page-foot">
-          <p id="json-line"><a id="json" href="#">Download this page’s JSON</a></p>
+          <p class="principle">Equal and opposite action. The universe cannot get free action from nowhere.</p>
+          <p class="issues">
+            Page issue:
+            <a id="issue-add" href="https://github.com/jimscarver/jimscarver.github.io/issues/new">Add issue</a>
+            ·
+            <a id="issue-update" href="https://github.com/jimscarver/jimscarver.github.io/issues">Update issue</a>
+          </p>
+          <p class="footer-links">
+            <a id="view" href="/view/welcome-visitors/">Standard FedWiki view</a>
+            · <a id="json" href="/welcome-visitors.json">Page JSON</a>
+            · <a href="/view/">All pages</a>
+          </p>
           <p>
             Import the whole site in a quantum-os room:
             <code>/wiki import-site https://jimscarver.com/system/sitemap.json</code>
@@ -294,7 +314,22 @@
           document.title = `${entry.title} — Jim Whitescarver’s Wiki`;
           $("#title").textContent = entry.title;
           $("#crumb").textContent = entry.title;
-          $("#json").href = `/${encodeURIComponent(entry.slug)}.json`;
+          const encoded = encodeURIComponent(entry.slug);
+          const viewUrl = `https://jimscarver.com/view/${encoded}/`;
+          const jsonUrl = `https://jimscarver.com/${encoded}.json`;
+          $("#json").href = `/${encoded}.json`;
+          $("#view").href = `/view/${encoded}/`;
+          document.querySelector('link[rel="canonical"]').href = viewUrl;
+          const issueTitle = `Wiki: ${entry.title}`;
+          const issueBody = `Page: ${entry.title}\nView: ${viewUrl}\nJSON: ${jsonUrl}\n\nWhat should change?\n`;
+          $("#issue-add").href =
+            `https://github.com/jimscarver/jimscarver.github.io/issues/new?title=` +
+            encodeURIComponent(issueTitle) +
+            `&body=` +
+            encodeURIComponent(issueBody);
+          $("#issue-update").href =
+            `https://github.com/jimscarver/jimscarver.github.io/issues?q=` +
+            encodeURIComponent(`is:issue "${entry.title}"`);
           $("#article").innerHTML = "<p>Reading…</p>";
           document.querySelectorAll("#nav a[data-slug]").forEach((a) => {
             if (a.dataset.slug === entry.slug) a.setAttribute("aria-current", "page");
