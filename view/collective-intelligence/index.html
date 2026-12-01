@@ -134,6 +134,47 @@ h1 { margin: 0 0 1.5rem; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.08; f
 }
 .issues a { font-weight: 600; }
 .meta { font-size: 0.84rem; }
+.anchor {
+  color: var(--fg);
+  font-size: 0.88rem;
+}
+.anchor code { font-size: 0.84em; }
+.proof {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.25rem 1rem;
+  margin: 1.2rem 0 1.5rem;
+  font: 0.86rem/1.5 ui-sans-serif, system-ui, sans-serif;
+}
+.proof dt { color: var(--muted); }
+.proof dd { margin: 0; overflow-wrap: anywhere; }
+table.anchors {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  font: 0.84rem/1.45 ui-sans-serif, system-ui, sans-serif;
+}
+table.anchors th, table.anchors td {
+  padding: 0.45rem 0.4rem;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+table.anchors th { color: var(--muted); font-weight: 600; }
+.verify {
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--rule);
+  background: var(--card);
+  color: var(--accent);
+  font: 600 0.8rem/1.2 ui-sans-serif, system-ui, sans-serif;
+  cursor: pointer;
+}
+.match { color: #2e7d32; font-weight: 600; }
+.mismatch { color: #b3261e; font-weight: 600; }
+@media (prefers-color-scheme: dark) {
+  .match { color: #81c784; }
+  .mismatch { color: #f28b82; }
+}
 @media print {
   .top, .page-foot { display: none; }
   body { background: #fff; color: #000; font-size: 11pt; }
@@ -163,7 +204,7 @@ h1 { margin: 0 0 1.5rem; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.08; f
 </ul>
 <p><a href="/view/current-work/">Current Work</a> · <a href="/view/welcome-visitors/">Welcome Visitors</a></p></article>
       <footer class="page-foot">
-        <p class="principle">Equal and opposite action. The universe cannot get free action from nowhere.</p><p class="issues">Page issue: <a href="https://github.com/jimscarver/jimscarver.github.io/issues/new?title=Wiki%3A%20Collective%20Intelligence&body=Page%3A%20Collective%20Intelligence%0AView%3A%20https%3A%2F%2Fjimscarver.com%2Fview%2Fcollective-intelligence%2F%0AJSON%3A%20https%3A%2F%2Fjimscarver.com%2Fcollective-intelligence.json%0A%0AWhat%20should%20change%3F%0A">Add issue</a> · <a href="https://github.com/jimscarver/jimscarver.github.io/issues?q=is%3Aissue%20%22Collective%20Intelligence%22">Update issue</a></p><p class="meta"><a href="/collective-intelligence.json">Page JSON</a> · <a href="/view/">All pages</a> · <a href="/">Interactive reader</a></p>
+        <p class="principle">Equal and opposite action. The universe cannot get free action from nowhere.</p><p class="anchor">Anchored on playground at block 7495 · deploy <code>304402206523283e09…</code> · <a href="/anchors/">verify</a></p><p class="issues">Page issue: <a href="https://github.com/jimscarver/jimscarver.github.io/issues/new?title=Wiki%3A%20Collective%20Intelligence&body=Page%3A%20Collective%20Intelligence%0AView%3A%20https%3A%2F%2Fjimscarver.com%2Fview%2Fcollective-intelligence%2F%0AJSON%3A%20https%3A%2F%2Fjimscarver.com%2Fcollective-intelligence.json%0A%0AWhat%20should%20change%3F%0A">Add issue</a> · <a href="https://github.com/jimscarver/jimscarver.github.io/issues?q=is%3Aissue%20%22Collective%20Intelligence%22">Update issue</a></p><p class="meta"><a href="/collective-intelligence.json">Page JSON</a> · <a href="/view/">All pages</a> · <a href="/">Interactive reader</a></p>
       </footer>
     </main>
   </body>

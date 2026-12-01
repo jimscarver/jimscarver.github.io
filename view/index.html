@@ -134,6 +134,47 @@ h1 { margin: 0 0 1.5rem; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.08; f
 }
 .issues a { font-weight: 600; }
 .meta { font-size: 0.84rem; }
+.anchor {
+  color: var(--fg);
+  font-size: 0.88rem;
+}
+.anchor code { font-size: 0.84em; }
+.proof {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.25rem 1rem;
+  margin: 1.2rem 0 1.5rem;
+  font: 0.86rem/1.5 ui-sans-serif, system-ui, sans-serif;
+}
+.proof dt { color: var(--muted); }
+.proof dd { margin: 0; overflow-wrap: anywhere; }
+table.anchors {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  font: 0.84rem/1.45 ui-sans-serif, system-ui, sans-serif;
+}
+table.anchors th, table.anchors td {
+  padding: 0.45rem 0.4rem;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+table.anchors th { color: var(--muted); font-weight: 600; }
+.verify {
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--rule);
+  background: var(--card);
+  color: var(--accent);
+  font: 600 0.8rem/1.2 ui-sans-serif, system-ui, sans-serif;
+  cursor: pointer;
+}
+.match { color: #2e7d32; font-weight: 600; }
+.mismatch { color: #b3261e; font-weight: 600; }
+@media (prefers-color-scheme: dark) {
+  .match { color: #81c784; }
+  .mismatch { color: #f28b82; }
+}
 @media print {
   .top, .page-foot { display: none; }
   body { background: #fff; color: #000; font-size: 11pt; }
@@ -155,7 +196,7 @@ h1 { margin: 0 0 1.5rem; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.08; f
       <h1>All Pages</h1>
       <p class="lede">Every page is ordinary Federated Wiki JSON. Open the <a href="/">interactive reader</a>, or use the standard <code>/view/&lt;slug&gt;/</code> view. The whole site is at <a href="/system/sitemap.json">system/sitemap.json</a>.</p><section><h2>Start</h2><ul class="index"><li><a href="/view/welcome-visitors/">Welcome Visitors</a><span>Jim Whitescarver&#x27;s federated wiki: My Story, current work and the QLF origin story.</span></li></ul></section><section><h2>My Story</h2><ul class="index"><li><a href="/view/my-story/">My Story</a><span>The personal route from the knee lessons to QuantumOS, in twelve sections.</span></li><li><a href="/view/the-knee-lessons/">The Knee Lessons</a><span>I learned quantum physics and general relativity on my father’s knee.</span></li><li><a href="/view/school-days-and-the-family-business/">School Days and the Family Business</a><span>I didn’t excel in mathematics until 8th grade.</span></li><li><a href="/view/widener-college/">Widener College</a><span>After high school I headed to Widener College (now Widener University).</span></li><li><a href="/view/marriage-and-the-next-chapter/">Marriage and the Next Chapter</a><span>After a year I bicycled home through Wyoming and Nebraska, then hitched back and stopped at Widener, where I met the woman who would become my wife.</span></li><li><a href="/view/njit-eies-murray-turoff--roxanne-hiltz/">NJIT, EIES, Murray Turoff &amp; Roxanne Hiltz</a><span>Then came NJIT — New Jersey Institute of Technology.</span></li><li><a href="/view/ultimate-reality-conference/">Ultimate Reality conference</a><span>I attended the Science and Ultimate Reality conference held in March 2002 at Princeton University to honor John Archibald Wheeler&#x27;s 90th birthday.</span></li><li><a href="/view/consulting-shannon-labs-and-the-patent/">Consulting, Shannon Labs, and the Patent</a><span>After NJIT I went into consulting with NJIT cohorts.</span></li><li><a href="/view/att-shannon-research-labs/">AT&amp;T Shannon Research Labs</a><span>One of the highlights was my time at AT&amp;T Shannon Research Labs.</span></li><li><a href="/view/retirement--and-the-real-work-begins/">Retirement — and the Real Work Begins</a><span>When I retired, I was done.</span></li><li><a href="/view/rho-calculus-and-rchain/">Rho calculus and RChain</a><span>I was always seeking a better communication language both for human communication and modeling of quantum communication.</span></li><li><a href="/view/today/">Today</a><span>With no more dayjob distractions, I sat down and started writing profusely, and then the code, the proofs, and the documents that became the Quantum Logical Framework.</span></li><li><a href="/view/the-dream-running/">The dream, running</a><span>I have to add this in June 2026, because the other half of my life just came back from the dead.</span></li></ul></section><section><h2>Current Work</h2><ul class="index"><li><a href="/view/current-work/">Current Work</a><span>The projects running now: QLF, QuantumOS, RhoGov, rholo and collective intelligence.</span></li><li><a href="/view/quantum-logical-framework/">Quantum Logical Framework</a><span>One conjecture, ZFA, and the closure-first account of space, time, matter and gravity.</span></li><li><a href="/view/quantumos/">QuantumOS</a><span>Serverless peer-to-peer rooms where people and AI agents share a ZFA process space.</span></li><li><a href="/view/rhogov/">RhoGov</a><span>Groups, liquid democracy, trust and councils over rholo&#x27;s governance contracts.</span></li><li><a href="/view/rholo/">rholo</a><span>The RChain/Rho-calculus node in Rust behind the playground, testnet and history chains.</span></li><li><a href="/view/collective-intelligence/">Collective Intelligence</a><span>From EIES to QuantumOS: keeping plurality, trust and judgment in a group that thinks together.</span></li></ul></section><section><h2>Origin Story</h2><ul class="index"><li><a href="/view/origin-story/">Origin Story</a><span>The proof-status path from the three rules to local time, the Planck scale and gravity.</span></li><li><a href="/view/from-quantum-logic-to-collective-intelligence/">From Quantum Logic to Collective Intelligence</a><span>The pattern that gives nature no central clock also lets people and AI agents coordinate without central servers.</span></li><li><a href="/view/kitada-local-time-and-electrodynamic-closure/">Kitada Local Time and Electrodynamic Closure</a><span>Steps 2 and 3 of The Ladder of Principles: how separate rhythms become one shared, measurable world without a background clock.</span></li><li><a href="/view/my-dads-physics/">My Dad&#x27;s Physics</a><span>When I was a child, my dad taught me three rules about how the physical world works:</span></li><li><a href="/view/the-ladder-of-principles/">The Ladder of Principles</a><span>Seven steps from My Dad&#x27;s Physics to QLF&#x27;s results on spacetime, with no continuum or Planck grid smuggled in.</span></li><li><a href="/view/why-space-is-not-a-planck-lattice/">Why Space Is Not a Planck Lattice</a><span>A common assumption is that because action comes in quanta of ħ, space must be tiled with Plancklength cells (ℓP ≈ 1.6 × 10⁻³⁵ m).</span></li></ul></section>
       <footer class="page-foot">
-        <p class="principle">Equal and opposite action. The universe cannot get free action from nowhere.</p><p class="issues">Site issue: <a href="https://github.com/jimscarver/jimscarver.github.io/issues/new?title=Wiki%20site%20issue&body=Page%3A%20all%20pages%0AURL%3A%20https%3A%2F%2Fjimscarver.com%2Fview%2F%0A%0AWhat%20should%20change%3F%0A">Add issue</a> · <a href="https://github.com/jimscarver/jimscarver.github.io/issues?q=is%3Aissue%20%22Wiki%22">Update issue</a></p><p class="meta"><a href="/system/sitemap.json">system/sitemap.json</a> · <a href="/">Interactive reader</a></p>
+        <p class="principle">Equal and opposite action. The universe cannot get free action from nowhere.</p><p class="anchor">The wiki is anchored on playground at block 7495 · deploy <code>304402206523283e09…</code> · <a href="/anchors/">verify</a></p><p class="issues">Site issue: <a href="https://github.com/jimscarver/jimscarver.github.io/issues/new?title=Wiki%20site%20issue&body=Page%3A%20all%20pages%0AURL%3A%20https%3A%2F%2Fjimscarver.com%2Fview%2F%0A%0AWhat%20should%20change%3F%0A">Add issue</a> · <a href="https://github.com/jimscarver/jimscarver.github.io/issues?q=is%3Aissue%20%22Wiki%22">Update issue</a></p><p class="meta"><a href="/system/sitemap.json">system/sitemap.json</a> · <a href="/anchors/">anchors.json</a> · <a href="/">Interactive reader</a></p>
       </footer>
     </main>
   </body>

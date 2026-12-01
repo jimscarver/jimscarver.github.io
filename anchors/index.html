@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wiki Anchors — Jim Whitescarver’s Wiki</title>
+    <meta name="description" content="The signed on-chain WikiHeads record for Jim Whitescarver’s Federated Wiki." />
+    <link rel="canonical" href="https://jimscarver.com/anchors/" />
+    
+    <style>
+:root {
+  color-scheme: light dark;
+  --bg: #fcfbf7;
+  --fg: #1c1b18;
+  --muted: #5d5a52;
+  --rule: #d9d4c8;
+  --accent: #7a4a1f;
+  --card: #fffdf8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151513;
+    --fg: #f4f1e8;
+    --muted: #b9b4a8;
+    --rule: #3a3833;
+    --accent: #e0b07a;
+    --card: #1d1c19;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 1.06rem/1.7 Georgia, "Times New Roman", serif;
+}
+a { color: var(--accent); text-underline-offset: 0.15em; }
+.top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 1.1rem 1.4rem;
+  border-bottom: 1px solid var(--rule);
+  background: var(--card);
+}
+.brand {
+  color: var(--fg);
+  text-decoration: none;
+  font: 600 1.05rem/1.2 ui-sans-serif, system-ui, sans-serif;
+}
+.brand span { color: var(--accent); }
+.top-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font: 500 0.86rem/1.4 ui-sans-serif, system-ui, sans-serif;
+}
+.top-links a { color: var(--muted); text-decoration: none; }
+.top-links a:hover { color: var(--accent); text-decoration: underline; }
+main { max-width: 46rem; margin: 0 auto; padding: 2.4rem 1.25rem 4rem; }
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: var(--accent);
+  font: 600 0.78rem/1.2 ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+h1 { margin: 0 0 1.5rem; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.08; font-weight: 600; }
+.article h2, .article h3, .article h4 {
+  margin: 2.4rem 0 0.6rem;
+  line-height: 1.25;
+  font-weight: 600;
+  scroll-margin-top: 1rem;
+}
+.article h2 { font-size: 1.5rem; }
+.article h3 { font-size: 1.28rem; }
+.article p { margin: 0 0 1.05rem; }
+.article ul, .article ol { margin: 0 0 1.2rem; padding-left: 1.35rem; }
+.article li { margin: 0.4rem 0; }
+.article blockquote {
+  margin: 1.4rem 0;
+  padding: 0.2rem 1rem;
+  border-left: 3px solid var(--accent);
+  color: var(--muted);
+}
+.article code {
+  font: 0.88em/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+  overflow-wrap: anywhere;
+}
+.article pre {
+  overflow-x: auto;
+  padding: 0.9rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--rule);
+}
+.article hr { border: 0; border-top: 1px solid var(--rule); margin: 2.2rem 0; }
+.wiki-figure { margin: 2rem 0; }
+.wiki-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+}
+.wiki-figure figcaption {
+  margin-top: 0.4rem;
+  color: var(--muted);
+  font: 0.84rem/1.4 ui-sans-serif, system-ui, sans-serif;
+}
+.lede { color: var(--muted); font-size: 1.1rem; }
+.index { list-style: none; margin: 0 0 1.5rem; padding: 0; }
+.index li { margin: 0 0 0.85rem; }
+.index a { font-weight: 600; }
+.index span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+.page-foot {
+  margin-top: 3rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font: 0.88rem/1.55 ui-sans-serif, system-ui, sans-serif;
+}
+.page-foot p { margin: 0 0 0.6rem; }
+.principle {
+  padding-left: 0.8rem;
+  border-left: 3px solid var(--accent);
+  color: var(--fg);
+  font-style: italic;
+}
+.issues a { font-weight: 600; }
+.meta { font-size: 0.84rem; }
+.anchor {
+  color: var(--fg);
+  font-size: 0.88rem;
+}
+.anchor code { font-size: 0.84em; }
+.proof {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.25rem 1rem;
+  margin: 1.2rem 0 1.5rem;
+  font: 0.86rem/1.5 ui-sans-serif, system-ui, sans-serif;
+}
+.proof dt { color: var(--muted); }
+.proof dd { margin: 0; overflow-wrap: anywhere; }
+table.anchors {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  font: 0.84rem/1.45 ui-sans-serif, system-ui, sans-serif;
+}
+table.anchors th, table.anchors td {
+  padding: 0.45rem 0.4rem;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+table.anchors th { color: var(--muted); font-weight: 600; }
+.verify {
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--rule);
+  background: var(--card);
+  color: var(--accent);
+  font: 600 0.8rem/1.2 ui-sans-serif, system-ui, sans-serif;
+  cursor: pointer;
+}
+.match { color: #2e7d32; font-weight: 600; }
+.mismatch { color: #b3261e; font-weight: 600; }
+@media (prefers-color-scheme: dark) {
+  .match { color: #81c784; }
+  .mismatch { color: #f28b82; }
+}
+@media print {
+  .top, .page-foot { display: none; }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  a { color: #000; }
+}
+</style>
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/">Jim Whitescarver<span>’s Wiki</span></a>
+      <nav class="top-links" aria-label="Site">
+        <a href="/view/">All pages</a>
+        <a href="/">Interactive reader</a>
+        <a href="/about/">About Jim</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow">Federated Wiki</p>
+      <h1>Wiki Anchors</h1>
+      <p class="lede">The chain stores one signed <strong>WikiHeads</strong> record for this wiki, not the wiki itself. Each row is a page’s canonical JSON head; <em>Verify</em> fetches <code>/&lt;slug&gt;.json</code>, canonicalizes it, and compares its SHA-256 to the head in the anchored record.</p><dl class="proof"><dt>Site</dt><dd>https://jimscarver.com</dd><dt>Chain</dt><dd>playground · https://playground.rhobot.net</dd><dt>Shard</dt><dd>/playground</dd><dt>Registry</dt><dd><code>rho:id:x6n5zhpaj1tk1nau19khk77hsyrac5nnedqiq79fc6wsoexe87ry</code></dd><dt>Deployer</dt><dd><code>0473e46d50d7a2e34d7d174871c2659405217006c0bf33c4f5df49b44edbe133fca14c726dd53b44e350c4bc6e59e6ba2f70396ab414f66ba115898577aab5c9dd</code></dd><dt>REV address</dt><dd><code>11118bN2SsP4XmqvieeWF5ihnx5uRj8tvBcpHqq89ZvJv6LQfALjm</code></dd><dt>Deploy</dt><dd><code>304402206523283e09b50f6d22eab09cbd6d5728ae2507e35cb449c1d5d695a4409b34c902200ff89f747a6841f66b7f6cde56575ea2482a2ff99c5a7703b55f9a877cba2e55</code></dd><dt>Block</dt><dd>7495 · <code>b246970f9a0301dda243b269dd3f08cdf54e5047713f9b8804b16175d20d9b63</code></dd><dt>Anchored at</dt><dd>2026-12-01 15:32 UTC</dd><dt>Sequence</dt><dd>2</dd><dt>Previous</dt><dd><code>3044022060a4d701120d6e01a7ff061e41c6998a705a027abce93684b52490ecd527175602205ed830490e196176551d3dfff1407297743ccc82b371bf71461ef37ff98ad89f</code></dd><dt>Encoding</dt><dd>base64</dd><dt>Value size</dt><dd>11784 base64 chars</dd><dt>Value hash</dt><dd><code>sha256:19ca3a44dce997704f0773906597c386f835f286608389f535bc460d803b1f40</code></dd><dt>Verified</dt><dd>yes — the registry value at this block equals the snapshot</dd></dl><p class="meta"><a href="https://playground.rhobot.net/api/v1/deploy-status/304402206523283e09b50f6d22eab09cbd6d5728ae2507e35cb449c1d5d695a4409b34c902200ff89f747a6841f66b7f6cde56575ea2482a2ff99c5a7703b55f9a877cba2e55" target="_blank" rel="noopener noreferrer">deploy status</a> · <a href="/system/anchors.json">system/anchors.json</a> · <a href="/system/sitemap.json">system/sitemap.json</a> · <a href="/view/">All pages</a></p><p>The on-chain value is base64 of the canonical WikiHeads JSON because Rholang string literals have no escape sequences. Decode <code>valueBase64</code> from <code>system/anchors.json</code> to read it; its canonical SHA-256 is <code>valueHash</code>.</p><p><button id="verify-all" class="verify" type="button">Verify all page hashes</button> <span id="verify-status">Starting…</span></p><table class="anchors"><thead><tr><th>Page</th><th>Head</th><th>Seq</th><th>Updated</th><th>Check</th></tr></thead><tbody><tr data-slug="welcome-visitors"><td><a href="/view/welcome-visitors/">Welcome Visitors</a></td><td><code title="sha256:755c4382492a07fe4f59cdbcd2f7054c410fb28409a55d016a6f57e2a721b3b3">sha256:755c4382492a07…</code></td><td>6</td><td>2026-12-01</td><td><button class="verify" type="button" data-slug="welcome-visitors">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="my-story"><td><a href="/view/my-story/">My Story</a></td><td><code title="sha256:2a27f43233f2a70ddf0cf8f842e36821a7dd45536a00cdaa24f549f1519ee3f3">sha256:2a27f43233f2a7…</code></td><td>4</td><td>2026-12-02</td><td><button class="verify" type="button" data-slug="my-story">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="the-knee-lessons"><td><a href="/view/the-knee-lessons/">The Knee Lessons</a></td><td><code title="sha256:3ab80504893adce22f757cca4047b85d51e0429721cdebacaa90a2768a4e40ac">sha256:3ab80504893adc…</code></td><td>6</td><td>2026-12-02</td><td><button class="verify" type="button" data-slug="the-knee-lessons">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="school-days-and-the-family-business"><td><a href="/view/school-days-and-the-family-business/">School Days and the Family Business</a></td><td><code title="sha256:826fbfb1c6664a91ebb0c45a5d7d3b11d981dd5a6aaa9f9fa7bbbec9e884b1c0">sha256:826fbfb1c6664a…</code></td><td>5</td><td>2026-12-02</td><td><button class="verify" type="button" data-slug="school-days-and-the-family-business">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="widener-college"><td><a href="/view/widener-college/">Widener College</a></td><td><code title="sha256:339dd5705c3d9dffb627a449375a8ca37470349612a5613f10dffff75d5fef18">sha256:339dd5705c3d9d…</code></td><td>4</td><td>2026-12-02</td><td><button class="verify" type="button" data-slug="widener-college">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="marriage-and-the-next-chapter"><td><a href="/view/marriage-and-the-next-chapter/">Marriage and the Next Chapter</a></td><td><code title="sha256:7d5588b9d9a651519f2d055b775f541de537e2f0a8960c9a20096114a5d7bc65">sha256:7d5588b9d9a651…</code></td><td>4</td><td>2026-12-02</td><td><button class="verify" type="button" data-slug="marriage-and-the-next-chapter">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="njit-eies-murray-turoff--roxanne-hiltz"><td><a href="/view/njit-eies-murray-turoff--roxanne-hiltz/">NJIT, EIES, Murray Turoff &amp; Roxanne Hiltz</a></td><td><code title="sha256:091daada58f7d9bc1374f6a0f3d7a3145ba96c754dfac5fffb81f3267f6a8e10">sha256:091daada58f7d9…</code></td><td>12</td><td>2026-12-02</td><td><button class="verify" type="button" data-slug="njit-eies-murray-turoff--roxanne-hiltz">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="ultimate-reality-conference"><td><a href="/view/ultimate-reality-conference/">Ultimate Reality conference</a></td><td><code title="sha256:95f8f0a962bd2de1f5652ab612e831f51a5d4dea9c8c6a33e97579e6cbbded59">sha256:95f8f0a962bd2d…</code></td><td>5</td><td>2026-12-02</td><td><button class="verify" type="button" data-slug="ultimate-reality-conference">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="consulting-shannon-labs-and-the-patent"><td><a href="/view/consulting-shannon-labs-and-the-patent/">Consulting, Shannon Labs, and the Patent</a></td><td><code title="sha256:c8cd699ac11d92c2a42a69c531ad4284182990e52d82f96181bf9f3a84212692">sha256:c8cd699ac11d92…</code></td><td>3</td><td>2026-12-02</td><td><button class="verify" type="button" data-slug="consulting-shannon-labs-and-the-patent">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="att-shannon-research-labs"><td><a href="/view/att-shannon-research-labs/">AT&amp;T Shannon Research Labs</a></td><td><code title="sha256:b46e1bdfce0d502257ce378b8d2b342d1faf8c1c458c6cde93d7088748b0fa7d">sha256:b46e1bdfce0d50…</code></td><td>3</td><td>2026-12-02</td><td><button class="verify" type="button" data-slug="att-shannon-research-labs">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="retirement--and-the-real-work-begins"><td><a href="/view/retirement--and-the-real-work-begins/">Retirement — and the Real Work Begins</a></td><td><code title="sha256:16a198604d2300462de8521ecca8df00b9246e482f83423fccb781a921c8ccbb">sha256:16a198604d2300…</code></td><td>4</td><td>2026-12-02</td><td><button class="verify" type="button" data-slug="retirement--and-the-real-work-begins">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="rho-calculus-and-rchain"><td><a href="/view/rho-calculus-and-rchain/">Rho calculus and RChain</a></td><td><code title="sha256:e261b7491c25ead35a580437d68fb4b22d830fb9230dffbdab911a5244fa3c7a">sha256:e261b7491c25ea…</code></td><td>3</td><td>2026-12-02</td><td><button class="verify" type="button" data-slug="rho-calculus-and-rchain">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="today"><td><a href="/view/today/">Today</a></td><td><code title="sha256:093146c21f9bb50d7f3c604e158a9c1e0e859afd764c7af4ab5524f9584e64f5">sha256:093146c21f9bb5…</code></td><td>5</td><td>2026-12-02</td><td><button class="verify" type="button" data-slug="today">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="the-dream-running"><td><a href="/view/the-dream-running/">The dream, running</a></td><td><code title="sha256:fb04fd264f77ba4d67686fc34d4efd14e6d1717b9db3ec1452dd0de5de205284">sha256:fb04fd264f77ba…</code></td><td>8</td><td>2026-12-02</td><td><button class="verify" type="button" data-slug="the-dream-running">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="current-work"><td><a href="/view/current-work/">Current Work</a></td><td><code title="sha256:4bb1586dd4eb26e0f90369f40cafe8a768a7bc51a75ab14046ad13a5256c0820">sha256:4bb1586dd4eb26…</code></td><td>3</td><td>2026-12-03</td><td><button class="verify" type="button" data-slug="current-work">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="quantum-logical-framework"><td><a href="/view/quantum-logical-framework/">Quantum Logical Framework</a></td><td><code title="sha256:2726acc0ba1d4c6be7df5ac29e4f8bd6851bc8ea539e2ed16ba42b8ba4722ce8">sha256:2726acc0ba1d4c…</code></td><td>6</td><td>2026-12-03</td><td><button class="verify" type="button" data-slug="quantum-logical-framework">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="quantumos"><td><a href="/view/quantumos/">QuantumOS</a></td><td><code title="sha256:37f4cfd416091806bc76f3b959f5e7174e8c916a6dfabc992275b434b8fd3d9f">sha256:37f4cfd4160918…</code></td><td>6</td><td>2026-12-03</td><td><button class="verify" type="button" data-slug="quantumos">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="rhogov"><td><a href="/view/rhogov/">RhoGov</a></td><td><code title="sha256:78d8becf1a2c0ef7adc78bf8ce40c49d1a0ecb86b863bcee643234e79c65ff1c">sha256:78d8becf1a2c0e…</code></td><td>6</td><td>2026-12-03</td><td><button class="verify" type="button" data-slug="rhogov">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="rholo"><td><a href="/view/rholo/">rholo</a></td><td><code title="sha256:0497559d9b1b57ec71c55e8109c45b12bd952b86ed1fb2b5630ea8410ac88f38">sha256:0497559d9b1b57…</code></td><td>6</td><td>2026-12-03</td><td><button class="verify" type="button" data-slug="rholo">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="collective-intelligence"><td><a href="/view/collective-intelligence/">Collective Intelligence</a></td><td><code title="sha256:5b8ea0ca11d888d098d54fe60002801979e0109cedddb139a69989c244a4596b">sha256:5b8ea0ca11d888…</code></td><td>6</td><td>2026-12-03</td><td><button class="verify" type="button" data-slug="collective-intelligence">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="origin-story"><td><a href="/view/origin-story/">Origin Story</a></td><td><code title="sha256:e8c5e920e6f949986b3ab1c3585b68463eafaf691ea767db521b850cd6aadef9">sha256:e8c5e920e6f949…</code></td><td>6</td><td>2026-12-04</td><td><button class="verify" type="button" data-slug="origin-story">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="from-quantum-logic-to-collective-intelligence"><td><a href="/view/from-quantum-logic-to-collective-intelligence/">From Quantum Logic to Collective Intelligence</a></td><td><code title="sha256:cd3a9acfc7d5eeeae758c51835b75087e5fc800702255e3f8521153e481a353a">sha256:cd3a9acfc7d5ee…</code></td><td>5</td><td>2026-12-04</td><td><button class="verify" type="button" data-slug="from-quantum-logic-to-collective-intelligence">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="kitada-local-time-and-electrodynamic-closure"><td><a href="/view/kitada-local-time-and-electrodynamic-closure/">Kitada Local Time and Electrodynamic Closure</a></td><td><code title="sha256:8d93b29c407c814292cbe72535642873c541f3b5c4a07652411b04ca0dfee5f4">sha256:8d93b29c407c81…</code></td><td>6</td><td>2026-12-04</td><td><button class="verify" type="button" data-slug="kitada-local-time-and-electrodynamic-closure">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="my-dads-physics"><td><a href="/view/my-dads-physics/">My Dad&#x27;s Physics</a></td><td><code title="sha256:ea2688988cc3d25a04732273a56513239aae490e6ba0881847367c7ed0d53e0a">sha256:ea2688988cc3d2…</code></td><td>7</td><td>2026-12-04</td><td><button class="verify" type="button" data-slug="my-dads-physics">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="the-ladder-of-principles"><td><a href="/view/the-ladder-of-principles/">The Ladder of Principles</a></td><td><code title="sha256:abee7f5f9bf152ae0dee4f7d93f4c9c7b70fdacc678c1c939cc09eb21c79a06b">sha256:abee7f5f9bf152…</code></td><td>10</td><td>2026-12-04</td><td><button class="verify" type="button" data-slug="the-ladder-of-principles">Verify</button> <span data-result class="result">…</span></td></tr><tr data-slug="why-space-is-not-a-planck-lattice"><td><a href="/view/why-space-is-not-a-planck-lattice/">Why Space Is Not a Planck Lattice</a></td><td><code title="sha256:3dff821ad00421c3b19fd87bc6c386f3d161817b3315c4682532d13eb5458473">sha256:3dff821ad00421…</code></td><td>8</td><td>2026-12-04</td><td><button class="verify" type="button" data-slug="why-space-is-not-a-planck-lattice">Verify</button> <span data-result class="result">…</span></td></tr></tbody></table>
+<script>
+(() => {
+  const canonicalJson = (v) => {
+    if (Array.isArray(v)) return '[' + v.map(canonicalJson).join(',') + ']';
+    if (v && typeof v === 'object') {
+      return '{' + Object.keys(v).sort().map((k) => JSON.stringify(k) + ':' + canonicalJson(v[k])).join(',') + '}';
+    }
+    return JSON.stringify(v ?? null);
+  };
+  const sha256Hex = async (s) => {
+    const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));
+    return Array.from(new Uint8Array(digest), (b) => b.toString(16).padStart(2, '0')).join('');
+  };
+  let anchor = null;
+  let running = false;
+  const setResult = (slug, text, cls) => {
+    const row = document.querySelector(`tr[data-slug="${CSS.escape(slug)}"]`);
+    const cell = row?.querySelector('[data-result]');
+    if (cell) { cell.textContent = text; cell.className = 'result ' + cls; }
+  };
+  const verify = async (slug) => {
+    if (!anchor) anchor = await fetch('/system/anchors.json', { cache: 'no-cache' }).then((r) => r.json());
+    const expected = anchor.pages?.[slug]?.head;
+    if (!expected) { setResult(slug, 'not anchored', 'mismatch'); return false; }
+    try {
+      const res = await fetch('/' + encodeURIComponent(slug) + '.json', { cache: 'no-cache' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const page = await res.json();
+      const head = 'sha256:' + await sha256Hex(canonicalJson(page));
+      const ok = head === expected;
+      setResult(slug, ok ? 'match' : 'MISMATCH', ok ? 'match' : 'mismatch');
+      return ok;
+    } catch (e) {
+      setResult(slug, 'error: ' + e.message, 'mismatch');
+      return false;
+    }
+  };
+  const verifyAll = async () => {
+    if (running) return;
+    running = true;
+    const button = document.getElementById('verify-all');
+    const status = document.getElementById('verify-status');
+    if (button) { button.disabled = true; button.textContent = 'Verifying…'; }
+    const slugs = Array.from(document.querySelectorAll('tr[data-slug]'), (r) => r.dataset.slug);
+    let good = 0;
+    for (const slug of slugs) if (await verify(slug)) good++;
+    if (status) status.textContent = `${good}/${slugs.length} page heads match the anchored record`;
+    if (button) { button.disabled = false; button.textContent = 'Verify all page hashes'; }
+    running = false;
+  };
+  document.getElementById('verify-all')?.addEventListener('click', verifyAll);
+  for (const button of document.querySelectorAll('button.verify')) {
+    button.addEventListener('click', () => verify(button.dataset.slug));
+  }
+  verifyAll();
+})();
+</script>
+
+      <footer class="page-foot">
+        <p class="principle">Equal and opposite action. The universe cannot get free action from nowhere.</p><p class="issues">Anchor issue: <a href="https://github.com/jimscarver/jimscarver.github.io/issues/new?title=Wiki%20anchors&body=Page%3A%20anchors%0AURL%3A%20https%3A%2F%2Fjimscarver.com%2Fanchors%2F%0A%0AWhat%20should%20change%3F%0A">Add issue</a> · <a href="https://github.com/jimscarver/jimscarver.github.io/issues?q=is%3Aissue%20%22anchors%22">Update issue</a></p><p class="meta"><a href="/system/anchors.json">anchors.json</a> · <a href="/system/sitemap.json">sitemap.json</a> · <a href="/view/">All pages</a></p>
+      </footer>
+    </main>
+  </body>
+</html>
