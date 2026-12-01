@@ -1,0 +1,94 @@
+{
+  "title": "Collective Intelligence",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "f875e03fee91d323",
+      "text": "The through-line from EIES to QuantumOS is a single question: how can a group think together without a central server, and without flattening the differences that make the group smarter? Murray Turoff gave Jim the mission; EIES, WikiWorld, FreeTrust, DivvyDAO, CoLab, RChain and RhoGov were attempts; QuantumOS is the current one."
+    },
+    {
+      "type": "markdown",
+      "id": "597ccd8ceefc896e",
+      "text": "The design keeps plurality visible. A Federated Wiki page has one canonical version and as many forks as there are voices; a proposal merges a fork only after the room's rule is met. Trust is explicit, delegation is liquid, and AI agents join as members rather than as an oracle."
+    },
+    {
+      "type": "markdown",
+      "id": "364e67dee333efe8",
+      "text": "The same pattern appears in the physics: local clocks, joint closures, and a world assembled from events rather than a central grid. [[My Story]] traces the personal route; the [[Current Work]] pages trace the running code."
+    },
+    {
+      "type": "markdown",
+      "id": "4605adabbae3e1da",
+      "text": "- [Collective Optimization](https://github.com/rhovision-org/quantum-os/blob/main/Collective_Optimization.md)\n- [QuantumOS repository](https://github.com/rhovision-org/quantum-os)\n- [RhoGov repository](https://github.com/rhovision-org/rhogov)"
+    },
+    {
+      "type": "markdown",
+      "id": "21b6bc8b096c4247",
+      "text": "[[Current Work]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "Collective Intelligence",
+        "story": []
+      },
+      "date": 1796256540000
+    },
+    {
+      "type": "add",
+      "id": "f875e03fee91d323",
+      "item": {
+        "type": "markdown",
+        "id": "f875e03fee91d323",
+        "text": "The through-line from EIES to QuantumOS is a single question: how can a group think together without a central server, and without flattening the differences that make the group smarter? Murray Turoff gave Jim the mission; EIES, WikiWorld, FreeTrust, DivvyDAO, CoLab, RChain and RhoGov were attempts; QuantumOS is the current one."
+      },
+      "date": 1796256541000
+    },
+    {
+      "type": "add",
+      "id": "597ccd8ceefc896e",
+      "item": {
+        "type": "markdown",
+        "id": "597ccd8ceefc896e",
+        "text": "The design keeps plurality visible. A Federated Wiki page has one canonical version and as many forks as there are voices; a proposal merges a fork only after the room's rule is met. Trust is explicit, delegation is liquid, and AI agents join as members rather than as an oracle."
+      },
+      "date": 1796256542000,
+      "after": "f875e03fee91d323"
+    },
+    {
+      "type": "add",
+      "id": "364e67dee333efe8",
+      "item": {
+        "type": "markdown",
+        "id": "364e67dee333efe8",
+        "text": "The same pattern appears in the physics: local clocks, joint closures, and a world assembled from events rather than a central grid. [[My Story]] traces the personal route; the [[Current Work]] pages trace the running code."
+      },
+      "date": 1796256543000,
+      "after": "597ccd8ceefc896e"
+    },
+    {
+      "type": "add",
+      "id": "4605adabbae3e1da",
+      "item": {
+        "type": "markdown",
+        "id": "4605adabbae3e1da",
+        "text": "- [Collective Optimization](https://github.com/rhovision-org/quantum-os/blob/main/Collective_Optimization.md)\n- [QuantumOS repository](https://github.com/rhovision-org/quantum-os)\n- [RhoGov repository](https://github.com/rhovision-org/rhogov)"
+      },
+      "date": 1796256544000,
+      "after": "364e67dee333efe8"
+    },
+    {
+      "type": "add",
+      "id": "21b6bc8b096c4247",
+      "item": {
+        "type": "markdown",
+        "id": "21b6bc8b096c4247",
+        "text": "[[Current Work]] · [[Welcome Visitors]]"
+      },
+      "date": 1796256545000,
+      "after": "4605adabbae3e1da"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "title": "NJIT, EIES, Murray Turoff & Roxanne Hiltz",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "cbdf76fe2fcc4831",
+      "text": "Then came **NJIT** — New Jersey Institute of Technology. This time I majored in computer science and minored in electrical engineering. That was where things got electric in a whole new way."
+    },
+    {
+      "type": "markdown",
+      "id": "f4efc05252b85fb4",
+      "text": "I landed in the world of computer-mediated communication, working with the true pioneers: **Murray Turoff**, the visionary who developed the first chat system, and **Roxanne Hiltz**, a brilliant social scientist who taught me rigorous scientific analysis. Murray said to me, “You can spend your whole life building one computer as smart as a human, or you can build a system that enables the collective intelligence among humans.” That became my new mission."
+    },
+    {
+      "type": "markdown",
+      "id": "5d81cfe9b4e5ac6e",
+      "text": "We built **EIES** — the Electronic Information Exchange System — one of the very first online conferencing systems in the world. We were literally inventing how humans talk to each other through machines before the internet was even a household word. At the time the chairman of the computer science department remarked, “Nobody will ever waste the power of a computer doing electronic mail.” We were far ahead of our time. We became a sort of true internet, connecting Mailnet, Bitnet, Arpanet, and the commercial packet-switched networks, introducing the internet to business. We developed SGML markup to tailor the user interface years before the World Wide Web and introduced forms (making the web interactive) and objects (XML) to the wider community. Our research results have largely been forgotten and only corroborated this century — often without crediting our work."
+    },
+    {
+      "type": "markdown",
+      "id": "6c2986fc4bcc8e38",
+      "text": "I developed the idea of an interface language called Interact, allowing second-order user programming. Groups developed groupware for their particular communication needs on top of EIES using Interact. Thousands of commands were developed largely by the users themselves."
+    },
+    {
+      "type": "markdown",
+      "id": "696bb20e7e319707",
+      "text": "Initially my computer experience made me valuable as a research assistant. I moved Murray into his office and set up his teletype terminal. I participated in the EIES design, and when funding came in I was hired as a programmer while continuing school part-time. It was an exciting time as the new graduate school of computer science was forming. Everyone was involved in everyone else’s research."
+    },
+    {
+      "type": "markdown",
+      "id": "4af8210d67d84c41",
+      "text": "I often had lunch with a group of physics professors, arguing fruitlessly that black holes were huge inside because time became space and there could be no singularity — the gravity at the center of any mass is necessarily zero. Gravity is local and quantum, as if spacetime itself were falling into masses and bending space ([BLACK-HOLES.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/BLACK-HOLES.md)). I tortured my physics professor with questions about electron interaction. We could get the answer, but never the *how* or *why*. Gradually I learned that each square root of minus one folded into a new dimension, but the folding was clearly half-spin, not the spin-one a photon was supposed to have. Finally he gave me the answer: the photon *was* half-spin, but the antiphoton going back in time (the history) was also half-spin, adding to spin one."
+    },
+    {
+      "type": "markdown",
+      "id": "c4f8bf8841830472",
+      "text": "In mathematics — differential equations, linear algebra, and graph theory — I got out of doing the homework by solving the extra-credit problems. I was the only one. I think other students resented me."
+    },
+    {
+      "type": "markdown",
+      "id": "d9635ba5ac8769a1",
+      "text": "My AI interest never faded. I became an expert in string languages and regular expressions. My senior project was a deductive prover meta-language employing second-order logic."
+    },
+    {
+      "type": "markdown",
+      "id": "12da7e76d5ab3cf3",
+      "text": "When I became director of EIES2 things became political. I am no good at politics and grant awards received for proposals I significantly contributed to got spent largely by other faculty members. I had insufficient funding to meet my objective and my work ended up satisfying the deliverables for other faculty whose projects failed. Eventually I had no funding and left NJIT. Independently I had continued the quest for collective intelligence developing the community WikiWorld which later became FreeTrust, Dividao, CoLab, and joined Rchain and became a director of the Digital live collective. All have faded into oblivion. It turns out I have not been an effective collaborator. But I have not given up."
+    },
+    {
+      "type": "markdown",
+      "id": "61bc4115e1d9ef24",
+      "text": "The fully decentralized smalltalk communication language we built is lost to history. it was intellectual property of our sponsors."
+    },
+    {
+      "type": "markdown",
+      "id": "f7a607d91a569068",
+      "text": "[[Marriage and the Next Chapter]] · [[My Story]] · [[Ultimate Reality conference]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "NJIT, EIES, Murray Turoff & Roxanne Hiltz",
+        "story": []
+      },
+      "date": 1796169840000
+    },
+    {
+      "type": "add",
+      "id": "cbdf76fe2fcc4831",
+      "item": {
+        "type": "markdown",
+        "id": "cbdf76fe2fcc4831",
+        "text": "Then came **NJIT** — New Jersey Institute of Technology. This time I majored in computer science and minored in electrical engineering. That was where things got electric in a whole new way."
+      },
+      "date": 1796169841000
+    },
+    {
+      "type": "add",
+      "id": "f4efc05252b85fb4",
+      "item": {
+        "type": "markdown",
+        "id": "f4efc05252b85fb4",
+        "text": "I landed in the world of computer-mediated communication, working with the true pioneers: **Murray Turoff**, the visionary who developed the first chat system, and **Roxanne Hiltz**, a brilliant social scientist who taught me rigorous scientific analysis. Murray said to me, “You can spend your whole life building one computer as smart as a human, or you can build a system that enables the collective intelligence among humans.” That became my new mission."
+      },
+      "date": 1796169842000,
+      "after": "cbdf76fe2fcc4831"
+    },
+    {
+      "type": "add",
+      "id": "5d81cfe9b4e5ac6e",
+      "item": {
+        "type": "markdown",
+        "id": "5d81cfe9b4e5ac6e",
+        "text": "We built **EIES** — the Electronic Information Exchange System — one of the very first online conferencing systems in the world. We were literally inventing how humans talk to each other through machines before the internet was even a household word. At the time the chairman of the computer science department remarked, “Nobody will ever waste the power of a computer doing electronic mail.” We were far ahead of our time. We became a sort of true internet, connecting Mailnet, Bitnet, Arpanet, and the commercial packet-switched networks, introducing the internet to business. We developed SGML markup to tailor the user interface years before the World Wide Web and introduced forms (making the web interactive) and objects (XML) to the wider community. Our research results have largely been forgotten and only corroborated this century — often without crediting our work."
+      },
+      "date": 1796169843000,
+      "after": "f4efc05252b85fb4"
+    },
+    {
+      "type": "add",
+      "id": "6c2986fc4bcc8e38",
+      "item": {
+        "type": "markdown",
+        "id": "6c2986fc4bcc8e38",
+        "text": "I developed the idea of an interface language called Interact, allowing second-order user programming. Groups developed groupware for their particular communication needs on top of EIES using Interact. Thousands of commands were developed largely by the users themselves."
+      },
+      "date": 1796169844000,
+      "after": "5d81cfe9b4e5ac6e"
+    },
+    {
+      "type": "add",
+      "id": "696bb20e7e319707",
+      "item": {
+        "type": "markdown",
+        "id": "696bb20e7e319707",
+        "text": "Initially my computer experience made me valuable as a research assistant. I moved Murray into his office and set up his teletype terminal. I participated in the EIES design, and when funding came in I was hired as a programmer while continuing school part-time. It was an exciting time as the new graduate school of computer science was forming. Everyone was involved in everyone else’s research."
+      },
+      "date": 1796169845000,
+      "after": "6c2986fc4bcc8e38"
+    },
+    {
+      "type": "add",
+      "id": "4af8210d67d84c41",
+      "item": {
+        "type": "markdown",
+        "id": "4af8210d67d84c41",
+        "text": "I often had lunch with a group of physics professors, arguing fruitlessly that black holes were huge inside because time became space and there could be no singularity — the gravity at the center of any mass is necessarily zero. Gravity is local and quantum, as if spacetime itself were falling into masses and bending space ([BLACK-HOLES.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/BLACK-HOLES.md)). I tortured my physics professor with questions about electron interaction. We could get the answer, but never the *how* or *why*. Gradually I learned that each square root of minus one folded into a new dimension, but the folding was clearly half-spin, not the spin-one a photon was supposed to have. Finally he gave me the answer: the photon *was* half-spin, but the antiphoton going back in time (the history) was also half-spin, adding to spin one."
+      },
+      "date": 1796169846000,
+      "after": "696bb20e7e319707"
+    },
+    {
+      "type": "add",
+      "id": "c4f8bf8841830472",
+      "item": {
+        "type": "markdown",
+        "id": "c4f8bf8841830472",
+        "text": "In mathematics — differential equations, linear algebra, and graph theory — I got out of doing the homework by solving the extra-credit problems. I was the only one. I think other students resented me."
+      },
+      "date": 1796169847000,
+      "after": "4af8210d67d84c41"
+    },
+    {
+      "type": "add",
+      "id": "d9635ba5ac8769a1",
+      "item": {
+        "type": "markdown",
+        "id": "d9635ba5ac8769a1",
+        "text": "My AI interest never faded. I became an expert in string languages and regular expressions. My senior project was a deductive prover meta-language employing second-order logic."
+      },
+      "date": 1796169848000,
+      "after": "c4f8bf8841830472"
+    },
+    {
+      "type": "add",
+      "id": "12da7e76d5ab3cf3",
+      "item": {
+        "type": "markdown",
+        "id": "12da7e76d5ab3cf3",
+        "text": "When I became director of EIES2 things became political. I am no good at politics and grant awards received for proposals I significantly contributed to got spent largely by other faculty members. I had insufficient funding to meet my objective and my work ended up satisfying the deliverables for other faculty whose projects failed. Eventually I had no funding and left NJIT. Independently I had continued the quest for collective intelligence developing the community WikiWorld which later became FreeTrust, Dividao, CoLab, and joined Rchain and became a director of the Digital live collective. All have faded into oblivion. It turns out I have not been an effective collaborator. But I have not given up."
+      },
+      "date": 1796169849000,
+      "after": "d9635ba5ac8769a1"
+    },
+    {
+      "type": "add",
+      "id": "61bc4115e1d9ef24",
+      "item": {
+        "type": "markdown",
+        "id": "61bc4115e1d9ef24",
+        "text": "The fully decentralized smalltalk communication language we built is lost to history. it was intellectual property of our sponsors."
+      },
+      "date": 1796169850000,
+      "after": "12da7e76d5ab3cf3"
+    },
+    {
+      "type": "add",
+      "id": "f7a607d91a569068",
+      "item": {
+        "type": "markdown",
+        "id": "f7a607d91a569068",
+        "text": "[[Marriage and the Next Chapter]] · [[My Story]] · [[Ultimate Reality conference]] · [[Welcome Visitors]]"
+      },
+      "date": 1796169851000,
+      "after": "61bc4115e1d9ef24"
+    }
+  ]
+}

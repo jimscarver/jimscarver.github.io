@@ -1,0 +1,62 @@
+{
+  "title": "Retirement — and the Real Work Begins",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "2308b01a5dbc9582",
+      "text": "When I retired, I was done. I realized my dreams would not be fulfilled in my lifetime, but I had planted the seeds. It was time to get out of the rat race of information technology and enjoy myself."
+    },
+    {
+      "type": "markdown",
+      "id": "34a5e7e54c7908f1",
+      "text": "That was the plan, anyway — until artificial intelligence came along and made the impossible possible."
+    },
+    {
+      "type": "markdown",
+      "id": "5822ced3ab8b57a2",
+      "text": "[[AT&T Shannon Research Labs]] · [[My Story]] · [[Rho calculus and RChain]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "Retirement — and the Real Work Begins",
+        "story": []
+      },
+      "date": 1796170080000
+    },
+    {
+      "type": "add",
+      "id": "2308b01a5dbc9582",
+      "item": {
+        "type": "markdown",
+        "id": "2308b01a5dbc9582",
+        "text": "When I retired, I was done. I realized my dreams would not be fulfilled in my lifetime, but I had planted the seeds. It was time to get out of the rat race of information technology and enjoy myself."
+      },
+      "date": 1796170081000
+    },
+    {
+      "type": "add",
+      "id": "34a5e7e54c7908f1",
+      "item": {
+        "type": "markdown",
+        "id": "34a5e7e54c7908f1",
+        "text": "That was the plan, anyway — until artificial intelligence came along and made the impossible possible."
+      },
+      "date": 1796170082000,
+      "after": "2308b01a5dbc9582"
+    },
+    {
+      "type": "add",
+      "id": "5822ced3ab8b57a2",
+      "item": {
+        "type": "markdown",
+        "id": "5822ced3ab8b57a2",
+        "text": "[[AT&T Shannon Research Labs]] · [[My Story]] · [[Rho calculus and RChain]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170083000,
+      "after": "34a5e7e54c7908f1"
+    }
+  ]
+}

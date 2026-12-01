@@ -1,0 +1,62 @@
+{
+  "title": "Welcome Visitors",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "447c3a0ba4683469",
+      "text": "Welcome to Jim Whitescarver's federated wiki. The pages are ordinary Federated Wiki JSON: one `{ title, story, journal }` per page, with the same item ids and journal history a room keeps."
+    },
+    {
+      "type": "markdown",
+      "id": "8ee1f7eeeb9107bd",
+      "text": "This copy is read-only. A quantum-os room is the editing surface: import the site, fork a page into your own scope, propose a change, and let the room's rule merge it. The room's copy keeps the Voices; the site publishes the canonical page."
+    },
+    {
+      "type": "markdown",
+      "id": "ba57b238f9de71f2",
+      "text": "### Start here\n\n* [[My Story]] — the knee lessons, EIES, RChain and the return.\n* [[Current Work]] — Quantum Logical Framework, QuantumOS, RhoGov, rholo and collective intelligence.\n* [[Origin Story]] — the proof-status path from the three rules to the Planck scale.\n* [About Jim](https://jimscarver.com/about/) — the portfolio.\n* [MyStory.md](https://jimscarver.com/mystory/) — the full personal story, rendered.\n\n### Use the same pages in a room\n\nIn a quantum-os room:\n\n`/wiki import-site https://jimscarver.com/system/sitemap.json`\n\nEvery page lands in the room under `ext-jimscarver.com/`. Reads are free; edits become forks; a proposal merges only after the room's approval rule is met."
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "Welcome Visitors",
+        "story": []
+      },
+      "date": 1796083200000
+    },
+    {
+      "type": "add",
+      "id": "447c3a0ba4683469",
+      "item": {
+        "type": "markdown",
+        "id": "447c3a0ba4683469",
+        "text": "Welcome to Jim Whitescarver's federated wiki. The pages are ordinary Federated Wiki JSON: one `{ title, story, journal }` per page, with the same item ids and journal history a room keeps."
+      },
+      "date": 1796083201000
+    },
+    {
+      "type": "add",
+      "id": "8ee1f7eeeb9107bd",
+      "item": {
+        "type": "markdown",
+        "id": "8ee1f7eeeb9107bd",
+        "text": "This copy is read-only. A quantum-os room is the editing surface: import the site, fork a page into your own scope, propose a change, and let the room's rule merge it. The room's copy keeps the Voices; the site publishes the canonical page."
+      },
+      "date": 1796083202000,
+      "after": "447c3a0ba4683469"
+    },
+    {
+      "type": "add",
+      "id": "ba57b238f9de71f2",
+      "item": {
+        "type": "markdown",
+        "id": "ba57b238f9de71f2",
+        "text": "### Start here\n\n* [[My Story]] — the knee lessons, EIES, RChain and the return.\n* [[Current Work]] — Quantum Logical Framework, QuantumOS, RhoGov, rholo and collective intelligence.\n* [[Origin Story]] — the proof-status path from the three rules to the Planck scale.\n* [About Jim](https://jimscarver.com/about/) — the portfolio.\n* [MyStory.md](https://jimscarver.com/mystory/) — the full personal story, rendered.\n\n### Use the same pages in a room\n\nIn a quantum-os room:\n\n`/wiki import-site https://jimscarver.com/system/sitemap.json`\n\nEvery page lands in the room under `ext-jimscarver.com/`. Reads are free; edits become forks; a proposal merges only after the room's approval rule is met."
+      },
+      "date": 1796083203000,
+      "after": "8ee1f7eeeb9107bd"
+    }
+  ]
+}

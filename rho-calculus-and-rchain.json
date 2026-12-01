@@ -1,0 +1,46 @@
+{
+  "title": "Rho calculus and RChain",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "0355c7a5e702a57f",
+      "text": "I was always seeking a better communication language both for human communication and modeling of quantum communication. Interact in EIES1 modeled machine human communication, EIES2 modeled object communication. My thinking was based on Hoare and Communicating Sequential Processes and then I ran across Greg Meredith who formally ran Microsoft process automation system, biztalk. he introduced me to Milner and pi calculus eventually the rho calculus he developed. the problem with all the process orchestration systems out there they were just mathematically wrong. This seemed like the ideal mathematical basis for my dream of EIES3 and modeling quantum interaction ([QuCalc.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/QuCalc.md)). It was to me, the operating system of a quantum computer. \nOn RChain With Dan Connoly we developed  ([Rgov](https://github.com/rhovision-org/rgov)) a totally secure user programable group communication prototype with rank order voting, chat, multisig wallets and trust networking. Unfortunately, like the rest of the communities I participated in, rchain died."
+    },
+    {
+      "type": "markdown",
+      "id": "6061a35bcc86429e",
+      "text": "[[Retirement — and the Real Work Begins]] · [[My Story]] · [[Today]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "Rho calculus and RChain",
+        "story": []
+      },
+      "date": 1796170140000
+    },
+    {
+      "type": "add",
+      "id": "0355c7a5e702a57f",
+      "item": {
+        "type": "markdown",
+        "id": "0355c7a5e702a57f",
+        "text": "I was always seeking a better communication language both for human communication and modeling of quantum communication. Interact in EIES1 modeled machine human communication, EIES2 modeled object communication. My thinking was based on Hoare and Communicating Sequential Processes and then I ran across Greg Meredith who formally ran Microsoft process automation system, biztalk. he introduced me to Milner and pi calculus eventually the rho calculus he developed. the problem with all the process orchestration systems out there they were just mathematically wrong. This seemed like the ideal mathematical basis for my dream of EIES3 and modeling quantum interaction ([QuCalc.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/QuCalc.md)). It was to me, the operating system of a quantum computer. \nOn RChain With Dan Connoly we developed  ([Rgov](https://github.com/rhovision-org/rgov)) a totally secure user programable group communication prototype with rank order voting, chat, multisig wallets and trust networking. Unfortunately, like the rest of the communities I participated in, rchain died."
+      },
+      "date": 1796170141000
+    },
+    {
+      "type": "add",
+      "id": "6061a35bcc86429e",
+      "item": {
+        "type": "markdown",
+        "id": "6061a35bcc86429e",
+        "text": "[[Retirement — and the Real Work Begins]] · [[My Story]] · [[Today]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170142000,
+      "after": "0355c7a5e702a57f"
+    }
+  ]
+}

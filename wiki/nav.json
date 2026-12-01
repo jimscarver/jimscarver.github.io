@@ -1,0 +1,50 @@
+{
+  "groups": [
+    {
+      "title": "Start",
+      "slugs": [
+        "welcome-visitors"
+      ]
+    },
+    {
+      "title": "My Story",
+      "slugs": [
+        "my-story",
+        "the-knee-lessons",
+        "school-days-and-the-family-business",
+        "widener-college",
+        "marriage-and-the-next-chapter",
+        "njit-eies-murray-turoff--roxanne-hiltz",
+        "ultimate-reality-conference",
+        "consulting-shannon-labs-and-the-patent",
+        "att-shannon-research-labs",
+        "retirement--and-the-real-work-begins",
+        "rho-calculus-and-rchain",
+        "today",
+        "the-dream-running"
+      ]
+    },
+    {
+      "title": "Current Work",
+      "slugs": [
+        "current-work",
+        "quantum-logical-framework",
+        "quantumos",
+        "rhogov",
+        "rholo",
+        "collective-intelligence"
+      ]
+    },
+    {
+      "title": "Origin Story",
+      "slugs": [
+        "origin-story",
+        "from-quantum-logic-to-collective-intelligence",
+        "kitada-local-time-and-electrodynamic-closure",
+        "my-dads-physics",
+        "the-ladder-of-principles",
+        "why-space-is-not-a-planck-lattice"
+      ]
+    }
+  ]
+}

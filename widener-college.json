@@ -1,0 +1,62 @@
+{
+  "title": "Widener College",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "c7811e8384e5b14c",
+      "text": "After high school I headed to **Widener College** (now Widener University). I majored in electrical engineering because I already “knew everything about computer science” (ha!). I had fun with analog computers that solved differential equations almost magically. One professor proved to us that the most data you could send over a phone line was 300 bits per second. I protested that you could hear a symphony over a phone which was thousands of bits. He thought I just didn’t get it."
+    },
+    {
+      "type": "markdown",
+      "id": "2270e11bde9006aa",
+      "text": "College seemed a waste of time — they were only teaching half-truths — so in 1968 I quit school and joined the hippie revolution. I hitched to California, lived in igloos and under bridges, and trekked the mountains around Aspen, Colorado. I did drugs and experienced the cosmic consciousness of the information universe. I realized that there was an independent quantum system at every distinct frequency and since any analog signal can be expressed exactly in discrete bits I concluded that the wave we saw was just the composite of quantum systems at each frequency. The quantum was not small, it is the only thing happening at every scale up to the size of the universe."
+    },
+    {
+      "type": "markdown",
+      "id": "5b36029fede5f9cd",
+      "text": "[[School Days and the Family Business]] · [[My Story]] · [[Marriage and the Next Chapter]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "Widener College",
+        "story": []
+      },
+      "date": 1796169720000
+    },
+    {
+      "type": "add",
+      "id": "c7811e8384e5b14c",
+      "item": {
+        "type": "markdown",
+        "id": "c7811e8384e5b14c",
+        "text": "After high school I headed to **Widener College** (now Widener University). I majored in electrical engineering because I already “knew everything about computer science” (ha!). I had fun with analog computers that solved differential equations almost magically. One professor proved to us that the most data you could send over a phone line was 300 bits per second. I protested that you could hear a symphony over a phone which was thousands of bits. He thought I just didn’t get it."
+      },
+      "date": 1796169721000
+    },
+    {
+      "type": "add",
+      "id": "2270e11bde9006aa",
+      "item": {
+        "type": "markdown",
+        "id": "2270e11bde9006aa",
+        "text": "College seemed a waste of time — they were only teaching half-truths — so in 1968 I quit school and joined the hippie revolution. I hitched to California, lived in igloos and under bridges, and trekked the mountains around Aspen, Colorado. I did drugs and experienced the cosmic consciousness of the information universe. I realized that there was an independent quantum system at every distinct frequency and since any analog signal can be expressed exactly in discrete bits I concluded that the wave we saw was just the composite of quantum systems at each frequency. The quantum was not small, it is the only thing happening at every scale up to the size of the universe."
+      },
+      "date": 1796169722000,
+      "after": "c7811e8384e5b14c"
+    },
+    {
+      "type": "add",
+      "id": "5b36029fede5f9cd",
+      "item": {
+        "type": "markdown",
+        "id": "5b36029fede5f9cd",
+        "text": "[[School Days and the Family Business]] · [[My Story]] · [[Marriage and the Next Chapter]] · [[Welcome Visitors]]"
+      },
+      "date": 1796169723000,
+      "after": "2270e11bde9006aa"
+    }
+  ]
+}
