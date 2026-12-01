@@ -20,10 +20,12 @@ exported from the quantum-os room is not overwritten by the next build.
 
 import argparse
 import hashlib
+import html
 import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import quote
 
 try:
     import markdown
@@ -42,6 +44,8 @@ SITE = "https://jimscarver.com"
 BLOB = "https://github.com/rhovision-org/quantum-logical-framework/blob/main/"
 BASE_DATE = 1796083200000  # 2026-12-01T00:00:00Z, in ms
 MAX_PAGE_BYTES = 120_000
+ISSUE_REPO = "https://github.com/jimscarver/jimscarver.github.io"
+PRINCIPLE = "Equal and opposite action. The universe cannot get free action from nowhere."
 
 
 def as_slug(title: str) -> str:
@@ -294,7 +298,9 @@ def site_hub() -> dict:
         "slug": "welcome-visitors",
         "blocks": [
             "Welcome to Jim Whitescarver's federated wiki. The pages are ordinary Federated Wiki JSON: one `{ title, story, journal }` per page, with the same item ids and journal history a room keeps.",
+            "**The rule underneath:** equal and opposite action. The universe cannot get free action from nowhere.",
             "This copy is read-only. A [quantum-os room](https://rhovision-org.github.io/quantum-os/) is the editing surface: import the site, fork a page into your own scope, propose a change, and let the room's rule merge it. The room's copy keeps the Voices; the site publishes the canonical page.",
+            "Every page is at `/<slug>.json`, with `/system/sitemap.json` for a whole-site import. The same page is also served at `/view/<slug>/` and `/<slug>.html` for any FedWiki interface that wants an HTML view; the footer of every page has the page-JSON link and the issue links.",
             "### Start here\n\n"
             "* [[My Story]] — the knee lessons, EIES, RChain and the return.\n"
             "* [[Current Work]] — Quantum Logical Framework, QuantumOS, RhoGov, rholo and collective intelligence.\n"
@@ -354,6 +360,245 @@ def render_story(page: dict, title_to_slug: dict[str, str]) -> str:
     return "\n".join(out)
 
 
+STATIC_CSS = """
+:root {
+  color-scheme: light dark;
+  --bg: #fcfbf7;
+  --fg: #1c1b18;
+  --muted: #5d5a52;
+  --rule: #d9d4c8;
+  --accent: #7a4a1f;
+  --card: #fffdf8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151513;
+    --fg: #f4f1e8;
+    --muted: #b9b4a8;
+    --rule: #3a3833;
+    --accent: #e0b07a;
+    --card: #1d1c19;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 1.06rem/1.7 Georgia, "Times New Roman", serif;
+}
+a { color: var(--accent); text-underline-offset: 0.15em; }
+.top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 1.1rem 1.4rem;
+  border-bottom: 1px solid var(--rule);
+  background: var(--card);
+}
+.brand {
+  color: var(--fg);
+  text-decoration: none;
+  font: 600 1.05rem/1.2 ui-sans-serif, system-ui, sans-serif;
+}
+.brand span { color: var(--accent); }
+.top-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font: 500 0.86rem/1.4 ui-sans-serif, system-ui, sans-serif;
+}
+.top-links a { color: var(--muted); text-decoration: none; }
+.top-links a:hover { color: var(--accent); text-decoration: underline; }
+main { max-width: 46rem; margin: 0 auto; padding: 2.4rem 1.25rem 4rem; }
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: var(--accent);
+  font: 600 0.78rem/1.2 ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+h1 { margin: 0 0 1.5rem; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.08; font-weight: 600; }
+.article h2, .article h3, .article h4 {
+  margin: 2.4rem 0 0.6rem;
+  line-height: 1.25;
+  font-weight: 600;
+  scroll-margin-top: 1rem;
+}
+.article h2 { font-size: 1.5rem; }
+.article h3 { font-size: 1.28rem; }
+.article p { margin: 0 0 1.05rem; }
+.article ul, .article ol { margin: 0 0 1.2rem; padding-left: 1.35rem; }
+.article li { margin: 0.4rem 0; }
+.article blockquote {
+  margin: 1.4rem 0;
+  padding: 0.2rem 1rem;
+  border-left: 3px solid var(--accent);
+  color: var(--muted);
+}
+.article code {
+  font: 0.88em/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+  overflow-wrap: anywhere;
+}
+.article pre {
+  overflow-x: auto;
+  padding: 0.9rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--rule);
+}
+.article hr { border: 0; border-top: 1px solid var(--rule); margin: 2.2rem 0; }
+.wiki-figure { margin: 2rem 0; }
+.wiki-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+}
+.wiki-figure figcaption {
+  margin-top: 0.4rem;
+  color: var(--muted);
+  font: 0.84rem/1.4 ui-sans-serif, system-ui, sans-serif;
+}
+.lede { color: var(--muted); font-size: 1.1rem; }
+.index { list-style: none; margin: 0 0 1.5rem; padding: 0; }
+.index li { margin: 0 0 0.85rem; }
+.index a { font-weight: 600; }
+.index span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+.page-foot {
+  margin-top: 3rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font: 0.88rem/1.55 ui-sans-serif, system-ui, sans-serif;
+}
+.page-foot p { margin: 0 0 0.6rem; }
+.principle {
+  padding-left: 0.8rem;
+  border-left: 3px solid var(--accent);
+  color: var(--fg);
+  font-style: italic;
+}
+.issues a { font-weight: 600; }
+.meta { font-size: 0.84rem; }
+@media print {
+  .top, .page-foot { display: none; }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  a { color: #000; }
+}
+"""
+
+
+def issue_links(title: str, slug: str) -> tuple[str, str, str, str]:
+    view = f"{SITE}/view/{slug}/"
+    json_url = f"{SITE}/{slug}.json"
+    body = f"Page: {title}\nView: {view}\nJSON: {json_url}\n\nWhat should change?\n"
+    add = f"{ISSUE_REPO}/issues/new?title={quote('Wiki: ' + title, safe='')}&body={quote(body, safe='')}"
+    update = f"{ISSUE_REPO}/issues?q={quote('is:issue \"' + title + '\"', safe='')}"
+    return view, json_url, add, update
+
+
+def static_shell(
+    title: str, description: str, canonical: str, body_html: str, footer_html: str, json_url: str = ""
+) -> str:
+    alternate = (
+        f'<link rel="alternate" type="application/json" href="{html.escape(json_url)}" title="fedWiki JSON">'
+        if json_url
+        else ""
+    )
+    return f"""<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{html.escape(title)} — Jim Whitescarver’s Wiki</title>
+    <meta name="description" content="{html.escape(description)}" />
+    <link rel="canonical" href="{html.escape(canonical)}" />
+    {alternate}
+    <style>{STATIC_CSS}</style>
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/">Jim Whitescarver<span>’s Wiki</span></a>
+      <nav class="top-links" aria-label="Site">
+        <a href="/view/">All pages</a>
+        <a href="/">Interactive reader</a>
+        <a href="/about/">About Jim</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow">Federated Wiki</p>
+      <h1>{html.escape(title)}</h1>
+      {body_html}
+      <footer class="page-foot">
+        {footer_html}
+      </footer>
+    </main>
+  </body>
+</html>
+"""
+
+
+def static_page(page: dict, slug: str, synopsis: str, story_html: str) -> str:
+    view, json_url, add, update = issue_links(page["title"], slug)
+    story_html = re.sub(r'href="#/([^"]+)"', lambda m: f'href="/view/{m.group(1)}/"', story_html)
+    body = f'<article class="article">{story_html}</article>'
+    footer = (
+        f'<p class="principle">{PRINCIPLE}</p>'
+        f'<p class="issues">Page issue: <a href="{add}">Add issue</a> · '
+        f'<a href="{update}">Update issue</a></p>'
+        f'<p class="meta"><a href="/{slug}.json">Page JSON</a> · '
+        f'<a href="/view/">All pages</a> · <a href="/">Interactive reader</a></p>'
+    )
+    return static_shell(page["title"], synopsis, view, body, footer, json_url)
+
+
+def view_index(specs: list[dict]) -> str:
+    groups: list[tuple[str, list[dict]]] = []
+    for spec in sorted(specs, key=lambda s: s["order"]):
+        if not groups or groups[-1][0] != spec["group"]:
+            groups.append((spec["group"], []))
+        groups[-1][1].append(spec)
+    chunks = []
+    for group, items in groups:
+        chunks.append(f'<section><h2>{html.escape(group)}</h2><ul class="index">')
+        for spec in items:
+            chunks.append(
+                f'<li><a href="/view/{spec["slug"]}/">{html.escape(spec["title"])}</a>'
+                f'<span>{html.escape(spec["synopsis"])}</span></li>'
+            )
+        chunks.append("</ul></section>")
+    body = (
+        '<p class="lede">Every page is ordinary Federated Wiki JSON. Open the '
+        '<a href="/">interactive reader</a>, or use the standard '
+        '<code>/view/&lt;slug&gt;/</code> view. The whole site is at '
+        '<a href="/system/sitemap.json">system/sitemap.json</a>.</p>' + "".join(chunks)
+    )
+    issue = (
+        f"{ISSUE_REPO}/issues/new?title={quote('Wiki site issue', safe='')}"
+        f"&body={quote('Page: all pages\nURL: ' + SITE + '/view/\n\nWhat should change?\n', safe='')}"
+    )
+    footer = (
+        f'<p class="principle">{PRINCIPLE}</p>'
+        f'<p class="issues">Site issue: <a href="{issue}">Add issue</a></p>'
+        f'<p class="meta"><a href="/system/sitemap.json">system/sitemap.json</a> · '
+        f'<a href="/">Interactive reader</a></p>'
+    )
+    return static_shell(
+        "All Pages",
+        "Every page in Jim Whitescarver’s Federated Wiki.",
+        f"{SITE}/view/",
+        body,
+        footer,
+    )
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--refresh", action="store_true", help="regenerate pages from sources")
@@ -399,17 +644,26 @@ def main() -> None:
             raise SystemExit(f"{p['slug']}.json is over the {MAX_PAGE_BYTES} byte room limit")
         (PAGES / f"{p['slug']}.json").write_text(raw, encoding="utf-8")
         (ROOT / f"{p['slug']}.json").write_text(raw, encoding="utf-8")
-        (RENDER / f"{p['slug']}.html").write_text(render_story(page, title_to_slug), encoding="utf-8")
+        story_html = render_story(page, title_to_slug)
+        (RENDER / f"{p['slug']}.html").write_text(story_html, encoding="utf-8")
+        static_html = static_page(page, p["slug"], p["synopsis"], story_html)
+        (ROOT / f"{p['slug']}.html").write_text(static_html, encoding="utf-8")
+        (ROOT / "view" / p["slug"]).mkdir(parents=True, exist_ok=True)
+        (ROOT / "view" / p["slug"] / "index.html").write_text(static_html, encoding="utf-8")
         sitemap.append(
             {
                 "slug": p["slug"],
                 "title": page["title"],
-                "date": page["journal"][0]["date"],
+                "date": page["journal"][-1]["date"],
                 "synopsis": p["synopsis"],
                 "group": p["group"],
                 "order": p["order"],
             }
         )
+
+    (ROOT / "view").mkdir(parents=True, exist_ok=True)
+    (ROOT / "view" / "index.html").write_text(view_index(built), encoding="utf-8")
+
 
     (ROOT / "system" / "sitemap.json").write_text(
         json.dumps(sitemap, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"

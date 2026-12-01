@@ -5,17 +5,25 @@ own `{ title, story, journal }` JSON, served at the domain root:
 
 - `https://jimscarver.com/<slug>.json` — one page
 - `https://jimscarver.com/system/sitemap.json` — the whole site
+- `https://jimscarver.com/<slug>.html` — that page, rendered without JavaScript
+- `https://jimscarver.com/view/<slug>/` — the standard FedWiki HTML view
+- `https://jimscarver.com/view/` — every page
 - `https://jimscarver.com/` — the read-only wiki reader
 - `https://jimscarver.com/about/` — the portfolio
 - `https://jimscarver.com/mystory/` — the rendered `MyStory.md`
+
+Any FedWiki client can read the JSON and the sitemap. The site's reader and the
+static views are conveniences on top; they are not a private format.
 
 ## Build
 
     python3 -m pip install --target .wiki-libs markdown
     PYTHONPATH=.wiki-libs python3 wiki/build_wiki.py
+    PYTHONPATH=.wiki-libs python3 scripts/build_mystory.py
 
 This writes `wiki/pages/<slug>.json`, `wiki/render/<slug>.html`, the root
-`<slug>.json` files, `system/sitemap.json`, `wiki/nav.json` and `wiki/index.json`.
+`<slug>.json` and `<slug>.html` files, the `view/<slug>/` pages,
+`system/sitemap.json`, `wiki/nav.json` and `wiki/index.json`.
 
 `wiki/pages/` is the page set of record. An existing page is **kept** on the next
 build, so a page exported from a quantum-os room is not overwritten. Pass
@@ -50,6 +58,17 @@ To publish a room page back to the site:
 
 There is no live publish-back bridge yet. The room is where updates are saved;
 the site is the published copy until a page is exported and committed.
+
+## Footer and issues
+
+Every page footer carries the rule underneath the physics and the wiki:
+
+> Equal and opposite action. The universe cannot get free action from nowhere.
+
+It also carries **Add issue** and **Update issue** links. The first opens a new
+issue in the site repository with the page title, `/view/<slug>/` URL and JSON
+URL filled in; the second searches the existing issues for that title. The
+`mystory/` page carries the same pair pointed at the QLF repository.
 
 ## Page rules
 

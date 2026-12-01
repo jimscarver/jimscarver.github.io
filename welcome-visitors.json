@@ -9,11 +9,21 @@
     {
       "type": "markdown",
       "id": "8ee1f7eeeb9107bd",
-      "text": "This copy is read-only. A [quantum-os room](https://rhovision-org.github.io/quantum-os/) is the editing surface: import the site, fork a page into your own scope, propose a change, and let the room's rule merge it. The room's copy keeps the Voices; the site publishes the canonical page."
+      "text": "**The rule underneath:** equal and opposite action. The universe cannot get free action from nowhere."
     },
     {
       "type": "markdown",
       "id": "ba57b238f9de71f2",
+      "text": "This copy is read-only. A [quantum-os room](https://rhovision-org.github.io/quantum-os/) is the editing surface: import the site, fork a page into your own scope, propose a change, and let the room's rule merge it. The room's copy keeps the Voices; the site publishes the canonical page."
+    },
+    {
+      "type": "markdown",
+      "id": "5d7b9626add11785",
+      "text": "Every page is at `/<slug>.json`, with `/system/sitemap.json` for a whole-site import. The same page is also served at `/view/<slug>/` and `/<slug>.html` for any FedWiki interface that wants an HTML view; the footer of every page has the page-JSON link and the issue links."
+    },
+    {
+      "type": "markdown",
+      "id": "6483be3c2370ce32",
       "text": "### Start here\n\n* [[My Story]] — the knee lessons, EIES, RChain and the return.\n* [[Current Work]] — Quantum Logical Framework, QuantumOS, RhoGov, rholo and collective intelligence.\n* [[Origin Story]] — the proof-status path from the three rules to the Planck scale.\n* [About Jim](https://jimscarver.com/about/) — the portfolio.\n* [MyStory.md](https://jimscarver.com/mystory/) — the full personal story, rendered.\n\n### Use the same pages in a room\n\nIn a [quantum-os room](https://rhovision-org.github.io/quantum-os/):\n\n`/wiki import-site https://jimscarver.com/system/sitemap.json`\n\nEvery page lands in the room under `ext-jimscarver.com/`. Reads are free; edits become forks; a proposal merges only after the room's approval rule is met."
     }
   ],
@@ -42,7 +52,7 @@
       "item": {
         "type": "markdown",
         "id": "8ee1f7eeeb9107bd",
-        "text": "This copy is read-only. A [quantum-os room](https://rhovision-org.github.io/quantum-os/) is the editing surface: import the site, fork a page into your own scope, propose a change, and let the room's rule merge it. The room's copy keeps the Voices; the site publishes the canonical page."
+        "text": "**The rule underneath:** equal and opposite action. The universe cannot get free action from nowhere."
       },
       "date": 1796083202000,
       "after": "447c3a0ba4683469"
@@ -53,10 +63,32 @@
       "item": {
         "type": "markdown",
         "id": "ba57b238f9de71f2",
-        "text": "### Start here\n\n* [[My Story]] — the knee lessons, EIES, RChain and the return.\n* [[Current Work]] — Quantum Logical Framework, QuantumOS, RhoGov, rholo and collective intelligence.\n* [[Origin Story]] — the proof-status path from the three rules to the Planck scale.\n* [About Jim](https://jimscarver.com/about/) — the portfolio.\n* [MyStory.md](https://jimscarver.com/mystory/) — the full personal story, rendered.\n\n### Use the same pages in a room\n\nIn a [quantum-os room](https://rhovision-org.github.io/quantum-os/):\n\n`/wiki import-site https://jimscarver.com/system/sitemap.json`\n\nEvery page lands in the room under `ext-jimscarver.com/`. Reads are free; edits become forks; a proposal merges only after the room's approval rule is met."
+        "text": "This copy is read-only. A [quantum-os room](https://rhovision-org.github.io/quantum-os/) is the editing surface: import the site, fork a page into your own scope, propose a change, and let the room's rule merge it. The room's copy keeps the Voices; the site publishes the canonical page."
       },
       "date": 1796083203000,
       "after": "8ee1f7eeeb9107bd"
+    },
+    {
+      "type": "add",
+      "id": "5d7b9626add11785",
+      "item": {
+        "type": "markdown",
+        "id": "5d7b9626add11785",
+        "text": "Every page is at `/<slug>.json`, with `/system/sitemap.json` for a whole-site import. The same page is also served at `/view/<slug>/` and `/<slug>.html` for any FedWiki interface that wants an HTML view; the footer of every page has the page-JSON link and the issue links."
+      },
+      "date": 1796083204000,
+      "after": "ba57b238f9de71f2"
+    },
+    {
+      "type": "add",
+      "id": "6483be3c2370ce32",
+      "item": {
+        "type": "markdown",
+        "id": "6483be3c2370ce32",
+        "text": "### Start here\n\n* [[My Story]] — the knee lessons, EIES, RChain and the return.\n* [[Current Work]] — Quantum Logical Framework, QuantumOS, RhoGov, rholo and collective intelligence.\n* [[Origin Story]] — the proof-status path from the three rules to the Planck scale.\n* [About Jim](https://jimscarver.com/about/) — the portfolio.\n* [MyStory.md](https://jimscarver.com/mystory/) — the full personal story, rendered.\n\n### Use the same pages in a room\n\nIn a [quantum-os room](https://rhovision-org.github.io/quantum-os/):\n\n`/wiki import-site https://jimscarver.com/system/sitemap.json`\n\nEvery page lands in the room under `ext-jimscarver.com/`. Reads are free; edits become forks; a proposal merges only after the room's approval rule is met."
+      },
+      "date": 1796083205000,
+      "after": "5d7b9626add11785"
     }
   ]
 }
