@@ -70,6 +70,7 @@ JSON, so any FedWiki interface still reads them without knowing about the chain.
 
 From `quantum-os/scripts/qos-cli`:
 
+    npm install
     node anchor-wiki.mjs --site /path/to/jimscarver.github.io \
       --key-file ~/.config/quantum-os/wiki-anchor.key
 
