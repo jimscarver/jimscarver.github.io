@@ -595,9 +595,11 @@ def view_index(specs: list[dict]) -> str:
         f"{ISSUE_REPO}/issues/new?title={quote('Wiki site issue', safe='')}"
         f"&body={quote('Page: all pages\nURL: ' + SITE + '/view/\n\nWhat should change?\n', safe='')}"
     )
+    update = f"{ISSUE_REPO}/issues?q={quote('is:issue \"Wiki\"', safe='')}"
     footer = (
         f'<p class="principle">{PRINCIPLE}</p>'
-        f'<p class="issues">Site issue: <a href="{issue}">Add issue</a></p>'
+        f'<p class="issues">Site issue: <a href="{issue}">Add issue</a> · '
+        f'<a href="{update}">Update issue</a></p>'
         f'<p class="meta"><a href="/system/sitemap.json">system/sitemap.json</a> · '
         f'<a href="/">Interactive reader</a></p>'
     )
