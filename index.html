@@ -141,6 +141,11 @@
         border-radius: 3px;
         background: var(--card);
       }
+      .search-nav-empty {
+        margin: 0.4rem 0 0;
+        color: var(--muted);
+        font: 0.84rem/1.45 ui-sans-serif, system-ui, sans-serif;
+      }
       .search-result {
         display: block;
         padding: 0.6rem 0.65rem;
@@ -384,13 +389,14 @@
     </div>
     <script>
       (() => {
-        const state = { sitemap: [], byTitle: new Map(), bySlug: new Map(), anchor: null, search: [] };
+        const state = { sitemap: [], byTitle: new Map(), bySlug: new Map(), anchor: null, search: [], nav: null };
         const $ = (s) => document.querySelector(s);
 
         const esc = (s) =>
           String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
         function renderNav(nav) {
+          state.nav = nav;
           const groups = nav?.groups?.length
             ? nav.groups
             : [...new Set(state.sitemap.map((e) => e.group || "Pages"))].map((g) => ({
@@ -456,6 +462,26 @@
           if (input) input.setAttribute("aria-expanded", "false");
         }
 
+        function renderSearchNav(hits, query) {
+          const nav = $("#nav");
+          if (!nav) return;
+          if (!query) {
+            renderNav(state.nav);
+            return;
+          }
+          if (!hits.length) {
+            nav.innerHTML = `<p class="search-nav-empty">No pages match “${esc(query)}”.</p>`;
+            return;
+          }
+          const items = hits
+            .map(
+              ({ page }) =>
+                `<li><a href="#/${encodeURIComponent(page.slug)}" data-slug="${esc(page.slug)}">${esc(page.title)}</a></li>`,
+            )
+            .join("");
+          nav.innerHTML = `<section class="search-matches"><h2>Matches</h2><ul>${items}</ul></section>`;
+        }
+
         function renderSearch() {
           const input = $("#search-input");
           const results = $("#search-results");
@@ -469,6 +495,7 @@
             results.hidden = true;
             status.textContent = "";
             input.setAttribute("aria-expanded", "false");
+            renderSearchNav([], "");
             return;
           }
           const terms = query.toLowerCase().split(/\s+/).filter(Boolean).slice(0, 8);
@@ -488,6 +515,7 @@
             hits.push({ page, score, snippet: searchSnippet(body || synopsis, terms) });
           }
           hits.sort((a, b) => b.score - a.score || a.page.title.localeCompare(b.page.title));
+          renderSearchNav(hits, query);
           const shown = hits.slice(0, SEARCH_LIMIT);
           if (!shown.length) {
             results.innerHTML = "";
@@ -531,11 +559,8 @@
                 first.focus();
               }
             } else if (event.key === "Enter") {
-              const first = results.querySelector("a[data-search-slug]");
-              if (first) {
-                event.preventDefault();
-                first.click();
-              }
+              event.preventDefault();
+              renderSearch();
             }
           });
           clear.addEventListener("click", () => {
@@ -545,7 +570,7 @@
           });
           form.addEventListener("submit", (event) => {
             event.preventDefault();
-            results.querySelector("a[data-search-slug]")?.click();
+            renderSearch();
           });
           results.addEventListener("click", (event) => {
             if (event.target.closest("a[data-search-slug]")) closeSearchResults();
@@ -556,9 +581,6 @@
               input.value = "";
               renderSearch();
             }
-          });
-          document.addEventListener("pointerdown", (event) => {
-            if (!form.contains(event.target)) closeSearchResults();
           });
         }
 
