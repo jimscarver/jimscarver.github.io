@@ -1,5 +1,7 @@
 # The wiki build
 
+> Setting up a new site? Start with the end-to-end [SETUP.md](../SETUP.md).
+
 The site is a static [Federated Wiki](http://fed.wiki.org). Every page is fedWiki's
 own `{ title, story, journal }` JSON, served at the domain root:
 
