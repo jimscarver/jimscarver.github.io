@@ -879,6 +879,19 @@ def anchors_page(anchor: dict | None, specs: list[dict]) -> str:
     )
 
 
+def search_text(page: dict) -> str:
+    """Plain text for the client-side search index."""
+    parts = []
+    for item in page.get("story", []):
+        if item.get("type") == "image":
+            text = item.get("caption", "")
+        else:
+            text = plain_text(item.get("text", ""))
+        if text:
+            parts.append(text)
+    return " ".join(parts)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--refresh", action="store_true", help="regenerate pages from sources")
@@ -918,6 +931,7 @@ def main() -> None:
         raise SystemExit("duplicate slug")
 
     sitemap, catalog = [], []
+    search = []
     for p in sorted(built, key=lambda x: x["order"]):
         page = p["page"]
         raw = json.dumps(page, indent=2, ensure_ascii=False) + "\n"
@@ -931,6 +945,15 @@ def main() -> None:
         (ROOT / f"{p['slug']}.html").write_text(static_html, encoding="utf-8")
         (ROOT / "view" / p["slug"]).mkdir(parents=True, exist_ok=True)
         (ROOT / "view" / p["slug"] / "index.html").write_text(static_html, encoding="utf-8")
+        search.append(
+            {
+                "slug": p["slug"],
+                "title": page["title"],
+                "synopsis": p["synopsis"],
+                "group": p["group"],
+                "text": search_text(page),
+            }
+        )
         sitemap.append(
             {
                 "slug": p["slug"],
@@ -959,6 +982,9 @@ def main() -> None:
 
     (ROOT / "system" / "sitemap.json").write_text(
         json.dumps(sitemap, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+    )
+    (ROOT / "wiki" / "search.json").write_text(
+        json.dumps(search, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
 
     groups: list[dict] = []
