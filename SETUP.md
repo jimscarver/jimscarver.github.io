@@ -163,6 +163,7 @@ The build writes:
 - `view/index.html` — all pages.
 - `system/sitemap.json` — the canonical FedWiki sitemap.
 - `wiki/nav.json` and `wiki/index.json` — reader navigation and catalogue.
+- `wiki/search.json` — client-side search index for the reader.
 - `anchors/index.html` — the anchor verifier (it shows a not-anchored state when no snapshot exists).
 
 `scripts/build_mystory.py` additionally writes `mystory/index.html`. The
@@ -502,6 +503,7 @@ Check the canonical sitemap and a page:
 
 ```sh
 curl -fsS http://127.0.0.1:8080/system/sitemap.json | jq 'length'
+curl -fsS http://127.0.0.1:8080/wiki/search.json | jq 'length'
 curl -fsS http://127.0.0.1:8080/welcome-visitors.json \
   | jq '{title, story: (.story | length), journal: (.journal | length)}'
 ```
@@ -577,7 +579,8 @@ Expected:
 │   ├── pages/                page set of record (room exports live here)
 │   ├── render/               generated reader HTML
 │   ├── nav.json              generated reader navigation
-│   └── index.json            generated reader catalogue
+│   ├── index.json            generated reader catalogue
+│   └── search.json           generated client-side search index
 ├── scripts/
 │   └── build_mystory.py      full MyStory.md renderer
 ├── system/

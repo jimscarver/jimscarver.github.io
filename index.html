@@ -83,6 +83,100 @@
         padding: 0.35rem 0.65rem;
         cursor: pointer;
       }
+      .search {
+        margin: 0 0 1.4rem;
+        padding: 0 0 1.1rem;
+        border-bottom: 1px solid var(--rule);
+      }
+      .search label {
+        display: block;
+        margin: 0 0 0.4rem;
+        font: 600 0.72rem/1.3 ui-sans-serif, system-ui, sans-serif;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+      .search-box { position: relative; }
+      .search input {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 0.55rem 2rem 0.55rem 0.65rem;
+        border: 1px solid var(--rule);
+        border-radius: 3px;
+        background: var(--card);
+        color: var(--fg);
+        font: 0.94rem/1.4 ui-sans-serif, system-ui, sans-serif;
+        outline: none;
+      }
+      .search input:focus {
+        border-color: var(--accent);
+        box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 18%, transparent);
+      }
+      .search input::-webkit-search-cancel-button { display: none; }
+      .search-clear {
+        position: absolute;
+        top: 50%;
+        right: 0.3rem;
+        transform: translateY(-50%);
+        border: 0;
+        background: transparent;
+        color: var(--muted);
+        font-size: 1.15rem;
+        line-height: 1;
+        padding: 0.2rem 0.35rem;
+        cursor: pointer;
+      }
+      .search-clear:hover { color: var(--fg); }
+      .search-status {
+        min-height: 1.1rem;
+        margin: 0.4rem 0 0;
+        color: var(--muted);
+        font: 0.78rem/1.4 ui-sans-serif, system-ui, sans-serif;
+      }
+      .search-results {
+        max-height: 55vh;
+        overflow: auto;
+        margin-top: 0.45rem;
+        border: 1px solid var(--rule);
+        border-radius: 3px;
+        background: var(--card);
+      }
+      .search-result {
+        display: block;
+        padding: 0.6rem 0.65rem;
+        border-bottom: 1px solid var(--rule);
+        text-decoration: none;
+        color: var(--fg);
+      }
+      .search-result:last-child { border-bottom: 0; }
+      .search-result:hover,
+      .search-result:focus {
+        background: color-mix(in srgb, var(--accent) 8%, var(--card));
+        outline: none;
+      }
+      .search-result-title {
+        display: block;
+        font: 600 0.9rem/1.3 ui-sans-serif, system-ui, sans-serif;
+      }
+      .search-result-group {
+        display: block;
+        margin-top: 0.12rem;
+        color: var(--muted);
+        font: 0.7rem/1.3 ui-sans-serif, system-ui, sans-serif;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      .search-snippet {
+        display: block;
+        margin-top: 0.3rem;
+        color: var(--muted);
+        font: 0.82rem/1.45 ui-sans-serif, system-ui, sans-serif;
+      }
+      .search-snippet mark {
+        background: color-mix(in srgb, var(--accent) 22%, transparent);
+        color: var(--fg);
+        padding: 0 0.08em;
+      }
       .shell {
         display: grid;
         grid-template-columns: 15.5rem minmax(0, 1fr);
@@ -239,6 +333,24 @@
     </header>
     <div class="shell">
       <aside class="side">
+        <form class="search" id="search-form" role="search">
+          <label for="search-input">Search pages</label>
+          <div class="search-box">
+            <input
+              id="search-input"
+              type="search"
+              name="q"
+              placeholder="Title or text…"
+              autocomplete="off"
+              spellcheck="false"
+              aria-controls="search-results"
+              aria-expanded="false"
+            />
+            <button class="search-clear" id="search-clear" type="button" aria-label="Clear search" hidden>×</button>
+          </div>
+          <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
+          <div class="search-results" id="search-results" hidden></div>
+        </form>
         <nav id="nav" aria-label="Wiki pages"></nav>
         <div class="side-note">
           <p>This is a static Federated Wiki. The pages are the same JSON a quantum-os room keeps.</p>
@@ -272,7 +384,7 @@
     </div>
     <script>
       (() => {
-        const state = { sitemap: [], byTitle: new Map(), bySlug: new Map(), anchor: null };
+        const state = { sitemap: [], byTitle: new Map(), bySlug: new Map(), anchor: null, search: [] };
         const $ = (s) => document.querySelector(s);
 
         const esc = (s) =>
@@ -298,6 +410,156 @@
               return `<section><h2>${esc(g.title)}</h2><ul>${items}</ul></section>`;
             })
             .join("");
+        }
+
+        const SEARCH_LIMIT = 12;
+
+        function searchSnippet(text, terms) {
+          const source = String(text || "").replace(/\s+/g, " ").trim();
+          if (!source) return "";
+          const lower = source.toLowerCase();
+          let hit = -1;
+          for (const term of terms) {
+            const at = lower.indexOf(term);
+            if (at >= 0 && (hit < 0 || at < hit)) hit = at;
+          }
+          let start = Math.max(0, hit >= 0 ? hit - 70 : 0);
+          let end = Math.min(source.length, start + 220);
+          if (start > 0) {
+            const space = source.indexOf(" ", start);
+            if (space >= 0 && space < start + 30) start = space + 1;
+          }
+          if (end < source.length) {
+            const space = source.lastIndexOf(" ", end);
+            if (space > start) end = space;
+          }
+          let snippet = source.slice(start, end).trim();
+          if (start > 0) snippet = `… ${snippet}`;
+          if (end < source.length) snippet = `${snippet} …`;
+          return snippet;
+        }
+
+        function searchMarked(text, terms) {
+          let html = esc(text);
+          for (const term of terms) {
+            const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+            if (!escaped) continue;
+            html = html.replace(new RegExp(`(${escaped})`, "gi"), "<mark>$1</mark>");
+          }
+          return html;
+        }
+
+        function closeSearchResults() {
+          const results = $("#search-results");
+          const input = $("#search-input");
+          if (results) results.hidden = true;
+          if (input) input.setAttribute("aria-expanded", "false");
+        }
+
+        function renderSearch() {
+          const input = $("#search-input");
+          const results = $("#search-results");
+          const status = $("#search-status");
+          const clear = $("#search-clear");
+          if (!input || !results || !status || !clear) return;
+          const query = input.value.trim();
+          clear.hidden = !query;
+          if (!query) {
+            results.innerHTML = "";
+            results.hidden = true;
+            status.textContent = "";
+            input.setAttribute("aria-expanded", "false");
+            return;
+          }
+          const terms = query.toLowerCase().split(/\s+/).filter(Boolean).slice(0, 8);
+          const hits = [];
+          for (const page of state.search) {
+            const title = String(page.title || "");
+            const synopsis = String(page.synopsis || "");
+            const body = String(page.text || "");
+            const haystack = `${title} ${synopsis} ${body}`.toLowerCase();
+            if (!terms.every((term) => haystack.includes(term))) continue;
+            let score = 0;
+            for (const term of terms) {
+              if (title.toLowerCase().includes(term)) score += 20;
+              else if (synopsis.toLowerCase().includes(term)) score += 8;
+              else score += 1;
+            }
+            hits.push({ page, score, snippet: searchSnippet(body || synopsis, terms) });
+          }
+          hits.sort((a, b) => b.score - a.score || a.page.title.localeCompare(b.page.title));
+          const shown = hits.slice(0, SEARCH_LIMIT);
+          if (!shown.length) {
+            results.innerHTML = "";
+            results.hidden = true;
+            status.textContent = `No pages match “${query}”.`;
+            input.setAttribute("aria-expanded", "false");
+            return;
+          }
+          status.textContent = `${hits.length} page${hits.length === 1 ? "" : "s"} for “${query}”`;
+          results.innerHTML = shown
+            .map(
+              ({ page, snippet }) =>
+                `<a class="search-result" href="#/${encodeURIComponent(page.slug)}" data-search-slug="${esc(page.slug)}">` +
+                `<span class="search-result-title">${searchMarked(page.title, terms)}</span>` +
+                `<span class="search-result-group">${esc(page.group || "Page")}</span>` +
+                `<span class="search-snippet">${searchMarked(snippet || page.synopsis || "", terms)}</span>` +
+                `</a>`,
+            )
+            .join("");
+          results.hidden = false;
+          input.setAttribute("aria-expanded", "true");
+        }
+
+        function bindSearch() {
+          const form = $("#search-form");
+          const input = $("#search-input");
+          const results = $("#search-results");
+          const clear = $("#search-clear");
+          if (!form || !input || !results || !clear) return;
+          input.addEventListener("input", renderSearch);
+          input.addEventListener("search", renderSearch);
+          input.addEventListener("keydown", (event) => {
+            if (event.key === "Escape") {
+              input.value = "";
+              renderSearch();
+              input.blur();
+            } else if (event.key === "ArrowDown") {
+              const first = results.querySelector("a[data-search-slug]");
+              if (first) {
+                event.preventDefault();
+                first.focus();
+              }
+            } else if (event.key === "Enter") {
+              const first = results.querySelector("a[data-search-slug]");
+              if (first) {
+                event.preventDefault();
+                first.click();
+              }
+            }
+          });
+          clear.addEventListener("click", () => {
+            input.value = "";
+            renderSearch();
+            input.focus();
+          });
+          form.addEventListener("submit", (event) => {
+            event.preventDefault();
+            results.querySelector("a[data-search-slug]")?.click();
+          });
+          results.addEventListener("click", (event) => {
+            if (event.target.closest("a[data-search-slug]")) closeSearchResults();
+          });
+          results.addEventListener("keydown", (event) => {
+            if (event.key === "Escape") {
+              input.focus();
+              input.value = "";
+              renderSearch();
+            }
+          });
+          document.addEventListener("pointerdown", (event) => {
+            if (!form.contains(event.target)) closeSearchResults();
+          });
         }
 
         function currentSlug() {
@@ -372,7 +634,7 @@
         }
 
         async function boot() {
-          const [sitemap, nav, anchor] = await Promise.all([
+          const [sitemap, nav, anchor, searchIndex] = await Promise.all([
             fetch("/system/sitemap.json", { cache: "no-cache" }).then((r) => {
               if (!r.ok) throw new Error(`sitemap HTTP ${r.status}`);
               return r.json();
@@ -381,12 +643,20 @@
             fetch("/system/anchors.json", { cache: "no-cache" })
               .then((r) => (r.ok ? r.json() : null))
               .catch(() => null),
+            fetch("/wiki/search.json", { cache: "no-cache" })
+              .then((r) => (r.ok ? r.json() : []))
+              .catch(() => []),
           ]);
           state.sitemap = sitemap;
           state.anchor = anchor;
           state.bySlug = new Map(sitemap.map((e) => [e.slug, e]));
           state.byTitle = new Map(sitemap.map((e) => [e.title, e.slug]));
+          state.search = Array.isArray(searchIndex) && searchIndex.length
+            ? searchIndex
+            : sitemap.map((e) => ({ ...e, group: e.group || "Page", text: "" }));
           renderNav(nav);
+          bindSearch();
+          renderSearch();
           document.querySelector(".nav-toggle")?.addEventListener("click", (e) => {
             const open = document.body.classList.toggle("nav-open");
             e.currentTarget.setAttribute("aria-expanded", String(open));
