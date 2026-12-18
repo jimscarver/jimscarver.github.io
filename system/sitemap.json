@@ -247,13 +247,18 @@
   {
     "slug": "jimbot",
     "title": "Jimbot",
-    "date": 1796256674000,
+    "date": 1796256679000,
     "synopsis": "An AI that speaks for Jim, from his own story and his own words. A pre-trial experiment.",
     "links": {
-      "my-story": "c375d157c55763ed",
-      "quantumos": "62086242586effec",
-      "current-work": "5c0040d62bef845f",
-      "welcome-visitors": "5c0040d62bef845f"
+      "my-story": "2b6a2caf0f31bbfa",
+      "quantum-logical-framework": "3378cd22138411ba",
+      "origin-story": "3378cd22138411ba",
+      "quantumos": "3378cd22138411ba",
+      "rholo": "3378cd22138411ba",
+      "rhogov": "3378cd22138411ba",
+      "collective-intelligence": "3378cd22138411ba",
+      "current-work": "f510ac384c8fdd0c",
+      "welcome-visitors": "f510ac384c8fdd0c"
     }
   },
   {
