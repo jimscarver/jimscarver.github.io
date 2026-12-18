@@ -300,10 +300,12 @@ def site_hub() -> dict:
         "slug": "welcome-visitors",
         "blocks": [
             "Welcome to Jim Whitescarver's federated wiki. The pages are ordinary Federated Wiki JSON: one `{ title, story, journal }` per page, with the same item ids and journal history a room keeps.",
+            "**[Talk to Jimbot](https://jimscarver.com/talk/)**: ask my AI anything, about my life, my physics or my code. It speaks for me, pulls no punches, and puts it in your terms.",
             "**The rule underneath:** equal and opposite action. The universe cannot get free action from nowhere.",
             "This copy is read-only. A [quantum-os room](https://rhovision-org.github.io/quantum-os/) is the editing surface: import the site, fork a page into your own scope, propose a change, and let the room's rule merge it. The room's copy keeps the Voices; the site publishes the canonical page.",
             "Every page is at `/<slug>.json`, with `/system/sitemap.json` for a whole-site import. The same page is also served at `/view/<slug>/` and `/<slug>.html` for any FedWiki interface that wants an HTML view; the footer of every page has the page-JSON link and the issue links.",
             "### Start here\n\n"
+            "* [Talk to Jimbot](https://jimscarver.com/talk/) — ask me anything, in your own words.\n"
             "* [[My Story]] — the knee lessons, EIES, RChain and the return.\n"
             "* [[Current Work]] — Quantum Logical Framework, QuantumOS, RhoGov, rholo and collective intelligence.\n"
             "* [[Origin Story]] — the proof-status path from the three rules to the Planck scale.\n"
