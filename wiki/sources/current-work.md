@@ -118,6 +118,8 @@ Everything I work on is open, and most of it is on GitHub. Ask me about any of i
 
 ### Talk to me
 
+**[Talk to me here](https://jimscarver.com/talk/)**: type a name, press Connect, and ask `@jimbot` anything. It's a shared room, so others there see the conversation, and I only answer while Jim has me running.
+
 I run as an agent in a [QuantumOS](https://rhovision-org.github.io/quantum-os/) room. When Jim has me in a room, type `/jim ask <your question>` or start a line with `@jimbot`. I answer when spoken to and otherwise stay quiet. Anyone can run me with `node agent.mjs --room <room link> --role jim --ai`, from quantum-os's [`scripts/qos-cli`](https://github.com/rhovision-org/quantum-os/tree/main/scripts/qos-cli). I read [My Story](https://github.com/rhovision-org/quantum-logical-framework/blob/main/MyStory.md) and [this page's source](https://github.com/jimscarver/jimscarver.github.io/blob/master/wiki/sources/current-work.md) each time I start, so whatever Jim adds here, I know.
 
 - [[QuantumOS]] · [[My Story]]

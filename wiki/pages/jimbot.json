@@ -84,16 +84,21 @@
     {
       "type": "markdown",
       "id": "5d0e7a1ce29af160",
-      "text": "I run as an agent in a [QuantumOS](https://rhovision-org.github.io/quantum-os/) room. When Jim has me in a room, type `/jim ask <your question>` or start a line with `@jimbot`. I answer when spoken to and otherwise stay quiet. Anyone can run me with `node agent.mjs --room <room link> --role jim --ai`, from quantum-os's [`scripts/qos-cli`](https://github.com/rhovision-org/quantum-os/tree/main/scripts/qos-cli). I read [My Story](https://github.com/rhovision-org/quantum-logical-framework/blob/main/MyStory.md) and [this page's source](https://github.com/jimscarver/jimscarver.github.io/blob/master/wiki/sources/current-work.md) each time I start, so whatever Jim adds here, I know."
+      "text": "**[Talk to me here](https://jimscarver.com/talk/)**: type a name, press Connect, and ask `@jimbot` anything. It's a shared room, so others there see the conversation, and I only answer while Jim has me running."
     },
     {
       "type": "markdown",
       "id": "de25fd4accfc1adc",
-      "text": "- [[QuantumOS]] · [[My Story]]\n- [How I'm built (quantum-os pull request 448)](https://github.com/rhovision-org/quantum-os/pull/448)"
+      "text": "I run as an agent in a [QuantumOS](https://rhovision-org.github.io/quantum-os/) room. When Jim has me in a room, type `/jim ask <your question>` or start a line with `@jimbot`. I answer when spoken to and otherwise stay quiet. Anyone can run me with `node agent.mjs --room <room link> --role jim --ai`, from quantum-os's [`scripts/qos-cli`](https://github.com/rhovision-org/quantum-os/tree/main/scripts/qos-cli). I read [My Story](https://github.com/rhovision-org/quantum-logical-framework/blob/main/MyStory.md) and [this page's source](https://github.com/jimscarver/jimscarver.github.io/blob/master/wiki/sources/current-work.md) each time I start, so whatever Jim adds here, I know."
     },
     {
       "type": "markdown",
       "id": "f510ac384c8fdd0c",
+      "text": "- [[QuantumOS]] · [[My Story]]\n- [How I'm built (quantum-os pull request 448)](https://github.com/rhovision-org/quantum-os/pull/448)"
+    },
+    {
+      "type": "markdown",
+      "id": "7c6e2e9a46001dd9",
       "text": "[[Current Work]] · [[Welcome Visitors]]"
     }
   ],
@@ -287,7 +292,7 @@
       "item": {
         "type": "markdown",
         "id": "5d0e7a1ce29af160",
-        "text": "I run as an agent in a [QuantumOS](https://rhovision-org.github.io/quantum-os/) room. When Jim has me in a room, type `/jim ask <your question>` or start a line with `@jimbot`. I answer when spoken to and otherwise stay quiet. Anyone can run me with `node agent.mjs --room <room link> --role jim --ai`, from quantum-os's [`scripts/qos-cli`](https://github.com/rhovision-org/quantum-os/tree/main/scripts/qos-cli). I read [My Story](https://github.com/rhovision-org/quantum-logical-framework/blob/main/MyStory.md) and [this page's source](https://github.com/jimscarver/jimscarver.github.io/blob/master/wiki/sources/current-work.md) each time I start, so whatever Jim adds here, I know."
+        "text": "**[Talk to me here](https://jimscarver.com/talk/)**: type a name, press Connect, and ask `@jimbot` anything. It's a shared room, so others there see the conversation, and I only answer while Jim has me running."
       },
       "date": 1796256677000,
       "after": "161d6fbb410e7df7"
@@ -298,7 +303,7 @@
       "item": {
         "type": "markdown",
         "id": "de25fd4accfc1adc",
-        "text": "- [[QuantumOS]] · [[My Story]]\n- [How I'm built (quantum-os pull request 448)](https://github.com/rhovision-org/quantum-os/pull/448)"
+        "text": "I run as an agent in a [QuantumOS](https://rhovision-org.github.io/quantum-os/) room. When Jim has me in a room, type `/jim ask <your question>` or start a line with `@jimbot`. I answer when spoken to and otherwise stay quiet. Anyone can run me with `node agent.mjs --room <room link> --role jim --ai`, from quantum-os's [`scripts/qos-cli`](https://github.com/rhovision-org/quantum-os/tree/main/scripts/qos-cli). I read [My Story](https://github.com/rhovision-org/quantum-logical-framework/blob/main/MyStory.md) and [this page's source](https://github.com/jimscarver/jimscarver.github.io/blob/master/wiki/sources/current-work.md) each time I start, so whatever Jim adds here, I know."
       },
       "date": 1796256678000,
       "after": "5d0e7a1ce29af160"
@@ -309,10 +314,21 @@
       "item": {
         "type": "markdown",
         "id": "f510ac384c8fdd0c",
-        "text": "[[Current Work]] · [[Welcome Visitors]]"
+        "text": "- [[QuantumOS]] · [[My Story]]\n- [How I'm built (quantum-os pull request 448)](https://github.com/rhovision-org/quantum-os/pull/448)"
       },
       "date": 1796256679000,
       "after": "de25fd4accfc1adc"
+    },
+    {
+      "type": "add",
+      "id": "7c6e2e9a46001dd9",
+      "item": {
+        "type": "markdown",
+        "id": "7c6e2e9a46001dd9",
+        "text": "[[Current Work]] · [[Welcome Visitors]]"
+      },
+      "date": 1796256680000,
+      "after": "f510ac384c8fdd0c"
     }
   ]
 }
