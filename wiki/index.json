@@ -160,6 +160,14 @@
     "order": 209
   },
   {
+    "slug": "jimbot",
+    "title": "Jimbot",
+    "date": 1796256674000,
+    "synopsis": "An AI that speaks for Jim, from his own story and his own words. A pre-trial experiment.",
+    "group": "Current Work",
+    "order": 211
+  },
+  {
     "slug": "origin-story",
     "title": "Origin Story",
     "date": 1796342645000,

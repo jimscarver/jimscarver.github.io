@@ -186,6 +186,7 @@
       "rhogov": "6063846a8e7a0161",
       "rholo": "6063846a8e7a0161",
       "collective-intelligence": "6063846a8e7a0161",
+      "jimbot": "6063846a8e7a0161",
       "my-story": "6063846a8e7a0161",
       "welcome-visitors": "6063846a8e7a0161"
     }
@@ -241,6 +242,18 @@
       "my-story": "364e67dee333efe8",
       "current-work": "364e67dee333efe8",
       "welcome-visitors": "21b6bc8b096c4247"
+    }
+  },
+  {
+    "slug": "jimbot",
+    "title": "Jimbot",
+    "date": 1796256674000,
+    "synopsis": "An AI that speaks for Jim, from his own story and his own words. A pre-trial experiment.",
+    "links": {
+      "my-story": "c375d157c55763ed",
+      "quantumos": "62086242586effec",
+      "current-work": "5c0040d62bef845f",
+      "welcome-visitors": "5c0040d62bef845f"
     }
   },
   {
