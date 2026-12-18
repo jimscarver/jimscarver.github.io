@@ -2,12 +2,12 @@
   {
     "slug": "welcome-visitors",
     "title": "Welcome Visitors",
-    "date": 1796083205000,
+    "date": 1796083206000,
     "synopsis": "Jim Whitescarver's federated wiki: My Story, current work and the QLF origin story.",
     "links": {
-      "my-story": "6483be3c2370ce32",
-      "current-work": "6483be3c2370ce32",
-      "origin-story": "6483be3c2370ce32"
+      "my-story": "6f4e811e9e710681",
+      "current-work": "6f4e811e9e710681",
+      "origin-story": "6f4e811e9e710681"
     }
   },
   {
@@ -186,6 +186,7 @@
       "rhogov": "6063846a8e7a0161",
       "rholo": "6063846a8e7a0161",
       "collective-intelligence": "6063846a8e7a0161",
+      "jimbot": "6063846a8e7a0161",
       "my-story": "6063846a8e7a0161",
       "welcome-visitors": "6063846a8e7a0161"
     }
@@ -241,6 +242,23 @@
       "my-story": "364e67dee333efe8",
       "current-work": "364e67dee333efe8",
       "welcome-visitors": "21b6bc8b096c4247"
+    }
+  },
+  {
+    "slug": "jimbot",
+    "title": "Jimbot",
+    "date": 1796256680000,
+    "synopsis": "An AI that speaks for Jim, from his own story and his own words. A pre-trial experiment.",
+    "links": {
+      "my-story": "2b6a2caf0f31bbfa",
+      "quantum-logical-framework": "3378cd22138411ba",
+      "origin-story": "3378cd22138411ba",
+      "quantumos": "3378cd22138411ba",
+      "rholo": "3378cd22138411ba",
+      "rhogov": "3378cd22138411ba",
+      "collective-intelligence": "3378cd22138411ba",
+      "current-work": "7c6e2e9a46001dd9",
+      "welcome-visitors": "7c6e2e9a46001dd9"
     }
   },
   {

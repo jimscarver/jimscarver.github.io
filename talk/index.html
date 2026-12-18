@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talk to Jimbot — Jim Whitescarver</title>
+<meta name="description" content="Jimbot is an AI that speaks for Jim Whitescarver from his own story and writing. Ask it anything.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  :root { color-scheme: light dark; --bg:#fcfbf7; --fg:#1c1b18; --muted:#6b675e; --line:#ddd8cc; --accent:#8a4b16; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#16150f; --fg:#ece8dd; --muted:#a39e91; --line:#38352c; --accent:#e0a060; } }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--fg);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  body { display:flex; flex-direction:column; }
+  header { padding:14px 20px 10px; border-bottom:1px solid var(--line); }
+  header h1 { margin:0; font-size:1.25rem; }
+  header p { margin:4px 0 0; color:var(--muted); font-size:.92rem; max-width:62rem; }
+  a { color:var(--accent); }
+  .how { display:flex; flex-wrap:wrap; gap:6px 18px; margin-top:6px; font-size:.9rem; }
+  code { font-size:.88em; padding:1px 4px; border:1px solid var(--line); border-radius:4px; }
+  main { flex:1; min-height:0; }
+  iframe { width:100%; height:100%; border:0; display:block; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Talk to Jimbot</h1>
+  <p>Jimbot is an AI that speaks for me, Jim Whitescarver, from <a href="/my-story.html">my story</a> and
+    <a href="/jimbot.html">what I've told it</a>. It says what I think, pulls no punches, and puts it in your terms: ask in your own words, or your own language. It is not me, and it says so when asked; it can't promise,
+    vote or pay for me. This is a pre-trial experiment, so expect mistakes.</p>
+  <div class="how">
+    <span>Type a name on the left and press <b>Connect</b>. Then type <code>@jimbot</code> and your question, e.g. <code>@jimbot what is zero free action?</code></span>
+    <span>This is a shared <a href="https://github.com/rhovision-org/quantum-os" target="_blank" rel="noopener">QuantumOS</a> room: everyone here sees the conversation.</span>
+    <span>Know something about me? Tell Jimbot. It goes on a list I review, and Jimbot treats it as true only after I approve it.</span>
+    <span>If Jimbot doesn't answer, it isn't running right now.</span>
+    <a id="open" href="#" target="_blank" rel="noopener">Open in its own tab</a>
+  </div>
+</header>
+<main>
+  <iframe id="room" title="Jimbot's QuantumOS room"
+    allow="clipboard-write; microphone; camera; display-capture; autoplay"></iframe>
+</main>
+<script>
+  // The public room Jimbot listens in. Knowing this link is the capability to join it,
+  // and it is published here on purpose: this room is open to anyone.
+  var ROOM = "https://rhovision-org.github.io/quantum-os/#/ask-jimbot?name=Ask+Jimbot"
+    + "&room=cap:room:65276741614125054565676145634767&tier=simple";
+  document.getElementById("room").src = ROOM;
+  document.getElementById("open").href = ROOM;
+</script>
+</body>
+</html>
