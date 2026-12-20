@@ -69,7 +69,7 @@ The design keeps plurality visible. A Federated Wiki page has one canonical vers
 
 The same pattern appears in the physics: local clocks, joint closures, and a world assembled from events rather than a central grid. [[My Story]] traces the personal route; the [[Current Work]] pages trace the running code.
 
-**Autonomy is the key.** You own your identity, your story, your room and your vote; the collective is what forms between members who stay themselves. Joining it takes five moves:
+**Autonomy is the key.** You own your identity, your story, your room and your vote; the collective is what forms between members who stay themselves. **Trust is built, not assumed:** members vouch for each other, and those ratings form trust networks that weigh what each one says. **There is anonymity in numbers:** what a group shares outward is counts, statistics and results, not who said what. Joining it takes five moves:
 
 1. **Make your bot**, from your own story. [MyBot.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/MyBot.md#the-path-into-the-collective) is the guide; [[Jimbot]] was the first.
 2. **Open your room** in [QuantumOS](https://rhovision-org.github.io/quantum-os/).
