@@ -300,6 +300,7 @@ def site_hub() -> dict:
         "slug": "welcome-visitors",
         "blocks": [
             "Welcome to Jim Whitescarver's federated wiki. The pages are ordinary Federated Wiki JSON: one `{ title, story, journal }` per page, with the same item ids and journal history a room keeps.",
+            '**Find me:** [GitHub](https://github.com/jimscarver) · [LinkedIn](https://www.linkedin.com/in/jimscarver) · [Quora](https://www.quora.com/profile/Jim-Whitescarver) · [Facebook](https://www.facebook.com/jim.whitescarver) · [WikiWorld](https://wikiworld.com/), the wiki I ran with friends from 2002 to 2020, with its [Gallery](https://wikiworld.com/#/gallery) of photos.',
             "**[Talk to Jimbot](https://jimscarver.com/talk/)**: ask my AI anything, about my life, my physics or my code. It speaks for me, pulls no punches, and puts it in your terms. Or [talk to it out loud](https://jimscarver.com/talk/voice/) and hear it answer.",
             "**The rule underneath:** equal and opposite action. The universe cannot get free action from nowhere.",
             "This copy is read-only. A [quantum-os room](https://rhovision-org.github.io/quantum-os/) is the editing surface: import the site, fork a page into your own scope, propose a change, and let the room's rule merge it. The room's copy keeps the Voices; the site publishes the canonical page.",
@@ -310,6 +311,8 @@ def site_hub() -> dict:
             "* [[Current Work]] — Quantum Logical Framework, QuantumOS, RhoGov, rholo and collective intelligence.\n"
             "* [[Origin Story]] — the proof-status path from the three rules to the Planck scale.\n"
             "* [About Jim](https://jimscarver.com/about/) — the portfolio.\n"
+            "* [Life stories](https://jimscarver.com/about/#profile-stories) — my story's chapters, and the stories I wrote at the time on WikiWorld: horses, a hermit summer in Aspen, hikes, my dad.\n"
+            "* [WikiWorld](https://wikiworld.com/) — the wiki I ran with friends from 2002 to 2020.\n"
             "* [MyStory.md](https://jimscarver.com/mystory/) — the full personal story, rendered.\n\n"
             "### Use the same pages in a room\n\n"
             "In a [quantum-os room](https://rhovision-org.github.io/quantum-os/):\n\n"
@@ -615,6 +618,11 @@ def static_shell(
         <a href="/view/">All pages</a>
         <a href="/">Interactive reader</a>
         <a href="/about/">About Jim</a>
+        <a href="https://wikiworld.com/">WikiWorld</a>
+        <a href="https://github.com/jimscarver">GitHub</a>
+        <a href="https://www.linkedin.com/in/jimscarver">LinkedIn</a>
+        <a href="https://www.quora.com/profile/Jim-Whitescarver">Quora</a>
+        <a href="https://www.facebook.com/jim.whitescarver">Facebook</a>
       </nav>
     </header>
     <main>
