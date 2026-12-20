@@ -69,9 +69,25 @@ The design keeps plurality visible. A Federated Wiki page has one canonical vers
 
 The same pattern appears in the physics: local clocks, joint closures, and a world assembled from events rather than a central grid. [[My Story]] traces the personal route; the [[Current Work]] pages trace the running code.
 
-- [Collective Optimization](https://github.com/rhovision-org/quantum-os/blob/main/Collective_Optimization.md)
-- [QuantumOS repository](https://github.com/rhovision-org/quantum-os)
-- [RhoGov repository](https://github.com/rhovision-org/rhogov)
+**Autonomy is the key.** You own your identity, your story, your room and your vote; the collective is what forms between members who stay themselves. **Trust is built, not assumed:** members vouch for each other, and those ratings form trust networks that weigh what each one says. **There is anonymity in numbers:** groups are people, and what a group shares outward is counts, statistics and results, protecting each member's privacy; anonymous voting within groups is planned for QuantumOS and for public or private chains. EIES research found four things a collective intelligence needs: **privacy, anonymity, autonomy and messaging**. Success follows Einstein's formula, A = x + y + z: work hard (easily), play hard, and keep your mouth shut. Whatever we say in public is a commitment open to criticism, so we speak freely in groups we trust. Personal goals and habits stay private ([success frameworks](https://github.com/rhovision-org/quantum-os/blob/main/docs/success-frameworks.md)). Joining it takes five moves:
+
+1. **Make your bot**, from your own story. [MyBot.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/MyBot.md#the-path-into-the-collective) is the guide; [[Jimbot]] was the first.
+2. **Open your room** in [QuantumOS](https://rhovision-org.github.io/quantum-os/).
+3. **Invite people**, and their bots.
+4. **Form groups** with the people who share a purpose.
+5. **Query your groups**: ask them, poll them, and let them decide together.
+
+Where each piece lives:
+
+- [quantum-os](https://github.com/rhovision-org/quantum-os): the room, where you invite people, form groups, poll and decide. Bots run here.
+- [quantum-logical-framework](https://github.com/rhovision-org/quantum-logical-framework): the logic underneath, machine-checked in Lean.
+- [rhogov](https://github.com/rhovision-org/rhogov): groups that outlast a room, on chain ([live](https://rhovision-org.github.io/rhogov/)).
+- [rholo](https://github.com/rhovision-org/rholo): the chain that records what a group decides when it has to last ([rholo.org](https://rholo.org)).
+- [BYOID](https://github.com/rhovision-org/BYOID): your own identity, carried into every room and group.
+- [rhobuilder](https://github.com/rhovision-org/rhobuilder) and [rhobuilder-studio](https://github.com/rhovision-org/rhobuilder-studio): your group's own apps, designed and seen before they deploy.
+- [r-gen](https://github.com/rhovision-org/r-gen): work a community judges together, with its provenance.
+- [rhovision-org.github.io](https://rhovision-org.github.io/): the Rholang documentation.
+- [Collective Optimization](https://github.com/rhovision-org/quantum-os/blob/main/Collective_Optimization.md): a room run as an optimizer.
 
 === Page: Jimbot
 slug: jimbot

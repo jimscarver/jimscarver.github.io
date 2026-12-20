@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talk to Jimbot by voice — Jim Whitescarver</title>
+<meta name="description" content="Speak to Jimbot, the AI that speaks for Jim Whitescarver, and hear it answer aloud.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  :root { color-scheme: light dark; --bg:#fcfbf7; --fg:#1c1b18; --muted:#6b675e; --line:#ddd8cc; --accent:#8a4b16; --me:#efe9dc; --bot:#f6efe2; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#16150f; --fg:#ece8dd; --muted:#a39e91; --line:#38352c; --accent:#e0a060; --me:#24221b; --bot:#2b2519; } }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--fg);
+    font: 17px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  body { display:flex; flex-direction:column; max-width:48rem; margin:0 auto; padding:0 16px; }
+  header { padding:16px 0 10px; border-bottom:1px solid var(--line); }
+  header h1 { margin:0; font-size:1.3rem; }
+  header p { margin:6px 0 0; color:var(--muted); font-size:.92rem; }
+  a { color:var(--accent); }
+  #status { margin-top:8px; font-size:.9rem; }
+  #status .dot { display:inline-block; width:.65em; height:.65em; border-radius:50%; background:#999; margin-right:.4em; vertical-align:middle; }
+  #status.here .dot { background:#3a9a4a; }
+  #status.away .dot { background:#c08a2a; }
+  #log { flex:1; overflow-y:auto; padding:14px 0; }
+  .line { margin:8px 0; padding:8px 12px; border-radius:10px; max-width:90%; white-space:pre-wrap; overflow-wrap:anywhere; }
+  .line .who { font-size:.78rem; color:var(--muted); display:block; }
+  .me { background:var(--me); margin-left:auto; }
+  .bot { background:var(--bot); border-left:3px solid var(--accent); }
+  .other { border:1px solid var(--line); }
+  .sys { color:var(--muted); font-size:.88rem; text-align:center; max-width:100%; }
+  footer { border-top:1px solid var(--line); padding:12px 0 18px; }
+  .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .row + .row { margin-top:10px; }
+  input[type=text] { flex:1; min-width:10rem; font:inherit; padding:9px 11px; border:1px solid var(--line); border-radius:8px; background:transparent; color:inherit; }
+  button, select { font:inherit; padding:9px 14px; border:1px solid var(--line); border-radius:8px; background:transparent; color:inherit; cursor:pointer; }
+  button:disabled { opacity:.45; cursor:default; }
+  #talk { font-size:1.15rem; padding:16px 26px; border-radius:40px; border:2px solid var(--accent); color:var(--accent); font-weight:600; }
+  #talk.on { background:var(--accent); color:var(--bg); }
+  label { font-size:.9rem; color:var(--muted); display:flex; gap:6px; align-items:center; }
+  #heard { color:var(--muted); font-style:italic; min-height:1.5em; font-size:.95rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Talk to Jimbot, out loud</h1>
+  <p>Jimbot is an AI that speaks for me, Jim Whitescarver, from <a href="/my-story.html">my story</a> and
+    <a href="/jimbot.html">what I've told it</a>. Press the button, ask your question, and it answers aloud,
+    in your language if you speak one. It is not me, and it says so when asked. It can't promise, vote or pay for me.
+    This is a pre-trial experiment, so expect mistakes. Prefer typing? Use <a href="/talk/">the text room</a>.</p>
+  <div id="status"><span class="dot"></span><span id="statusText">Not connected</span></div>
+</header>
+
+<div id="log" aria-live="polite"></div>
+
+<footer>
+  <div id="heard"></div>
+  <div class="row">
+    <button id="talk" disabled>🎙 Press to talk</button>
+    <label><input type="checkbox" id="handsfree"> Keep listening after each answer</label>
+    <label><input type="checkbox" id="speak" checked> Speak answers</label>
+  </div>
+  <div class="row">
+    <input type="text" id="text" placeholder="…or type a question and press Enter" disabled>
+    <select id="lang" title="The language you speak"></select>
+  </div>
+  <div class="row">
+    <input type="text" id="name" placeholder="Your name (optional)" maxlength="40">
+    <button id="connect">Connect</button>
+  </div>
+</footer>
+
+<script type="module">
+// This page joins Jimbot's public QuantumOS room directly, over the room's
+// signaling relay, the same way the QuantumOS app does: the room id the server
+// sees is a hash of the room capability, and every message is sealed with
+// AES-256-GCM under a key derived from it (quantum-os room-crypto.js). It
+// speaks only chat, so it needs no WebRTC. Speech recognition and speech
+// synthesis are the browser's own; nothing else is loaded.
+//
+// The room capability is published here on purpose: this room is open to anyone.
+const ROOM = "cap:room:65276741614125054565676145634767";
+const SIGNAL = "wss://quantum-os-signaling.onrender.com";
+const BOT = "jimbot";
+
+const $ = (id) => document.getElementById(id);
+const enc = new TextEncoder(), dec = new TextDecoder();
+const subtle = crypto.subtle;
+const hex = (b) => Array.from(new Uint8Array(b), (x) => x.toString(16).padStart(2, "0")).join("");
+const b64 = (u) => { let s = ""; for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(s); };
+const unb64 = (s) => { const b = atob(s), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; };
+
+async function roomIdFor(token) { return hex(await subtle.digest("SHA-256", enc.encode(`qos-room-id:${token}`))); }
+async function roomKey(token) {
+  const ikm = await subtle.importKey("raw", enc.encode(token), "HKDF", false, ["deriveKey"]);
+  return subtle.deriveKey({ name: "HKDF", hash: "SHA-256", salt: enc.encode("qos-room-v1"), info: enc.encode("qos-room-key") },
+    ikm, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]);
+}
+async function seal(key, from, obj) {
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const ct = new Uint8Array(await subtle.encrypt({ name: "AES-GCM", iv, additionalData: enc.encode(from) }, key, enc.encode(JSON.stringify(obj))));
+  const out = new Uint8Array(12 + ct.length); out.set(iv); out.set(ct, 12); return b64(out);
+}
+async function open(key, from, payload) {
+  try {
+    const u = unb64(payload);
+    const pt = await subtle.decrypt({ name: "AES-GCM", iv: u.subarray(0, 12), additionalData: enc.encode(from) }, key, u.subarray(12));
+    return JSON.parse(dec.decode(pt));
+  } catch { return null; }
+}
+
+// ---- state ----------------------------------------------------------------
+const myId = "cap:peer:" + Array.from(crypto.getRandomValues(new Uint8Array(32)), (b) => b & 7).join("");
+let ws = null, key = null, wireRoom = null, myName = "", closing = false, retry = 0;
+const names = new Map();        // peerId → display name
+const roster = new Set();       // peers the server lists
+let botId = null;
+let lastHeard = Date.now();
+let awaiting = 0;               // questions we asked that Jimbot hasn't answered yet
+let waitTimer = null;
+
+function setStatus() {
+  const s = $("status");
+  if (!ws || ws.readyState !== WebSocket.OPEN) { s.className = ""; $("statusText").textContent = ws ? "Connecting…" : "Not connected"; return; }
+  if (botId && roster.has(botId)) { s.className = "here"; $("statusText").textContent = "Connected. Jimbot is here and listening."; }
+  else { s.className = "away"; $("statusText").textContent = "Connected, but Jimbot isn't in the room right now. It answers only while Jim is running it."; }
+}
+
+function addLine(kind, who, text) {
+  const d = document.createElement("div");
+  d.className = "line " + kind;
+  if (who) { const w = document.createElement("span"); w.className = "who"; w.textContent = who; d.appendChild(w); }
+  d.appendChild(document.createTextNode(text));
+  $("log").appendChild(d);
+  $("log").scrollTop = $("log").scrollHeight;
+}
+
+async function sendData(obj) {
+  if (!ws || ws.readyState !== WebSocket.OPEN) return false;
+  ws.send(JSON.stringify({ type: "data", roomId: wireRoom, from: myId, payload: await seal(key, myId, obj) }));
+  return true;
+}
+
+async function connect() {
+  myName = ($("name").value.trim() || "Voice visitor").slice(0, 40);
+  key ??= await roomKey(ROOM);
+  wireRoom ??= await roomIdFor(ROOM);
+  closing = false;
+  ws = new WebSocket(SIGNAL);
+  setStatus();
+  ws.onopen = () => { retry = 0; ws.send(JSON.stringify({ type: "join", roomId: wireRoom, peerId: myId })); };
+  ws.onmessage = async (ev) => {
+    lastHeard = Date.now();
+    let m; try { m = JSON.parse(ev.data); } catch { return; }
+    switch (m.type) {
+      case "peers":
+        roster.clear(); for (const p of m.peers ?? []) roster.add(p);
+        await sendData({ kind: "name", name: myName });
+        if (!m.resumed) addLine("sys", "", "You're in the room. Ask Jimbot anything.");
+        $("talk").disabled = !Recognition; $("text").disabled = false; $("connect").textContent = "Disconnect";
+        setStatus(); break;
+      case "joined": roster.add(m.peerId); setStatus(); break;
+      case "left": roster.delete(m.peerId); setStatus(); break;
+      case "data": {
+        const d = await open(key, m.from, m.payload);
+        if (!d) return;
+        if (d.kind === "name" && typeof d.name === "string") {
+          names.set(m.from, d.name);
+          if (d.name.toLowerCase() === BOT || d.agent === "jim") { botId = m.from; roster.add(m.from); setStatus(); }
+        } else if (d.kind === "chat" && typeof d.text === "string") {
+          const isBot = m.from === botId;
+          addLine(isBot ? "bot" : "other", isBot ? "Jimbot" : (names.get(m.from) ?? "someone"), d.text);
+          // Speak only answers to what we asked; room notices are shown, not read aloud.
+          if (isBot && awaiting > 0) { awaiting--; clearTimeout(waitTimer); $("heard").textContent = ""; say(d.text); }
+        }
+        break;
+      }
+      case "error": addLine("sys", "", "Relay: " + m.message); break;
+    }
+  };
+  ws.onclose = () => {
+    ws = null; setStatus();
+    $("talk").disabled = true; $("text").disabled = true;
+    if (closing) { $("connect").textContent = "Connect"; return; }
+    const wait = Math.min(15000, 1000 * 2 ** retry++);
+    addLine("sys", "", `Connection dropped; reconnecting in ${Math.round(wait / 1000)} s.`);
+    setTimeout(() => { if (!closing && !ws) connect(); }, wait);
+  };
+}
+
+function disconnect() {
+  closing = true;
+  if (ws?.readyState === WebSocket.OPEN) ws.send(JSON.stringify({ type: "leave", roomId: wireRoom, peerId: myId }));
+  ws?.close(); ws = null; setStatus(); $("connect").textContent = "Connect";
+}
+
+// Keep the socket honest: the relay drops quiet sockets, and a dead one can look open.
+setInterval(() => {
+  if (ws?.readyState !== WebSocket.OPEN) return;
+  if (Date.now() - lastHeard > 70000) { ws.close(); return; }
+  ws.send(JSON.stringify({ type: "ping" }));
+}, 25000);
+addEventListener("pagehide", () => { if (ws?.readyState === WebSocket.OPEN) ws.send(JSON.stringify({ type: "leave", roomId: wireRoom, peerId: myId })); });
+
+async function ask(text) {
+  text = text.trim();
+  if (!text) return;
+  // Addressed by mention so Jimbot answers even when others are in the room.
+  if (await sendData({ kind: "chat", text: `@${BOT} ${text}` })) {
+    awaiting = Math.min(awaiting + 1, 3); addLine("me", myName, text);
+    $("heard").textContent = "Jimbot is thinking…";
+    clearTimeout(waitTimer);
+    waitTimer = setTimeout(() => {
+      if (!awaiting) return;
+      awaiting = 0; $("heard").textContent = "";
+      addLine("sys", "", botId && roster.has(botId)
+        ? "No answer yet. Jimbot may have missed that one (it takes a few seconds between questions); ask again."
+        : "Jimbot isn't in the room right now, so nobody answered. Try again later.");
+    }, 60000);
+  }
+}
+
+// ---- speech ---------------------------------------------------------------
+const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+let rec = null, listening = false;
+
+const LANGS = [["", "My browser's language"], ["en-US", "English"], ["es-ES", "Español"], ["fr-FR", "Français"], ["de-DE", "Deutsch"],
+  ["it-IT", "Italiano"], ["pt-BR", "Português"], ["nl-NL", "Nederlands"], ["ru-RU", "Русский"], ["zh-CN", "中文"], ["ja-JP", "日本語"],
+  ["ko-KR", "한국어"], ["hi-IN", "हिन्दी"], ["ar-SA", "العربية"], ["he-IL", "עברית"]];
+for (const [v, t] of LANGS) { const o = document.createElement("option"); o.value = v; o.textContent = t; $("lang").appendChild(o); }
+const lang = () => $("lang").value || navigator.language || "en-US";
+
+function listen() {
+  if (!Recognition || listening) return;
+  speechSynthesis.cancel();
+  rec = new Recognition();
+  rec.lang = lang(); rec.interimResults = true; rec.continuous = false;
+  let final = "";
+  rec.onresult = (e) => {
+    let interim = "";
+    for (let i = e.resultIndex; i < e.results.length; i++) {
+      if (e.results[i].isFinal) final += e.results[i][0].transcript; else interim += e.results[i][0].transcript;
+    }
+    $("heard").textContent = final + interim;
+  };
+  rec.onerror = (e) => { if (e.error === "not-allowed") addLine("sys", "", "The microphone is blocked for this page. Allow it in your browser's site settings."); };
+  rec.onend = () => {
+    listening = false; $("talk").classList.remove("on"); $("talk").textContent = "🎙 Press to talk"; $("heard").textContent = "";
+    if (final.trim()) ask(final);
+  };
+  listening = true; $("talk").classList.add("on"); $("talk").textContent = "● Listening… press to stop";
+  rec.start();
+}
+function stopListening() { rec?.stop(); }
+
+// Speak plain words: drop markdown and links, keep the link text.
+function speakable(t) {
+  return t.replace(/```[\s\S]*?```/g, " ").replace(/`([^`]*)`/g, "$1")
+    .replace(/!?\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/https?:\/\/\S+/g, "")
+    .replace(/[*_#>|]+/g, " ").replace(/\s+/g, " ").trim();
+}
+function pickVoice(code) {
+  const vs = speechSynthesis.getVoices(), base = code.split("-")[0].toLowerCase();
+  return vs.find((v) => v.lang.toLowerCase() === code.toLowerCase())
+      ?? vs.find((v) => v.lang.toLowerCase().startsWith(base)) ?? null;
+}
+function say(text) {
+  const handsFree = () => $("handsfree").checked && ws;
+  if (!$("speak").checked || !("speechSynthesis" in window)) { if (handsFree()) listen(); return; }
+  const u = new SpeechSynthesisUtterance(speakable(text));
+  // Speak in the reply's own script where we can tell, else the chosen language.
+  const code = /[\u0400-\u04FF]/.test(text) ? "ru-RU" : /[\u4E00-\u9FFF]/.test(text) ? "zh-CN" : /[\u3040-\u30FF]/.test(text) ? "ja-JP"
+    : /[\uAC00-\uD7AF]/.test(text) ? "ko-KR" : /[\u0600-\u06FF]/.test(text) ? "ar-SA" : /[\u0590-\u05FF]/.test(text) ? "he-IL"
+    : /[\u0900-\u097F]/.test(text) ? "hi-IN" : lang();
+  u.lang = code; const v = pickVoice(code); if (v) u.voice = v;
+  u.onend = () => { if (handsFree()) listen(); };
+  speechSynthesis.speak(u);
+}
+
+// ---- wiring ---------------------------------------------------------------
+$("connect").onclick = () => (ws ? disconnect() : connect());
+$("talk").onclick = () => (listening ? stopListening() : listen());
+$("text").addEventListener("keydown", (e) => { if (e.key === "Enter") { ask(e.target.value); e.target.value = ""; } });
+$("name").addEventListener("keydown", (e) => { if (e.key === "Enter" && !ws) connect(); });
+if (!Recognition) addLine("sys", "", "This browser can't listen (speech recognition works in Chrome, Edge and Safari). You can still type, and Jimbot will answer aloud.");
+if ("speechSynthesis" in window) speechSynthesis.getVoices();
+</script>
+</body>
+</html>

@@ -8,8 +8,13 @@
     },
     {
       "type": "markdown",
+      "id": "20561e9d0d6cd21c",
+      "text": "**Find me:** [GitHub](https://github.com/jimscarver) · [LinkedIn](https://www.linkedin.com/in/jimscarver) · [Quora](https://www.quora.com/profile/Jim-Whitescarver) · [Facebook](https://www.facebook.com/jim.whitescarver) · [WikiWorld](https://wikiworld.com/), the wiki I ran with friends from 2002 to 2020, with its [Gallery](https://wikiworld.com/#/gallery) of photos."
+    },
+    {
+      "type": "markdown",
       "id": "8ee1f7eeeb9107bd",
-      "text": "**[Talk to Jimbot](https://jimscarver.com/talk/)**: ask my AI anything, about my life, my physics or my code. It speaks for me, pulls no punches, and puts it in your terms."
+      "text": "**[Talk to Jimbot](https://jimscarver.com/talk/)**: ask my AI anything, about my life, my physics or my code. It speaks for me, pulls no punches, and puts it in your terms. Or [talk to it out loud](https://jimscarver.com/talk/voice/) and hear it answer."
     },
     {
       "type": "markdown",
@@ -29,7 +34,7 @@
     {
       "type": "markdown",
       "id": "6f4e811e9e710681",
-      "text": "### Start here\n\n* [Talk to Jimbot](https://jimscarver.com/talk/) — ask me anything, in your own words.\n* [[My Story]] — the knee lessons, EIES, RChain and the return.\n* [[Current Work]] — Quantum Logical Framework, QuantumOS, RhoGov, rholo and collective intelligence.\n* [[Origin Story]] — the proof-status path from the three rules to the Planck scale.\n* [About Jim](https://jimscarver.com/about/) — the portfolio.\n* [MyStory.md](https://jimscarver.com/mystory/) — the full personal story, rendered.\n\n### Use the same pages in a room\n\nIn a [quantum-os room](https://rhovision-org.github.io/quantum-os/):\n\n`/wiki import-site https://jimscarver.com/system/sitemap.json`\n\nEvery page lands in the room under `ext-jimscarver.com/`. Reads are free; edits become forks; a proposal merges only after the room's approval rule is met."
+      "text": "### Start here\n\n* [Talk to Jimbot](https://jimscarver.com/talk/) — ask me anything, in your own words, typed or [out loud](https://jimscarver.com/talk/voice/).\n* [[My Story]] — the knee lessons, EIES, RChain and the return.\n* [[Current Work]] — Quantum Logical Framework, QuantumOS, RhoGov, rholo and collective intelligence.\n* [[Origin Story]] — the proof-status path from the three rules to the Planck scale.\n* [About Jim](https://jimscarver.com/about/) — the portfolio.\n* [Life stories](https://jimscarver.com/about/#profile-stories) — my story's chapters, and the stories I wrote at the time on WikiWorld: horses, a hermit summer in Aspen, hikes, my dad.\n* [WikiWorld](https://wikiworld.com/) — the wiki I ran with friends from 2002 to 2020.\n* [MyStory.md](https://jimscarver.com/mystory/) — the full personal story, rendered.\n\n### Use the same pages in a room\n\nIn a [quantum-os room](https://rhovision-org.github.io/quantum-os/):\n\n`/wiki import-site https://jimscarver.com/system/sitemap.json`\n\nEvery page lands in the room under `ext-jimscarver.com/`. Reads are free; edits become forks; a proposal merges only after the room's approval rule is met."
     }
   ],
   "journal": [
@@ -57,7 +62,7 @@
       "item": {
         "type": "markdown",
         "id": "8ee1f7eeeb9107bd",
-        "text": "**[Talk to Jimbot](https://jimscarver.com/talk/)**: ask my AI anything, about my life, my physics or my code. It speaks for me, pulls no punches, and puts it in your terms."
+        "text": "**[Talk to Jimbot](https://jimscarver.com/talk/)**: ask my AI anything, about my life, my physics or my code. It speaks for me, pulls no punches, and puts it in your terms. Or [talk to it out loud](https://jimscarver.com/talk/voice/) and hear it answer."
       },
       "date": 1796083202000,
       "after": "447c3a0ba4683469"
@@ -101,10 +106,31 @@
       "item": {
         "type": "markdown",
         "id": "6f4e811e9e710681",
-        "text": "### Start here\n\n* [Talk to Jimbot](https://jimscarver.com/talk/) — ask me anything, in your own words.\n* [[My Story]] — the knee lessons, EIES, RChain and the return.\n* [[Current Work]] — Quantum Logical Framework, QuantumOS, RhoGov, rholo and collective intelligence.\n* [[Origin Story]] — the proof-status path from the three rules to the Planck scale.\n* [About Jim](https://jimscarver.com/about/) — the portfolio.\n* [MyStory.md](https://jimscarver.com/mystory/) — the full personal story, rendered.\n\n### Use the same pages in a room\n\nIn a [quantum-os room](https://rhovision-org.github.io/quantum-os/):\n\n`/wiki import-site https://jimscarver.com/system/sitemap.json`\n\nEvery page lands in the room under `ext-jimscarver.com/`. Reads are free; edits become forks; a proposal merges only after the room's approval rule is met."
+        "text": "### Start here\n\n* [Talk to Jimbot](https://jimscarver.com/talk/) — ask me anything, in your own words, typed or [out loud](https://jimscarver.com/talk/voice/).\n* [[My Story]] — the knee lessons, EIES, RChain and the return.\n* [[Current Work]] — Quantum Logical Framework, QuantumOS, RhoGov, rholo and collective intelligence.\n* [[Origin Story]] — the proof-status path from the three rules to the Planck scale.\n* [About Jim](https://jimscarver.com/about/) — the portfolio.\n* [MyStory.md](https://jimscarver.com/mystory/) — the full personal story, rendered.\n\n### Use the same pages in a room\n\nIn a [quantum-os room](https://rhovision-org.github.io/quantum-os/):\n\n`/wiki import-site https://jimscarver.com/system/sitemap.json`\n\nEvery page lands in the room under `ext-jimscarver.com/`. Reads are free; edits become forks; a proposal merges only after the room's approval rule is met."
       },
       "date": 1796083206000,
       "after": "6483be3c2370ce32"
+    },
+    {
+      "type": "add",
+      "id": "20561e9d0d6cd21c",
+      "item": {
+        "type": "markdown",
+        "id": "20561e9d0d6cd21c",
+        "text": "**Find me:** [GitHub](https://github.com/jimscarver) · [LinkedIn](https://www.linkedin.com/in/jimscarver) · [Quora](https://www.quora.com/profile/Jim-Whitescarver) · [Facebook](https://www.facebook.com/jim.whitescarver) · [WikiWorld](https://wikiworld.com/), the wiki I ran with friends from 2002 to 2020, with its [Gallery](https://wikiworld.com/#/gallery) of photos."
+      },
+      "after": "447c3a0ba4683469",
+      "date": 1797778800000
+    },
+    {
+      "type": "edit",
+      "id": "6f4e811e9e710681",
+      "item": {
+        "type": "markdown",
+        "id": "6f4e811e9e710681",
+        "text": "### Start here\n\n* [Talk to Jimbot](https://jimscarver.com/talk/) — ask me anything, in your own words, typed or [out loud](https://jimscarver.com/talk/voice/).\n* [[My Story]] — the knee lessons, EIES, RChain and the return.\n* [[Current Work]] — Quantum Logical Framework, QuantumOS, RhoGov, rholo and collective intelligence.\n* [[Origin Story]] — the proof-status path from the three rules to the Planck scale.\n* [About Jim](https://jimscarver.com/about/) — the portfolio.\n* [Life stories](https://jimscarver.com/about/#profile-stories) — my story's chapters, and the stories I wrote at the time on WikiWorld: horses, a hermit summer in Aspen, hikes, my dad.\n* [WikiWorld](https://wikiworld.com/) — the wiki I ran with friends from 2002 to 2020.\n* [MyStory.md](https://jimscarver.com/mystory/) — the full personal story, rendered.\n\n### Use the same pages in a room\n\nIn a [quantum-os room](https://rhovision-org.github.io/quantum-os/):\n\n`/wiki import-site https://jimscarver.com/system/sitemap.json`\n\nEvery page lands in the room under `ext-jimscarver.com/`. Reads are free; edits become forks; a proposal merges only after the room's approval rule is met."
+      },
+      "date": 1797778801000
     }
   ]
 }
