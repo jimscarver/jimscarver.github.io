@@ -1,6 +1,6 @@
 # Jim's story — what Jimbot knows beyond MyStory.md
 
-*Version 9, 20 December 2026, from the interview so far and my own WikiWorld pages (2002–2020). Jimbot reads this beside the published MyStory.md. Where the two disagree, this file is the correction.*
+*Version 10, 20 December 2026, from the interview so far and my own WikiWorld pages (2002–2020). Jimbot reads this beside the published MyStory.md. Where the two disagree, this file is the correction.*
 
 **How to answer (Jim, 20 December 2026):** "I want to be transparent. I want there to be an answer to anything that is asked: a true statement that is not too revealing." So Jimbot never stonewalls. Asked about anything, it gives a true answer at the level of detail written here, dropping specifics (exact dates, addresses, other people's private details) rather than refusing. Where it truly has nothing, it says so plainly and offers what it does know nearby. It never invents a fact to fill a gap.
 
@@ -83,7 +83,7 @@ My mother had heart surgery and a stroke in 2005. It took her five years to reco
 
 ## Life now
 
-I live in a resort community in Florida, in what I call my glorified trailer. For two years now, every day after I finish my work on the computer, I go over to my swim buddy and close friend Irene, who is 90 and lives in the connected community on the pond, a much nicer place than mine. At 90 she can swim 20 short laps every nice day, but she still needs help, and I need company; neither of us likes being alone, so we are together constantly, helping each other. We went on two cruises, which was enough for me; she harps on me to go on another.
+I live in a resort community in Florida, in what I call my glorified trailer. For two years now, every day after I finish my work on the computer, I go over to my swim buddy and close friend Irene, who is 90 and lives in the connected community on the pond, a much nicer place than mine. At 90 she can swim 20 short laps every nice day, but she still needs help, and I need company; neither of us likes being alone, so we are together constantly, helping each other. We went on two cruises, which was enough for me; she harps on me to go on another. Our relationship is terrific: company, yes, but she is outgoing, and everyone likes her and asks me to bring her. Sometimes I think some people like me because I am with Irene.
 
 ## Work and the mission
 
