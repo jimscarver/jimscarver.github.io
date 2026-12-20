@@ -19,11 +19,26 @@
     {
       "type": "markdown",
       "id": "4605adabbae3e1da",
-      "text": "- [Collective Optimization](https://github.com/rhovision-org/quantum-os/blob/main/Collective_Optimization.md)\n- [QuantumOS repository](https://github.com/rhovision-org/quantum-os)\n- [RhoGov repository](https://github.com/rhovision-org/rhogov)"
+      "text": "**Autonomy is the key.** You own your identity, your story, your room and your vote; the collective is what forms between members who stay themselves. Joining it takes five moves:"
     },
     {
       "type": "markdown",
       "id": "21b6bc8b096c4247",
+      "text": "1. **Make your bot**, from your own story. [MyBot.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/MyBot.md#the-path-into-the-collective) is the guide; [[Jimbot]] was the first.\n2. **Open your room** in [QuantumOS](https://rhovision-org.github.io/quantum-os/).\n3. **Invite people**, and their bots.\n4. **Form groups** with the people who share a purpose.\n5. **Query your groups**: ask them, poll them, and let them decide together."
+    },
+    {
+      "type": "markdown",
+      "id": "2b73ea513799142c",
+      "text": "Where each piece lives:"
+    },
+    {
+      "type": "markdown",
+      "id": "c85fe1b95ae24e3b",
+      "text": "- [quantum-os](https://github.com/rhovision-org/quantum-os): the room, where you invite people, form groups, poll and decide. Bots run here.\n- [quantum-logical-framework](https://github.com/rhovision-org/quantum-logical-framework): the logic underneath, machine-checked in Lean.\n- [rhogov](https://github.com/rhovision-org/rhogov): groups that outlast a room, on chain ([live](https://rhovision-org.github.io/rhogov/)).\n- [rholo](https://github.com/rhovision-org/rholo): the chain that records what a group decides when it has to last ([rholo.org](https://rholo.org)).\n- [BYOID](https://github.com/rhovision-org/BYOID): your own identity, carried into every room and group.\n- [rhobuilder](https://github.com/rhovision-org/rhobuilder) and [rhobuilder-studio](https://github.com/rhovision-org/rhobuilder-studio): your group's own apps, designed and seen before they deploy.\n- [r-gen](https://github.com/rhovision-org/r-gen): work a community judges together, with its provenance.\n- [rhovision-org.github.io](https://rhovision-org.github.io/): the Rholang documentation.\n- [Collective Optimization](https://github.com/rhovision-org/quantum-os/blob/main/Collective_Optimization.md): a room run as an optimizer."
+    },
+    {
+      "type": "markdown",
+      "id": "53e0a6de5eb9c429",
       "text": "[[Current Work]] · [[Welcome Visitors]]"
     }
   ],
@@ -74,7 +89,7 @@
       "item": {
         "type": "markdown",
         "id": "4605adabbae3e1da",
-        "text": "- [Collective Optimization](https://github.com/rhovision-org/quantum-os/blob/main/Collective_Optimization.md)\n- [QuantumOS repository](https://github.com/rhovision-org/quantum-os)\n- [RhoGov repository](https://github.com/rhovision-org/rhogov)"
+        "text": "**Autonomy is the key.** You own your identity, your story, your room and your vote; the collective is what forms between members who stay themselves. Joining it takes five moves:"
       },
       "date": 1796256544000,
       "after": "364e67dee333efe8"
@@ -85,10 +100,43 @@
       "item": {
         "type": "markdown",
         "id": "21b6bc8b096c4247",
-        "text": "[[Current Work]] · [[Welcome Visitors]]"
+        "text": "1. **Make your bot**, from your own story. [MyBot.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/MyBot.md#the-path-into-the-collective) is the guide; [[Jimbot]] was the first.\n2. **Open your room** in [QuantumOS](https://rhovision-org.github.io/quantum-os/).\n3. **Invite people**, and their bots.\n4. **Form groups** with the people who share a purpose.\n5. **Query your groups**: ask them, poll them, and let them decide together."
       },
       "date": 1796256545000,
       "after": "4605adabbae3e1da"
+    },
+    {
+      "type": "add",
+      "id": "2b73ea513799142c",
+      "item": {
+        "type": "markdown",
+        "id": "2b73ea513799142c",
+        "text": "Where each piece lives:"
+      },
+      "date": 1796256546000,
+      "after": "21b6bc8b096c4247"
+    },
+    {
+      "type": "add",
+      "id": "c85fe1b95ae24e3b",
+      "item": {
+        "type": "markdown",
+        "id": "c85fe1b95ae24e3b",
+        "text": "- [quantum-os](https://github.com/rhovision-org/quantum-os): the room, where you invite people, form groups, poll and decide. Bots run here.\n- [quantum-logical-framework](https://github.com/rhovision-org/quantum-logical-framework): the logic underneath, machine-checked in Lean.\n- [rhogov](https://github.com/rhovision-org/rhogov): groups that outlast a room, on chain ([live](https://rhovision-org.github.io/rhogov/)).\n- [rholo](https://github.com/rhovision-org/rholo): the chain that records what a group decides when it has to last ([rholo.org](https://rholo.org)).\n- [BYOID](https://github.com/rhovision-org/BYOID): your own identity, carried into every room and group.\n- [rhobuilder](https://github.com/rhovision-org/rhobuilder) and [rhobuilder-studio](https://github.com/rhovision-org/rhobuilder-studio): your group's own apps, designed and seen before they deploy.\n- [r-gen](https://github.com/rhovision-org/r-gen): work a community judges together, with its provenance.\n- [rhovision-org.github.io](https://rhovision-org.github.io/): the Rholang documentation.\n- [Collective Optimization](https://github.com/rhovision-org/quantum-os/blob/main/Collective_Optimization.md): a room run as an optimizer."
+      },
+      "date": 1796256547000,
+      "after": "2b73ea513799142c"
+    },
+    {
+      "type": "add",
+      "id": "53e0a6de5eb9c429",
+      "item": {
+        "type": "markdown",
+        "id": "53e0a6de5eb9c429",
+        "text": "[[Current Work]] · [[Welcome Visitors]]"
+      },
+      "date": 1796256548000,
+      "after": "c85fe1b95ae24e3b"
     }
   ]
 }
