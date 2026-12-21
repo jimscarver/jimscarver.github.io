@@ -38,6 +38,7 @@
   footer { flex:none; border-top:1px solid var(--line); padding:12px 0 18px; }
   .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
   .row + .row { margin-top:10px; }
+  #text { flex:1 1 12em; min-width:0; }
   input[type=text] { flex:1; min-width:10rem; font:inherit; padding:9px 11px; border:1px solid var(--line); border-radius:8px; background:transparent; color:inherit; }
   button, select { font:inherit; padding:9px 14px; border:1px solid var(--line); border-radius:8px; background:transparent; color:inherit; cursor:pointer; }
   button:disabled { opacity:.45; cursor:default; }
@@ -66,10 +67,11 @@
     <label><input type="checkbox" id="handsfree"> Keep listening after each answer</label>
     <label><input type="checkbox" id="speak" checked> Speak answers</label>
   </div>
-  <div class="row">
-    <input type="text" id="text" placeholder="…or type a question and press Enter" disabled>
+  <form class="row" id="typed">
+    <input type="text" id="text" placeholder="…or type a question" enterkeyhint="send" autocomplete="off">
+    <button type="submit" id="send">Send</button>
     <select id="lang" title="The language you speak"></select>
-  </div>
+  </form>
   <div class="row">
     <input type="text" id="name" placeholder="Your name (optional)" maxlength="40">
     <button id="connect">Connect</button>
@@ -124,12 +126,16 @@ let botId = null;
 let lastHeard = Date.now();
 let awaiting = 0;               // questions we asked that Jimbot hasn't answered yet
 let waitTimer = null;
+let pending = [];               // typed or spoken before the room connected; sent on joining
+const defaultName = "Visitor " + (100 + Math.floor(Math.random() * 900));
 
 function setStatus() {
   const s = $("status");
   if (!ws || ws.readyState !== WebSocket.OPEN) { s.className = ""; $("statusText").textContent = ws ? "Connecting…" : "Not connected"; return; }
   if (botId && roster.has(botId)) { s.className = "here"; $("statusText").textContent = "Connected. Jimbot is here and listening."; }
-  else { s.className = "away"; $("statusText").textContent = "Connected, but Jimbot isn't in the room right now. It answers only while Jim is running it."; }
+  else { s.className = "away"; $("statusText").textContent = "Connected, but Jimbot isn't in the room right now. It answers only while Jim is running it."; return; }
+  const others = [...roster].filter((id) => id !== myId && id !== botId).length;
+  if (others) $("statusText").textContent += ` ${others} other ${others === 1 ? "person is" : "people are"} here too; you'll see their questions and Jimbot's answers to them.`;
 }
 
 function addLine(kind, who, text) {
@@ -148,7 +154,7 @@ async function sendData(obj) {
 }
 
 async function connect() {
-  myName = ($("name").value.trim() || "Voice visitor").slice(0, 40);
+  myName = ($("name").value.trim() || defaultName).slice(0, 40);
   key ??= await roomKey(ROOM);
   wireRoom ??= await roomIdFor(ROOM);
   closing = false;
@@ -163,8 +169,10 @@ async function connect() {
         roster.clear(); for (const p of m.peers ?? []) roster.add(p);
         await sendData({ kind: "name", name: myName });
         if (!m.resumed) addLine("sys", "", "You're in the room. Ask Jimbot anything.");
-        $("talk").disabled = !Recognition; $("text").disabled = false; $("connect").textContent = "Disconnect";
-        setStatus(); break;
+        $("talk").disabled = !Recognition; $("connect").textContent = "Disconnect";
+        setStatus();
+        for (const q of pending.splice(0)) await ask(q);
+        break;
       case "joined": roster.add(m.peerId); setStatus(); break;
       case "left": roster.delete(m.peerId); setStatus(); break;
       case "data": {
@@ -175,10 +183,15 @@ async function connect() {
           if (d.name.toLowerCase() === BOT || d.agent === "jim") { botId = m.from; roster.add(m.from); setStatus(); }
         } else if (d.kind === "chat" && typeof d.text === "string") {
           const isBot = m.from === botId;
-          addLine(isBot ? "bot" : "other", isBot ? "Jimbot" : (names.get(m.from) ?? "someone"), d.text);
+          // With several people here Jimbot starts each answer "@Name"; one for
+          // someone else is shown but not read aloud or counted as ours.
+          const to = isBot ? /^@(.+?)[:,]?\s+/.exec(d.text) : null;
+          const forMe = !to || to[1].trim().toLowerCase() === myName.toLowerCase();
+          const text = isBot && to && forMe ? d.text.slice(to[0].length) : d.text;
+          addLine(isBot ? "bot" : "other", isBot ? (forMe ? "Jimbot" : "Jimbot to " + to[1]) : (names.get(m.from) ?? "someone"), text);
           // Speak only answers to what we asked; room notices are shown, not read aloud.
-          if (isBot && awaiting > 0) {
-            awaiting--; clearTimeout(waitTimer); $("heard").textContent = ""; say(d.text);
+          if (isBot && forMe && awaiting > 0) {
+            awaiting--; clearTimeout(waitTimer); $("heard").textContent = ""; say(text);
             // First answer is in: drop the intro header so the history has the screen.
             document.body.classList.add("talked");
           }
@@ -190,7 +203,7 @@ async function connect() {
   };
   ws.onclose = () => {
     ws = null; setStatus();
-    $("talk").disabled = true; $("text").disabled = true;
+    $("talk").disabled = true;
     if (closing) { $("connect").textContent = "Connect"; return; }
     const wait = Math.min(15000, 1000 * 2 ** retry++);
     addLine("sys", "", `Connection dropped; reconnecting in ${Math.round(wait / 1000)} s.`);
@@ -215,6 +228,8 @@ addEventListener("pagehide", () => { if (ws?.readyState === WebSocket.OPEN) ws.s
 async function ask(text) {
   text = text.trim();
   if (!text) return;
+  // Not in the room yet: join, and send it as soon as we're in.
+  if (!ws || ws.readyState !== WebSocket.OPEN) { pending.push(text); addLine("sys", "", "Connecting to the room; your question goes as soon as we're in."); if (!ws) connect(); return; }
   // Addressed by mention so Jimbot answers even when others are in the room.
   if (await sendData({ kind: "chat", text: `@${BOT} ${text}` })) {
     awaiting = Math.min(awaiting + 1, 3); addLine("me", myName, text);
@@ -290,8 +305,12 @@ function say(text) {
 // ---- wiring ---------------------------------------------------------------
 $("connect").onclick = () => (ws ? disconnect() : connect());
 $("talk").onclick = () => (listening ? stopListening() : listen());
-$("text").addEventListener("keydown", (e) => { if (e.key === "Enter") { ask(e.target.value); e.target.value = ""; } });
+$("typed").addEventListener("submit", (e) => { e.preventDefault(); const t = $("text"); ask(t.value); t.value = ""; t.focus(); });
 $("name").addEventListener("keydown", (e) => { if (e.key === "Enter" && !ws) connect(); });
+// A name typed after joining is announced, so Jimbot's "@Name" answers find you.
+$("name").addEventListener("change", () => { const n = $("name").value.trim().slice(0, 40); if (n && ws && n !== myName) { myName = n; sendData({ kind: "name", name: myName }); } });
+// Join straight away: nobody should have to find a Connect button before asking.
+connect();
 if (!Recognition) addLine("sys", "", "This browser can't listen (speech recognition works in Chrome, Edge and Safari). You can still type, and Jimbot will answer aloud.");
 if ("speechSynthesis" in window) speechSynthesis.getVoices();
 </script>
