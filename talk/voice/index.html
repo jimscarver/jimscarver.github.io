@@ -12,8 +12,10 @@
   * { box-sizing: border-box; }
   html, body { margin:0; height:100%; background:var(--bg); color:var(--fg);
     font: 17px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  /* Android's collapsing URL bar: use the dynamic viewport height when there is one. */
+  @supports (height: 100dvh) { html, body { height:100dvh; } }
   body { display:flex; flex-direction:column; max-width:48rem; margin:0 auto; padding:0 16px; }
-  header { padding:16px 0 10px; border-bottom:1px solid var(--line); }
+  header { flex:none; padding:16px 0 10px; border-bottom:1px solid var(--line); }
   header h1 { margin:0; font-size:1.3rem; }
   header p { margin:6px 0 0; color:var(--muted); font-size:.92rem; }
   a { color:var(--accent); }
@@ -21,14 +23,19 @@
   #status .dot { display:inline-block; width:.65em; height:.65em; border-radius:50%; background:#999; margin-right:.4em; vertical-align:middle; }
   #status.here .dot { background:#3a9a4a; }
   #status.away .dot { background:#c08a2a; }
-  #log { flex:1; overflow-y:auto; padding:14px 0; }
+  /* After the first answer, drop the title and intro so the history gets the
+     screen — on a phone the header was crowding the conversation. */
+  body.talked header { padding:8px 0 6px; }
+  body.talked header h1, body.talked header p { display:none; }
+  body.talked #status { margin-top:0; }
+  #log { flex:1; min-height:0; overflow-y:auto; padding:14px 0; }
   .line { margin:8px 0; padding:8px 12px; border-radius:10px; max-width:90%; white-space:pre-wrap; overflow-wrap:anywhere; }
   .line .who { font-size:.78rem; color:var(--muted); display:block; }
   .me { background:var(--me); margin-left:auto; }
   .bot { background:var(--bot); border-left:3px solid var(--accent); }
   .other { border:1px solid var(--line); }
   .sys { color:var(--muted); font-size:.88rem; text-align:center; max-width:100%; }
-  footer { border-top:1px solid var(--line); padding:12px 0 18px; }
+  footer { flex:none; border-top:1px solid var(--line); padding:12px 0 18px; }
   .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
   .row + .row { margin-top:10px; }
   input[type=text] { flex:1; min-width:10rem; font:inherit; padding:9px 11px; border:1px solid var(--line); border-radius:8px; background:transparent; color:inherit; }
@@ -170,7 +177,11 @@ async function connect() {
           const isBot = m.from === botId;
           addLine(isBot ? "bot" : "other", isBot ? "Jimbot" : (names.get(m.from) ?? "someone"), d.text);
           // Speak only answers to what we asked; room notices are shown, not read aloud.
-          if (isBot && awaiting > 0) { awaiting--; clearTimeout(waitTimer); $("heard").textContent = ""; say(d.text); }
+          if (isBot && awaiting > 0) {
+            awaiting--; clearTimeout(waitTimer); $("heard").textContent = ""; say(d.text);
+            // First answer is in: drop the intro header so the history has the screen.
+            document.body.classList.add("talked");
+          }
         }
         break;
       }
