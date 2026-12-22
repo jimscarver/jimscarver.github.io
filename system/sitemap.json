@@ -21,6 +21,7 @@
       "school-days-and-the-family-business": "b798815ee9fcc8fa",
       "widener-college": "b798815ee9fcc8fa",
       "flapjack-and-moozic": "b798815ee9fcc8fa",
+      "i-was-the-jerk": "b798815ee9fcc8fa",
       "marriage-and-the-next-chapter": "b798815ee9fcc8fa",
       "njit-eies-murray-turoff--roxanne-hiltz": "b798815ee9fcc8fa",
       "ultimate-reality-conference": "b798815ee9fcc8fa",
@@ -92,17 +93,29 @@
     "links": {
       "widener-college": "4b4426baab2e0689",
       "my-story": "4b4426baab2e0689",
-      "marriage-and-the-next-chapter": "4b4426baab2e0689",
+      "i-was-the-jerk": "4b4426baab2e0689",
       "welcome-visitors": "4b4426baab2e0689"
+    }
+  },
+  {
+    "slug": "i-was-the-jerk",
+    "title": "I Was the Jerk",
+    "date": 1796169906000,
+    "synopsis": "In 1969 I went to live as a hermit in the abandoned mines of Aspen Mountain, because I thought communication with other human beings was not possible.",
+    "links": {
+      "flapjack-and-moozic": "e41b335e912e95fb",
+      "my-story": "e41b335e912e95fb",
+      "marriage-and-the-next-chapter": "e41b335e912e95fb",
+      "welcome-visitors": "e41b335e912e95fb"
     }
   },
   {
     "slug": "marriage-and-the-next-chapter",
     "title": "Marriage and the Next Chapter",
-    "date": 1796169904000,
+    "date": 1796169964000,
     "synopsis": "After a year I started home by bicycle, rode about 500 miles, hitched the rest of the way and stopped at Widener, where I met the woman who would become my wife.",
     "links": {
-      "flapjack-and-moozic": "76f27aef39565232",
+      "i-was-the-jerk": "76f27aef39565232",
       "my-story": "76f27aef39565232",
       "njit-eies-murray-turoff--roxanne-hiltz": "76f27aef39565232",
       "welcome-visitors": "76f27aef39565232"
@@ -111,7 +124,7 @@
   {
     "slug": "njit-eies-murray-turoff--roxanne-hiltz",
     "title": "NJIT, EIES, Murray Turoff & Roxanne Hiltz",
-    "date": 1796169975000,
+    "date": 1796170035000,
     "synopsis": "Then came NJIT — New Jersey Institute of Technology.",
     "links": {
       "marriage-and-the-next-chapter": "89958a43e5f23568",
@@ -123,7 +136,7 @@
   {
     "slug": "ultimate-reality-conference",
     "title": "Ultimate Reality conference",
-    "date": 1796170024000,
+    "date": 1796170084000,
     "synopsis": "I attended the Science and Ultimate Reality conference held in March 2002 at Princeton University to honor John Archibald Wheeler's 90th birthday.",
     "links": {
       "njit-eies-murray-turoff--roxanne-hiltz": "8174a23d7c7697da",
@@ -135,7 +148,7 @@
   {
     "slug": "wikiworld-and-the-querks",
     "title": "WikiWorld and the querks",
-    "date": 1796170085000,
+    "date": 1796170145000,
     "synopsis": "From 2002 I kept a public wiki, WikiWorld, where anyone could think out loud with me.",
     "links": {
       "ultimate-reality-conference": "91d3a16378a9e0b3",
@@ -147,7 +160,7 @@
   {
     "slug": "consulting-shannon-labs-and-the-patent",
     "title": "Consulting, Shannon Labs, and the Patent",
-    "date": 1796170142000,
+    "date": 1796170202000,
     "synopsis": "After NJIT I went into consulting with NJIT cohorts.",
     "links": {
       "wikiworld-and-the-querks": "a27c59f323dfe0ec",
@@ -159,7 +172,7 @@
   {
     "slug": "the-trail-and-the-water",
     "title": "The trail and the water",
-    "date": 1796170206000,
+    "date": 1796170266000,
     "synopsis": "Many people have told me to go take a hike, so at the end of August 2006 I did, on the Appalachian Trail through Pennsylvania to the Delaware Water Gap.",
     "links": {
       "consulting-shannon-labs-and-the-patent": "839a4b63eeb8d9d5",
@@ -171,7 +184,7 @@
   {
     "slug": "att-shannon-research-labs",
     "title": "AT&T Shannon Research Labs",
-    "date": 1796170262000,
+    "date": 1796170322000,
     "synopsis": "One of the highlights was my time at AT&T Shannon Research Labs.",
     "links": {
       "the-trail-and-the-water": "edf92ad92b26f3db",
@@ -183,7 +196,7 @@
   {
     "slug": "retirement--and-the-real-work-begins",
     "title": "Retirement — and the Real Work Begins",
-    "date": 1796170323000,
+    "date": 1796170383000,
     "synopsis": "When I retired, I was done.",
     "links": {
       "att-shannon-research-labs": "5822ced3ab8b57a2",
@@ -195,7 +208,7 @@
   {
     "slug": "rho-calculus-and-rchain",
     "title": "Rho calculus and RChain",
-    "date": 1796170382000,
+    "date": 1796170442000,
     "synopsis": "I was always seeking a better communication language both for human communication and modeling of quantum communication.",
     "links": {
       "retirement--and-the-real-work-begins": "6061a35bcc86429e",
@@ -207,7 +220,7 @@
   {
     "slug": "today",
     "title": "Today",
-    "date": 1796170444000,
+    "date": 1796170504000,
     "synopsis": "With no more dayjob distractions, I sat down and started writing profusely, and then the code, the proofs, and the documents that became the Quantum Logical Framework.",
     "links": {
       "rho-calculus-and-rchain": "cb43ebedd43415cd",
@@ -219,7 +232,7 @@
   {
     "slug": "the-dream-running",
     "title": "The dream, running",
-    "date": 1796170507000,
+    "date": 1796170567000,
     "synopsis": "I have to add this in June 2026, because the other half of my life just came back from the dead.",
     "links": {
       "today": "aea2ce81ca43e363",

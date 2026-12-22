@@ -35,7 +35,7 @@
         "title": "WikiWorld and the querks",
         "story": []
       },
-      "date": 1796170080000
+      "date": 1796170140000
     },
     {
       "type": "add",
@@ -45,7 +45,7 @@
         "id": "3d9bbf4bdaed63b3",
         "text": "From 2002 I kept a public wiki, WikiWorld, where anyone could think out loud with me. One page, NetOS, imagined the Internet as one huge computer that everyone’s machine is part of: “An operating system is simply a collection of services. Now the services can be distributed anywhere on the Internet.” [QuantumOS](https://github.com/rhovision-org/quantum-os) is close to that dream."
       },
-      "date": 1796170081000
+      "date": 1796170141000
     },
     {
       "type": "add",
@@ -55,7 +55,7 @@
         "id": "918675ffbbf621b6",
         "text": "On 19 November 2006 I started a page called Querk Calculus, my attempt at Wheeler’s challenge of getting *it* from *bit*. A querk is a distinction that always comes with its equal opposite. I wrote them as four pairs: `^` up and `v` down, `>` right and `<` left, `o` away and `.` toward, `/` elsewhere and `\\` otherwise. Each fold was a square root of minus one into an independent dimension, each action was one bit, and the creation operator always made equal and opposite potentials. “It is not a process of finding out what is already true,” I wrote, “it is the process of synthesizing what is becoming.”"
       },
-      "date": 1796170082000,
+      "date": 1796170142000,
       "after": "3d9bbf4bdaed63b3"
     },
     {
@@ -67,7 +67,7 @@
         "text": "https://jimscarver.com/mystory/Querks2006.gif",
         "caption": "The querk diagram from WikiWorld, 2006"
       },
-      "date": 1796170083000,
+      "date": 1796170143000,
       "after": "918675ffbbf621b6"
     },
     {
@@ -78,7 +78,7 @@
         "id": "c9abf17e9d20851a",
         "text": "There were no proofs then. The eight twists of today’s [QuCalc](https://github.com/rhovision-org/quantum-logical-framework/blob/main/QuCalc.md) are again four equal and opposite pairs, and now the proofs are checked by machine. The wiki is back on line at [wikiworld.com](https://wikiworld.com/view/querkcalculus/), half-baked ideas and all."
       },
-      "date": 1796170084000,
+      "date": 1796170144000,
       "after": "d8aa3abfd4db7c8b"
     },
     {
@@ -89,7 +89,7 @@
         "id": "91d3a16378a9e0b3",
         "text": "[[Ultimate Reality conference]] · [[My Story]] · [[Consulting, Shannon Labs, and the Patent]] · [[Welcome Visitors]]"
       },
-      "date": 1796170085000,
+      "date": 1796170145000,
       "after": "c9abf17e9d20851a"
     }
   ]
