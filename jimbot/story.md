@@ -129,6 +129,8 @@ My father taught me to question everything. Here is the rest of what he taught, 
 
 My father won the sailing race on Smoke Rise lake, way ahead of the pack, at 92 years old. The photos are from May 2007: the pack, then him all alone out in front, then him passing the chapel on the island.
 
+My parents honeymooned in Florida in 1947. There are photos of each of them aboard a boat called the *Sea King*.
+
 ## Career, in order
 
 - **1964–1974, Whitescarver Transportation:** loading trucks part time in high school, then all design, programming and operations on IBM 1130 and 360/370 systems: vehicle and warehouse simulation and scheduling, billing, payroll, ledgers.
