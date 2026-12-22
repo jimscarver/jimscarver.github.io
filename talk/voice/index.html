@@ -88,7 +88,8 @@
 //
 // The room capability is published here on purpose: this room is open to anyone.
 const ROOM = "cap:room:65276741614125054565676145634767";
-const SIGNAL = "wss://quantum-os-signaling.onrender.com";
+// The self-hosted relay (quantum-os PR #461: paced relay, sized for larger rooms).
+const SIGNAL = "wss://signal.rhobot.net";
 const BOT = "jimbot";
 
 const $ = (id) => document.getElementById(id);
