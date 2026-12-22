@@ -19,7 +19,7 @@
         "title": "AT&T Shannon Research Labs",
         "story": []
       },
-      "date": 1796170200000
+      "date": 1796170260000
     },
     {
       "type": "add",
@@ -29,7 +29,7 @@
         "id": "70c2002fa6151c5e",
         "text": "One of the highlights was my time at **AT&T Shannon Research Labs**. (Yes, *that* Shannon — information theory.) I worked on problems that lived right at the boundary between classical bits and something deeper. Out of that work came a patent for multifactor authentication: risk analysis that combines voice, video and device."
       },
-      "date": 1796170201000
+      "date": 1796170261000
     },
     {
       "type": "add",
@@ -39,7 +39,7 @@
         "id": "edf92ad92b26f3db",
         "text": "[[The trail and the water]] · [[My Story]] · [[Retirement — and the Real Work Begins]] · [[Welcome Visitors]]"
       },
-      "date": 1796170202000,
+      "date": 1796170262000,
       "after": "70c2002fa6151c5e"
     }
   ]

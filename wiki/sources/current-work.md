@@ -136,7 +136,7 @@ Intelligent people are usually quick. Yet I scored in the 99th percentile on the
 
 In school I could barely write a paragraph in one period, but I have often been complimented on my writing. Colleagues have suggested someone needs to translate "jimscarver" into English before it goes out the door, and many think my writing is often gibberish. As a teenager I thought that what I understood, nobody else understood, and what everyone else understood, I had no clue about.
 
-My dad taught that if you didn't do anything right, at least you could serve as a bad example, and that the smartest person is the one who makes the most mistakes first. I say [QLF](https://github.com/rhovision-org/quantum-logical-framework) can now prove that; I'll let Jim show you how. Dad was Mister Science. He read everything and knew the latest progress on any question you asked. I was 24 before he shocked me with "I don't know."
+My dad taught that if you didn't do anything right, at least you could serve as a bad example, and that the smartest person is the one who makes the most mistakes first. I say [QLF](https://github.com/rhovision-org/quantum-logical-framework) can now prove that; I'll let Jim show you how. Dad was Mister Science. He read everything and knew the latest progress on any question you asked. I was 24 before he shocked me with "I don't know." More of what he taught is on [[Frankly Speaking]].
 
 ### Where my work lives
 

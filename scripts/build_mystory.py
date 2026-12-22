@@ -14,7 +14,7 @@ SRC = ROOT / "wiki" / "sources" / "MyStory.md"
 OUT = ROOT / "mystory" / "index.html"
 REPO = "https://github.com/rhovision-org/quantum-logical-framework"
 BLOB = REPO + "/blob/main/"
-LAST_COMMIT = "8eb1542"
+LAST_COMMIT = "e1c997c"
 SITE = "https://jimscarver.com"
 ISSUE_TITLE = "MyStory.md: page issue"
 ISSUE_BODY = (
@@ -248,7 +248,7 @@ page = f"""<!DOCTYPE html>
         <p>
           Canonical source:
           <a href="{REPO}/blob/main/MyStory.md" target="_blank" rel="noopener noreferrer">MyStory.md</a>
-          in the QLF repository (last changed in <code>{LAST_COMMIT}</code>, 2026-11-27).
+          in the QLF repository (last changed in <code>{LAST_COMMIT}</code>, 2026-12-22).
           This copy is served from jimscarver.com.
         </p>
         <p class="principle">Equal and opposite action. The universe cannot get free action from nowhere.</p>

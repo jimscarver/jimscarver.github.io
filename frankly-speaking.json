@@ -1,0 +1,238 @@
+{
+  "title": "Frankly Speaking",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "65ae25afba9cf6a3",
+      "text": "My dad was Frank, and I quote him constantly. Here is some of what he taught me. Where QLF bears on a saying, I say how."
+    },
+    {
+      "type": "markdown",
+      "id": "ce4c0626baf7833a",
+      "text": "**\"Do one thing and you can't fail. Do two things and you can't succeed.\"** QLF does one thing. It rests on one conjecture, Zero Free Action, and everything else has to be derived, named with its source, or labelled as a reading ([Framing.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Framing.md))."
+    },
+    {
+      "type": "markdown",
+      "id": "1382ef64e4b34970",
+      "text": "**\"Don't talk about it. DO IT!\"** He also said, \"It is better to act and be wrong, than to not act.\" In QLF, to do is to close: an agent is a system that closes, and nothing has happened until something does ([Philosophy.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Philosophy.md) §3c)."
+    },
+    {
+      "type": "markdown",
+      "id": "2f26e4590ec716c8",
+      "text": "**\"Nothing is an accident.\"** I never fully understood this one until I grokked deterministic QLF. We call a decay random because we can't track everything that led up to it, not because it had no reason ([Decay.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Decay.md) §1a). That is a choice of interpretation. The data allow it but don't force it ([UniversalRelativity.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/UniversalRelativity.md) §6a)."
+    },
+    {
+      "type": "markdown",
+      "id": "d5ba0fdfadf89642",
+      "text": "**\"All people are logical.\"** I protested, \"What about Mom?!\" Females, to me, answered perfectly logical questions with info that didn't answer the question. It was only after marrying one that I realized they are usually right. :) We all think with amazingly perfect logic. Our error is applying it in the wrong context. Damn, he was right again."
+    },
+    {
+      "type": "markdown",
+      "id": "89db99258aea5244",
+      "text": "**\"The impossible just takes longer.\"** The guy only willing to try 99 times can't succeed. The [Law of Exceptions](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Law_Of_Exceptions.md) has a version of this, proved in Lean: whatever limit you set, some history that doesn't close within it closes one step beyond. Not everything closes, but no limit is the last one."
+    },
+    {
+      "type": "markdown",
+      "id": "73d7936ddcc8604c",
+      "text": "**\"The smartest person is the one who makes the most mistakes first.\"** And if you didn't do anything right, at least you could serve as a bad example. Nature works that way in QLF: every possibility is there to be tried, and only what balances becomes real."
+    },
+    {
+      "type": "markdown",
+      "id": "894ebdbb402010c1",
+      "text": "**\"Every problem is an opportunity.\"** Solving problems creates value, and it is the manifestation of intelligence. Dad made his money solving problems."
+    },
+    {
+      "type": "markdown",
+      "id": "1ea180ad12ac8bcb",
+      "text": "**\"Don't do what other people want you to do, do what you want to do.\"** And its partner, **\"What do you care what other people think?\"** He gave me great freedom, so that I might learn by the consequences. I say autonomy is the key to collective intelligence too: a group can only think together if its members think for themselves."
+    },
+    {
+      "type": "markdown",
+      "id": "ed2a1559f871bdd9",
+      "text": "**\"Read Einstein, don't read *about* Einstein.\"** The scientist himself is often easier to understand than the textbook. In my teens I read Einstein's own little book on relativity and was amazed."
+    },
+    {
+      "type": "markdown",
+      "id": "08a865a56efea11b",
+      "text": "**\"If you need to turn, lean!\"** I leaned twenty feet too soon and met a fire hydrant."
+    },
+    {
+      "type": "markdown",
+      "id": "229720364739864f",
+      "text": "He hated to admit it, but whatever position you took, he gave you the other side. He taught me that we do not know what we think we know. In 2007, when I was going on about the future of science, he reminded me that theory is not experimental science, and that it is enough to know there will be exceptions, because the human condition is success by luck. I agreed with the first point and argued with the second."
+    },
+    {
+      "type": "markdown",
+      "id": "18fcd37818ca5836",
+      "text": "It didn't only run one way. I tried for 35 years to convince him that the universe was discrete and digital, until I gave him Wolfram's *A New Kind of Science* for Father's Day and he was converted. The three rules he taught me about the physical world are in the [Origin Story](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Origin_Story.md)."
+    },
+    {
+      "type": "markdown",
+      "id": "9d8c290cad286661",
+      "text": "[[The Knee Lessons]] · [[My Story]] · [[School Days and the Family Business]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "Frankly Speaking",
+        "story": []
+      },
+      "date": 1796169660000
+    },
+    {
+      "type": "add",
+      "id": "65ae25afba9cf6a3",
+      "item": {
+        "type": "markdown",
+        "id": "65ae25afba9cf6a3",
+        "text": "My dad was Frank, and I quote him constantly. Here is some of what he taught me. Where QLF bears on a saying, I say how."
+      },
+      "date": 1796169661000
+    },
+    {
+      "type": "add",
+      "id": "ce4c0626baf7833a",
+      "item": {
+        "type": "markdown",
+        "id": "ce4c0626baf7833a",
+        "text": "**\"Do one thing and you can't fail. Do two things and you can't succeed.\"** QLF does one thing. It rests on one conjecture, Zero Free Action, and everything else has to be derived, named with its source, or labelled as a reading ([Framing.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Framing.md))."
+      },
+      "date": 1796169662000,
+      "after": "65ae25afba9cf6a3"
+    },
+    {
+      "type": "add",
+      "id": "1382ef64e4b34970",
+      "item": {
+        "type": "markdown",
+        "id": "1382ef64e4b34970",
+        "text": "**\"Don't talk about it. DO IT!\"** He also said, \"It is better to act and be wrong, than to not act.\" In QLF, to do is to close: an agent is a system that closes, and nothing has happened until something does ([Philosophy.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Philosophy.md) §3c)."
+      },
+      "date": 1796169663000,
+      "after": "ce4c0626baf7833a"
+    },
+    {
+      "type": "add",
+      "id": "2f26e4590ec716c8",
+      "item": {
+        "type": "markdown",
+        "id": "2f26e4590ec716c8",
+        "text": "**\"Nothing is an accident.\"** I never fully understood this one until I grokked deterministic QLF. We call a decay random because we can't track everything that led up to it, not because it had no reason ([Decay.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Decay.md) §1a). That is a choice of interpretation. The data allow it but don't force it ([UniversalRelativity.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/UniversalRelativity.md) §6a)."
+      },
+      "date": 1796169664000,
+      "after": "1382ef64e4b34970"
+    },
+    {
+      "type": "add",
+      "id": "d5ba0fdfadf89642",
+      "item": {
+        "type": "markdown",
+        "id": "d5ba0fdfadf89642",
+        "text": "**\"All people are logical.\"** I protested, \"What about Mom?!\" Females, to me, answered perfectly logical questions with info that didn't answer the question. It was only after marrying one that I realized they are usually right. :) We all think with amazingly perfect logic. Our error is applying it in the wrong context. Damn, he was right again."
+      },
+      "date": 1796169665000,
+      "after": "2f26e4590ec716c8"
+    },
+    {
+      "type": "add",
+      "id": "89db99258aea5244",
+      "item": {
+        "type": "markdown",
+        "id": "89db99258aea5244",
+        "text": "**\"The impossible just takes longer.\"** The guy only willing to try 99 times can't succeed. The [Law of Exceptions](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Law_Of_Exceptions.md) has a version of this, proved in Lean: whatever limit you set, some history that doesn't close within it closes one step beyond. Not everything closes, but no limit is the last one."
+      },
+      "date": 1796169666000,
+      "after": "d5ba0fdfadf89642"
+    },
+    {
+      "type": "add",
+      "id": "73d7936ddcc8604c",
+      "item": {
+        "type": "markdown",
+        "id": "73d7936ddcc8604c",
+        "text": "**\"The smartest person is the one who makes the most mistakes first.\"** And if you didn't do anything right, at least you could serve as a bad example. Nature works that way in QLF: every possibility is there to be tried, and only what balances becomes real."
+      },
+      "date": 1796169667000,
+      "after": "89db99258aea5244"
+    },
+    {
+      "type": "add",
+      "id": "894ebdbb402010c1",
+      "item": {
+        "type": "markdown",
+        "id": "894ebdbb402010c1",
+        "text": "**\"Every problem is an opportunity.\"** Solving problems creates value, and it is the manifestation of intelligence. Dad made his money solving problems."
+      },
+      "date": 1796169668000,
+      "after": "73d7936ddcc8604c"
+    },
+    {
+      "type": "add",
+      "id": "1ea180ad12ac8bcb",
+      "item": {
+        "type": "markdown",
+        "id": "1ea180ad12ac8bcb",
+        "text": "**\"Don't do what other people want you to do, do what you want to do.\"** And its partner, **\"What do you care what other people think?\"** He gave me great freedom, so that I might learn by the consequences. I say autonomy is the key to collective intelligence too: a group can only think together if its members think for themselves."
+      },
+      "date": 1796169669000,
+      "after": "894ebdbb402010c1"
+    },
+    {
+      "type": "add",
+      "id": "ed2a1559f871bdd9",
+      "item": {
+        "type": "markdown",
+        "id": "ed2a1559f871bdd9",
+        "text": "**\"Read Einstein, don't read *about* Einstein.\"** The scientist himself is often easier to understand than the textbook. In my teens I read Einstein's own little book on relativity and was amazed."
+      },
+      "date": 1796169670000,
+      "after": "1ea180ad12ac8bcb"
+    },
+    {
+      "type": "add",
+      "id": "08a865a56efea11b",
+      "item": {
+        "type": "markdown",
+        "id": "08a865a56efea11b",
+        "text": "**\"If you need to turn, lean!\"** I leaned twenty feet too soon and met a fire hydrant."
+      },
+      "date": 1796169671000,
+      "after": "ed2a1559f871bdd9"
+    },
+    {
+      "type": "add",
+      "id": "229720364739864f",
+      "item": {
+        "type": "markdown",
+        "id": "229720364739864f",
+        "text": "He hated to admit it, but whatever position you took, he gave you the other side. He taught me that we do not know what we think we know. In 2007, when I was going on about the future of science, he reminded me that theory is not experimental science, and that it is enough to know there will be exceptions, because the human condition is success by luck. I agreed with the first point and argued with the second."
+      },
+      "date": 1796169672000,
+      "after": "08a865a56efea11b"
+    },
+    {
+      "type": "add",
+      "id": "18fcd37818ca5836",
+      "item": {
+        "type": "markdown",
+        "id": "18fcd37818ca5836",
+        "text": "It didn't only run one way. I tried for 35 years to convince him that the universe was discrete and digital, until I gave him Wolfram's *A New Kind of Science* for Father's Day and he was converted. The three rules he taught me about the physical world are in the [Origin Story](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Origin_Story.md)."
+      },
+      "date": 1796169673000,
+      "after": "229720364739864f"
+    },
+    {
+      "type": "add",
+      "id": "9d8c290cad286661",
+      "item": {
+        "type": "markdown",
+        "id": "9d8c290cad286661",
+        "text": "[[The Knee Lessons]] · [[My Story]] · [[School Days and the Family Business]] · [[Welcome Visitors]]"
+      },
+      "date": 1796169674000,
+      "after": "18fcd37818ca5836"
+    }
+  ]
+}

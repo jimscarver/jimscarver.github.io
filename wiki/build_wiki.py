@@ -214,7 +214,7 @@ def parse_my_story() -> tuple[dict, list[dict]]:
         "title": "My Story",
         "slug": "my-story",
         "blocks": hub_blocks,
-        "synopsis": "The personal route from the knee lessons to QuantumOS, in twelve sections.",
+        "synopsis": "The personal route from the knee lessons to QuantumOS.",
         "group": "My Story",
         "order": 100,
         "date": BASE_DATE + 86_400_000,

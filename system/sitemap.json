@@ -14,9 +14,10 @@
     "slug": "my-story",
     "title": "My Story",
     "date": 1796169603000,
-    "synopsis": "The personal route from the knee lessons to QuantumOS, in twelve sections.",
+    "synopsis": "The personal route from the knee lessons to QuantumOS.",
     "links": {
       "the-knee-lessons": "b798815ee9fcc8fa",
+      "frankly-speaking": "b798815ee9fcc8fa",
       "school-days-and-the-family-business": "b798815ee9fcc8fa",
       "widener-college": "b798815ee9fcc8fa",
       "flapjack-and-moozic": "b798815ee9fcc8fa",
@@ -43,17 +44,29 @@
     "synopsis": "I learned quantum physics and general relativity on my father’s knee.",
     "links": {
       "my-story": "58e795903d6a3498",
-      "school-days-and-the-family-business": "58e795903d6a3498",
+      "frankly-speaking": "58e795903d6a3498",
       "welcome-visitors": "58e795903d6a3498"
+    }
+  },
+  {
+    "slug": "frankly-speaking",
+    "title": "Frankly Speaking",
+    "date": 1796169674000,
+    "synopsis": "My dad was Frank, and I quote him constantly.",
+    "links": {
+      "the-knee-lessons": "9d8c290cad286661",
+      "my-story": "9d8c290cad286661",
+      "school-days-and-the-family-business": "9d8c290cad286661",
+      "welcome-visitors": "9d8c290cad286661"
     }
   },
   {
     "slug": "school-days-and-the-family-business",
     "title": "School Days and the Family Business",
-    "date": 1796169664000,
+    "date": 1796169724000,
     "synopsis": "I didn’t excel in mathematics until 8th grade.",
     "links": {
-      "the-knee-lessons": "42084ba1c011507b",
+      "frankly-speaking": "42084ba1c011507b",
       "my-story": "42084ba1c011507b",
       "widener-college": "42084ba1c011507b",
       "welcome-visitors": "42084ba1c011507b"
@@ -62,7 +75,7 @@
   {
     "slug": "widener-college",
     "title": "Widener College",
-    "date": 1796169723000,
+    "date": 1796169783000,
     "synopsis": "After high school I headed to Widener College (now Widener University).",
     "links": {
       "school-days-and-the-family-business": "5b36029fede5f9cd",
@@ -74,7 +87,7 @@
   {
     "slug": "flapjack-and-moozic",
     "title": "Flapjack and Moozic",
-    "date": 1796169783000,
+    "date": 1796169843000,
     "synopsis": "In my early teens I hung around the stables in our community, and the Little Greek who ran them gave me free lessons training Flapjack, a champion western barrel racer, to ride…",
     "links": {
       "widener-college": "72e9b24e731f090e",
@@ -86,7 +99,7 @@
   {
     "slug": "marriage-and-the-next-chapter",
     "title": "Marriage and the Next Chapter",
-    "date": 1796169843000,
+    "date": 1796169903000,
     "synopsis": "After a year I started home by bicycle, rode about 500 miles, hitched the rest of the way and stopped at Widener, where I met the woman who would become my wife.",
     "links": {
       "flapjack-and-moozic": "76a3e445c228059b",
@@ -98,7 +111,7 @@
   {
     "slug": "njit-eies-murray-turoff--roxanne-hiltz",
     "title": "NJIT, EIES, Murray Turoff & Roxanne Hiltz",
-    "date": 1796169915000,
+    "date": 1796169975000,
     "synopsis": "Then came NJIT — New Jersey Institute of Technology.",
     "links": {
       "marriage-and-the-next-chapter": "89958a43e5f23568",
@@ -110,7 +123,7 @@
   {
     "slug": "ultimate-reality-conference",
     "title": "Ultimate Reality conference",
-    "date": 1796169964000,
+    "date": 1796170024000,
     "synopsis": "I attended the Science and Ultimate Reality conference held in March 2002 at Princeton University to honor John Archibald Wheeler's 90th birthday.",
     "links": {
       "njit-eies-murray-turoff--roxanne-hiltz": "8174a23d7c7697da",
@@ -122,7 +135,7 @@
   {
     "slug": "wikiworld-and-the-querks",
     "title": "WikiWorld and the querks",
-    "date": 1796170025000,
+    "date": 1796170085000,
     "synopsis": "From 2002 I kept a public wiki, WikiWorld, where anyone could think out loud with me.",
     "links": {
       "ultimate-reality-conference": "91d3a16378a9e0b3",
@@ -134,7 +147,7 @@
   {
     "slug": "consulting-shannon-labs-and-the-patent",
     "title": "Consulting, Shannon Labs, and the Patent",
-    "date": 1796170082000,
+    "date": 1796170142000,
     "synopsis": "After NJIT I went into consulting with NJIT cohorts.",
     "links": {
       "wikiworld-and-the-querks": "a27c59f323dfe0ec",
@@ -146,7 +159,7 @@
   {
     "slug": "the-trail-and-the-water",
     "title": "The trail and the water",
-    "date": 1796170145000,
+    "date": 1796170205000,
     "synopsis": "Many people have told me to go take a hike, so at the end of August 2006 I did, on the Appalachian Trail through Pennsylvania to the Delaware Water Gap.",
     "links": {
       "consulting-shannon-labs-and-the-patent": "ad38acb2df5187c5",
@@ -158,7 +171,7 @@
   {
     "slug": "att-shannon-research-labs",
     "title": "AT&T Shannon Research Labs",
-    "date": 1796170202000,
+    "date": 1796170262000,
     "synopsis": "One of the highlights was my time at AT&T Shannon Research Labs.",
     "links": {
       "the-trail-and-the-water": "edf92ad92b26f3db",
@@ -170,7 +183,7 @@
   {
     "slug": "retirement--and-the-real-work-begins",
     "title": "Retirement — and the Real Work Begins",
-    "date": 1796170263000,
+    "date": 1796170323000,
     "synopsis": "When I retired, I was done.",
     "links": {
       "att-shannon-research-labs": "5822ced3ab8b57a2",
@@ -182,7 +195,7 @@
   {
     "slug": "rho-calculus-and-rchain",
     "title": "Rho calculus and RChain",
-    "date": 1796170322000,
+    "date": 1796170382000,
     "synopsis": "I was always seeking a better communication language both for human communication and modeling of quantum communication.",
     "links": {
       "retirement--and-the-real-work-begins": "6061a35bcc86429e",
@@ -194,7 +207,7 @@
   {
     "slug": "today",
     "title": "Today",
-    "date": 1796170384000,
+    "date": 1796170444000,
     "synopsis": "With no more dayjob distractions, I sat down and started writing profusely, and then the code, the proofs, and the documents that became the Quantum Logical Framework.",
     "links": {
       "rho-calculus-and-rchain": "cb43ebedd43415cd",
@@ -206,7 +219,7 @@
   {
     "slug": "the-dream-running",
     "title": "The dream, running",
-    "date": 1796170447000,
+    "date": 1796170507000,
     "synopsis": "I have to add this in June 2026, because the other half of my life just came back from the dead.",
     "links": {
       "today": "aea2ce81ca43e363",
@@ -292,6 +305,7 @@
     "synopsis": "An AI that speaks for Jim, from his own story and his own words. A pre-trial experiment.",
     "links": {
       "my-story": "2b6a2caf0f31bbfa",
+      "frankly-speaking": "eb208c7c1880e610",
       "quantum-logical-framework": "3378cd22138411ba",
       "origin-story": "3378cd22138411ba",
       "quantumos": "3378cd22138411ba",
@@ -353,6 +367,7 @@
     "links": {
       "kitada-local-time-and-electrodynamic-closure": "0a8da5a7f502838d",
       "the-ladder-of-principles": "3774ca3b0d842338",
+      "frankly-speaking": "3774ca3b0d842338",
       "welcome-visitors": "27e79bb29c32bbba",
       "my-story": "27e79bb29c32bbba",
       "current-work": "27e79bb29c32bbba"
