@@ -56,6 +56,9 @@ STORY_PHOTOS = (
     "Querks2006.gif",
     "JimHike2006.jpg",
     "JimSail2006.jpg",
+    "SailTower.jpg",
+    "SailDog2012.jpg",
+    "SailBeach.jpg",
 )
 
 
