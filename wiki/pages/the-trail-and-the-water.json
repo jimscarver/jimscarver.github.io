@@ -1,0 +1,98 @@
+{
+  "title": "The trail and the water",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "e14553842a1a6a6d",
+      "text": "Many people have told me to go take a hike, so at the end of August 2006 I did, on the Appalachian Trail through Pennsylvania to the Delaware Water Gap. My plan was to stop often to enjoy the view when climbing out of the gaps, because it becomes more spectacular at each stop. I had hiked from the Water Gap to High Point one February, when there were no leaves to block the view and just enough snow to make it more beautiful."
+    },
+    {
+      "type": "image",
+      "id": "ec31c831945244df",
+      "text": "https://jimscarver.com/mystory/JimHike2006.jpg",
+      "caption": "On the Appalachian Trail, August 2006"
+    },
+    {
+      "type": "markdown",
+      "id": "a2fc49e4fee76671",
+      "text": "That October I sailed the *Lucky Duck* in Florida with my cousin Ted. My mother spoiled me with unconditional love and my father taught me that the impossible just takes longer, so I want to do everything."
+    },
+    {
+      "type": "image",
+      "id": "84fa6d051a210060",
+      "text": "https://jimscarver.com/mystory/JimSail2006.jpg",
+      "caption": "Sailing in Florida, October 2006"
+    },
+    {
+      "type": "markdown",
+      "id": "ad38acb2df5187c5",
+      "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[AT&T Shannon Research Labs]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "The trail and the water",
+        "story": []
+      },
+      "date": 1796170140000
+    },
+    {
+      "type": "add",
+      "id": "e14553842a1a6a6d",
+      "item": {
+        "type": "markdown",
+        "id": "e14553842a1a6a6d",
+        "text": "Many people have told me to go take a hike, so at the end of August 2006 I did, on the Appalachian Trail through Pennsylvania to the Delaware Water Gap. My plan was to stop often to enjoy the view when climbing out of the gaps, because it becomes more spectacular at each stop. I had hiked from the Water Gap to High Point one February, when there were no leaves to block the view and just enough snow to make it more beautiful."
+      },
+      "date": 1796170141000
+    },
+    {
+      "type": "add",
+      "id": "ec31c831945244df",
+      "item": {
+        "type": "image",
+        "id": "ec31c831945244df",
+        "text": "https://jimscarver.com/mystory/JimHike2006.jpg",
+        "caption": "On the Appalachian Trail, August 2006"
+      },
+      "date": 1796170142000,
+      "after": "e14553842a1a6a6d"
+    },
+    {
+      "type": "add",
+      "id": "a2fc49e4fee76671",
+      "item": {
+        "type": "markdown",
+        "id": "a2fc49e4fee76671",
+        "text": "That October I sailed the *Lucky Duck* in Florida with my cousin Ted. My mother spoiled me with unconditional love and my father taught me that the impossible just takes longer, so I want to do everything."
+      },
+      "date": 1796170143000,
+      "after": "ec31c831945244df"
+    },
+    {
+      "type": "add",
+      "id": "84fa6d051a210060",
+      "item": {
+        "type": "image",
+        "id": "84fa6d051a210060",
+        "text": "https://jimscarver.com/mystory/JimSail2006.jpg",
+        "caption": "Sailing in Florida, October 2006"
+      },
+      "date": 1796170144000,
+      "after": "a2fc49e4fee76671"
+    },
+    {
+      "type": "add",
+      "id": "ad38acb2df5187c5",
+      "item": {
+        "type": "markdown",
+        "id": "ad38acb2df5187c5",
+        "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[AT&T Shannon Research Labs]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170145000,
+      "after": "84fa6d051a210060"
+    }
+  ]
+}

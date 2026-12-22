@@ -48,6 +48,15 @@ MAX_PAGE_BYTES = 120_000
 ISSUE_REPO = "https://github.com/jimscarver/jimscarver.github.io"
 PRINCIPLE = "Equal and opposite action. The universe cannot get free action from nowhere."
 ANCHORS = ROOT / "system" / "anchors.json"
+# Images MyStory.md refers to by file name; the copies live in mystory/.
+STORY_PHOTOS = (
+    "Jim1954.jpg",
+    "EIES_Ribbon_Cutting.jpg",
+    "JimXmas2006.jpg",
+    "Querks2006.gif",
+    "JimHike2006.jpg",
+    "JimSail2006.jpg",
+)
 
 
 def as_slug(title: str) -> str:
@@ -60,8 +69,8 @@ def item_id(slug: str, key: str) -> str:
 
 def rewrite_links(text: str) -> str:
     """Make repository-relative links absolute and photos site-local."""
-    text = text.replace("](Jim1954.jpg)", f"]({SITE}/mystory/Jim1954.jpg)")
-    text = text.replace("](JimXmas2006.jpg)", f"]({SITE}/mystory/JimXmas2006.jpg)")
+    for photo in STORY_PHOTOS:
+        text = text.replace(f"]({photo})", f"]({SITE}/mystory/{photo})")
 
     def repl(m):
         label, url = m.group(1), m.group(2)

@@ -4,12 +4,12 @@
     {
       "type": "markdown",
       "id": "70c2002fa6151c5e",
-      "text": "One of the highlights was my time at **AT&T Shannon Research Labs**. (Yes, *that* Shannon — information theory.) I worked on problems that lived right at the boundary between classical bits and something deeper. Out of that work came a patent for multifactor risk analysis and the first voice and video and device authentication system."
+      "text": "One of the highlights was my time at **AT&T Shannon Research Labs**. (Yes, *that* Shannon — information theory.) I worked on problems that lived right at the boundary between classical bits and something deeper. Out of that work came a patent for multifactor authentication: risk analysis that combines voice, video and device."
     },
     {
       "type": "markdown",
       "id": "edf92ad92b26f3db",
-      "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[Retirement — and the Real Work Begins]] · [[Welcome Visitors]]"
+      "text": "[[The trail and the water]] · [[My Story]] · [[Retirement — and the Real Work Begins]] · [[Welcome Visitors]]"
     }
   ],
   "journal": [
@@ -19,7 +19,7 @@
         "title": "AT&T Shannon Research Labs",
         "story": []
       },
-      "date": 1796170080000
+      "date": 1796170200000
     },
     {
       "type": "add",
@@ -27,9 +27,9 @@
       "item": {
         "type": "markdown",
         "id": "70c2002fa6151c5e",
-        "text": "One of the highlights was my time at **AT&T Shannon Research Labs**. (Yes, *that* Shannon — information theory.) I worked on problems that lived right at the boundary between classical bits and something deeper. Out of that work came a patent for multifactor risk analysis and the first voice and video and device authentication system."
+        "text": "One of the highlights was my time at **AT&T Shannon Research Labs**. (Yes, *that* Shannon — information theory.) I worked on problems that lived right at the boundary between classical bits and something deeper. Out of that work came a patent for multifactor authentication: risk analysis that combines voice, video and device."
       },
-      "date": 1796170081000
+      "date": 1796170201000
     },
     {
       "type": "add",
@@ -37,9 +37,9 @@
       "item": {
         "type": "markdown",
         "id": "edf92ad92b26f3db",
-        "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[Retirement — and the Real Work Begins]] · [[Welcome Visitors]]"
+        "text": "[[The trail and the water]] · [[My Story]] · [[Retirement — and the Real Work Begins]] · [[Welcome Visitors]]"
       },
-      "date": 1796170082000,
+      "date": 1796170202000,
       "after": "70c2002fa6151c5e"
     }
   ]
