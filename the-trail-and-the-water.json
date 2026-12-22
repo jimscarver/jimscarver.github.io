@@ -21,51 +21,57 @@
       "type": "image",
       "id": "84fa6d051a210060",
       "text": "https://jimscarver.com/mystory/MomSeaKing.jpg",
-      "caption": "My mother aboard the Sea King on their honeymoon"
+      "caption": "My mother aboard the Sea King on their honeymoon, Florida, 1947"
     },
     {
-      "type": "markdown",
+      "type": "image",
       "id": "ad38acb2df5187c5",
-      "text": "I have been a sailor since I was nine. I started on a Sailfish, got a MacGregor 17 and worked my way up, and finally I got the boat of my dreams, a MacGregor 26 sailing cruiser. Then I found I had lost my sea legs after a couple of surgeries. So the boat is at my brother Bob's in New Jersey, and we go on a family sailing reunion every year, hopefully."
+      "text": "https://jimscarver.com/mystory/FrankSeaKing.jpg",
+      "caption": "My dad on the same trip"
     },
     {
       "type": "markdown",
       "id": "839a4b63eeb8d9d5",
+      "text": "I have been a sailor since I was nine. I started on a Sailfish, got a MacGregor 17 and worked my way up, and finally I got the boat of my dreams, a MacGregor 26 sailing cruiser. Then I found I had lost my sea legs after a couple of surgeries. So the boat is at my brother Bob's in New Jersey, and we go on a family sailing reunion every year, hopefully."
+    },
+    {
+      "type": "markdown",
+      "id": "09f05b96412c7bb7",
       "text": "My father won the sailing race, way ahead of the pack, at 92 years old."
     },
     {
       "type": "image",
-      "id": "09f05b96412c7bb7",
+      "id": "940a81522125a775",
       "text": "https://jimscarver.com/mystory/SailRace2007.jpg",
       "caption": "The pack on the left, and my father out in front all alone on the right, May 2007"
     },
     {
       "type": "image",
-      "id": "940a81522125a775",
+      "id": "a55965d61998ac9a",
       "text": "https://jimscarver.com/mystory/SailTower.jpg",
       "caption": "My father, first one around the chapel on the island in Smoke Rise lake, May 2007"
     },
     {
       "type": "image",
-      "id": "a55965d61998ac9a",
+      "id": "0fb62137275210be",
       "text": "https://jimscarver.com/mystory/SailDog2012.jpg",
       "caption": "On watch in a life jacket, June 2012"
     },
     {
       "type": "image",
-      "id": "0fb62137275210be",
+      "id": "4974e7eb79c2f5d9",
       "text": "https://jimscarver.com/mystory/SailBeach.jpg",
       "caption": "Pulled up on the beach"
     },
     {
       "type": "image",
-      "id": "4974e7eb79c2f5d9",
+      "id": "7a4d6d8334ad1b80",
       "text": "https://jimscarver.com/mystory/JimSail2006.jpg",
       "caption": "Sailing in Florida, October 2006"
     },
     {
       "type": "markdown",
-      "id": "7a4d6d8334ad1b80",
+      "id": "7aa58d6351c40ea2",
       "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[AT&T Shannon Research Labs]] · [[Welcome Visitors]]"
     }
   ],
@@ -118,7 +124,7 @@
         "type": "image",
         "id": "84fa6d051a210060",
         "text": "https://jimscarver.com/mystory/MomSeaKing.jpg",
-        "caption": "My mother aboard the Sea King on their honeymoon"
+        "caption": "My mother aboard the Sea King on their honeymoon, Florida, 1947"
       },
       "date": 1796170264000,
       "after": "a2fc49e4fee76671"
@@ -127,9 +133,10 @@
       "type": "add",
       "id": "ad38acb2df5187c5",
       "item": {
-        "type": "markdown",
+        "type": "image",
         "id": "ad38acb2df5187c5",
-        "text": "I have been a sailor since I was nine. I started on a Sailfish, got a MacGregor 17 and worked my way up, and finally I got the boat of my dreams, a MacGregor 26 sailing cruiser. Then I found I had lost my sea legs after a couple of surgeries. So the boat is at my brother Bob's in New Jersey, and we go on a family sailing reunion every year, hopefully."
+        "text": "https://jimscarver.com/mystory/FrankSeaKing.jpg",
+        "caption": "My dad on the same trip"
       },
       "date": 1796170265000,
       "after": "84fa6d051a210060"
@@ -140,7 +147,7 @@
       "item": {
         "type": "markdown",
         "id": "839a4b63eeb8d9d5",
-        "text": "My father won the sailing race, way ahead of the pack, at 92 years old."
+        "text": "I have been a sailor since I was nine. I started on a Sailfish, got a MacGregor 17 and worked my way up, and finally I got the boat of my dreams, a MacGregor 26 sailing cruiser. Then I found I had lost my sea legs after a couple of surgeries. So the boat is at my brother Bob's in New Jersey, and we go on a family sailing reunion every year, hopefully."
       },
       "date": 1796170266000,
       "after": "ad38acb2df5187c5"
@@ -149,10 +156,9 @@
       "type": "add",
       "id": "09f05b96412c7bb7",
       "item": {
-        "type": "image",
+        "type": "markdown",
         "id": "09f05b96412c7bb7",
-        "text": "https://jimscarver.com/mystory/SailRace2007.jpg",
-        "caption": "The pack on the left, and my father out in front all alone on the right, May 2007"
+        "text": "My father won the sailing race, way ahead of the pack, at 92 years old."
       },
       "date": 1796170267000,
       "after": "839a4b63eeb8d9d5"
@@ -163,8 +169,8 @@
       "item": {
         "type": "image",
         "id": "940a81522125a775",
-        "text": "https://jimscarver.com/mystory/SailTower.jpg",
-        "caption": "My father, first one around the chapel on the island in Smoke Rise lake, May 2007"
+        "text": "https://jimscarver.com/mystory/SailRace2007.jpg",
+        "caption": "The pack on the left, and my father out in front all alone on the right, May 2007"
       },
       "date": 1796170268000,
       "after": "09f05b96412c7bb7"
@@ -175,8 +181,8 @@
       "item": {
         "type": "image",
         "id": "a55965d61998ac9a",
-        "text": "https://jimscarver.com/mystory/SailDog2012.jpg",
-        "caption": "On watch in a life jacket, June 2012"
+        "text": "https://jimscarver.com/mystory/SailTower.jpg",
+        "caption": "My father, first one around the chapel on the island in Smoke Rise lake, May 2007"
       },
       "date": 1796170269000,
       "after": "940a81522125a775"
@@ -187,8 +193,8 @@
       "item": {
         "type": "image",
         "id": "0fb62137275210be",
-        "text": "https://jimscarver.com/mystory/SailBeach.jpg",
-        "caption": "Pulled up on the beach"
+        "text": "https://jimscarver.com/mystory/SailDog2012.jpg",
+        "caption": "On watch in a life jacket, June 2012"
       },
       "date": 1796170270000,
       "after": "a55965d61998ac9a"
@@ -199,8 +205,8 @@
       "item": {
         "type": "image",
         "id": "4974e7eb79c2f5d9",
-        "text": "https://jimscarver.com/mystory/JimSail2006.jpg",
-        "caption": "Sailing in Florida, October 2006"
+        "text": "https://jimscarver.com/mystory/SailBeach.jpg",
+        "caption": "Pulled up on the beach"
       },
       "date": 1796170271000,
       "after": "0fb62137275210be"
@@ -209,12 +215,24 @@
       "type": "add",
       "id": "7a4d6d8334ad1b80",
       "item": {
-        "type": "markdown",
+        "type": "image",
         "id": "7a4d6d8334ad1b80",
-        "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[AT&T Shannon Research Labs]] · [[Welcome Visitors]]"
+        "text": "https://jimscarver.com/mystory/JimSail2006.jpg",
+        "caption": "Sailing in Florida, October 2006"
       },
       "date": 1796170272000,
       "after": "4974e7eb79c2f5d9"
+    },
+    {
+      "type": "add",
+      "id": "7aa58d6351c40ea2",
+      "item": {
+        "type": "markdown",
+        "id": "7aa58d6351c40ea2",
+        "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[AT&T Shannon Research Labs]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170273000,
+      "after": "7a4d6d8334ad1b80"
     }
   ]
 }
