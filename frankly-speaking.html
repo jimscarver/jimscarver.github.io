@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frankly Speaking — Jim Whitescarver’s Wiki</title>
+    <meta name="description" content="My dad was Frank, and I quote him constantly." />
+    <link rel="canonical" href="https://jimscarver.com/view/frankly-speaking/" />
+    <link rel="alternate" type="application/json" href="https://jimscarver.com/frankly-speaking.json" title="fedWiki JSON">
+    <style>
+:root {
+  color-scheme: light dark;
+  --bg: #fcfbf7;
+  --fg: #1c1b18;
+  --muted: #5d5a52;
+  --rule: #d9d4c8;
+  --accent: #7a4a1f;
+  --card: #fffdf8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151513;
+    --fg: #f4f1e8;
+    --muted: #b9b4a8;
+    --rule: #3a3833;
+    --accent: #e0b07a;
+    --card: #1d1c19;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 1.06rem/1.7 Georgia, "Times New Roman", serif;
+}
+a { color: var(--accent); text-underline-offset: 0.15em; }
+.top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 1.1rem 1.4rem;
+  border-bottom: 1px solid var(--rule);
+  background: var(--card);
+}
+.brand {
+  color: var(--fg);
+  text-decoration: none;
+  font: 600 1.05rem/1.2 ui-sans-serif, system-ui, sans-serif;
+}
+.brand span { color: var(--accent); }
+.top-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font: 500 0.86rem/1.4 ui-sans-serif, system-ui, sans-serif;
+}
+.top-links a { color: var(--muted); text-decoration: none; }
+.top-links a:hover { color: var(--accent); text-decoration: underline; }
+main { max-width: 46rem; margin: 0 auto; padding: 2.4rem 1.25rem 4rem; }
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: var(--accent);
+  font: 600 0.78rem/1.2 ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+h1 { margin: 0 0 1.5rem; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.08; font-weight: 600; }
+.article h2, .article h3, .article h4 {
+  margin: 2.4rem 0 0.6rem;
+  line-height: 1.25;
+  font-weight: 600;
+  scroll-margin-top: 1rem;
+}
+.article h2 { font-size: 1.5rem; }
+.article h3 { font-size: 1.28rem; }
+.article p { margin: 0 0 1.05rem; }
+.article ul, .article ol { margin: 0 0 1.2rem; padding-left: 1.35rem; }
+.article li { margin: 0.4rem 0; }
+.article blockquote {
+  margin: 1.4rem 0;
+  padding: 0.2rem 1rem;
+  border-left: 3px solid var(--accent);
+  color: var(--muted);
+}
+.article code {
+  font: 0.88em/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+  overflow-wrap: anywhere;
+}
+.article pre {
+  overflow-x: auto;
+  padding: 0.9rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--rule);
+}
+.article hr { border: 0; border-top: 1px solid var(--rule); margin: 2.2rem 0; }
+.wiki-figure { margin: 2rem 0; }
+.wiki-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+}
+.wiki-figure figcaption {
+  margin-top: 0.4rem;
+  color: var(--muted);
+  font: 0.84rem/1.4 ui-sans-serif, system-ui, sans-serif;
+}
+.lede { color: var(--muted); font-size: 1.1rem; }
+.index { list-style: none; margin: 0 0 1.5rem; padding: 0; }
+.index li { margin: 0 0 0.85rem; }
+.index a { font-weight: 600; }
+.index span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+.page-foot {
+  margin-top: 3rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font: 0.88rem/1.55 ui-sans-serif, system-ui, sans-serif;
+}
+.page-foot p { margin: 0 0 0.6rem; }
+.principle {
+  padding-left: 0.8rem;
+  border-left: 3px solid var(--accent);
+  color: var(--fg);
+  font-style: italic;
+}
+.issues a { font-weight: 600; }
+.meta { font-size: 0.84rem; }
+.anchor {
+  color: var(--fg);
+  font-size: 0.88rem;
+}
+.anchor code { font-size: 0.84em; }
+.proof {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.25rem 1rem;
+  margin: 1.2rem 0 1.5rem;
+  font: 0.86rem/1.5 ui-sans-serif, system-ui, sans-serif;
+}
+.proof dt { color: var(--muted); }
+.proof dd { margin: 0; overflow-wrap: anywhere; }
+table.anchors {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  font: 0.84rem/1.45 ui-sans-serif, system-ui, sans-serif;
+}
+table.anchors th, table.anchors td {
+  padding: 0.45rem 0.4rem;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+table.anchors th { color: var(--muted); font-weight: 600; }
+.verify {
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--rule);
+  background: var(--card);
+  color: var(--accent);
+  font: 600 0.8rem/1.2 ui-sans-serif, system-ui, sans-serif;
+  cursor: pointer;
+}
+.match { color: #2e7d32; font-weight: 600; }
+.mismatch { color: #b3261e; font-weight: 600; }
+@media (prefers-color-scheme: dark) {
+  .match { color: #81c784; }
+  .mismatch { color: #f28b82; }
+}
+@media print {
+  .top, .page-foot { display: none; }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  a { color: #000; }
+}
+</style>
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/">Jim Whitescarver<span>’s Wiki</span></a>
+      <nav class="top-links" aria-label="Site">
+        <a href="/view/">All pages</a>
+        <a href="/">Interactive reader</a>
+        <a href="/about/">About Jim</a>
+        <a href="https://wikiworld.com/">WikiWorld</a>
+        <a href="https://github.com/jimscarver">GitHub</a>
+        <a href="https://www.linkedin.com/in/jimscarver">LinkedIn</a>
+        <a href="https://www.quora.com/profile/Jim-Whitescarver">Quora</a>
+        <a href="https://www.facebook.com/jim.whitescarver">Facebook</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow">Federated Wiki</p>
+      <h1>Frankly Speaking</h1>
+      <article class="article"><p>My dad was Frank, and I quote him constantly. Here is some of what he taught me. Where QLF bears on a saying, I say how.</p>
+<p><strong>"Do one thing and you can't fail. Do two things and you can't succeed."</strong> QLF does one thing. It rests on one conjecture, Zero Free Action, and everything else has to be derived, named with its source, or labelled as a reading (<a href="https://github.com/rhovision-org/quantum-logical-framework/blob/main/Framing.md" target="_blank" rel="noopener noreferrer">Framing.md</a>).</p>
+<p><strong>"Don't talk about it. DO IT!"</strong> He also said, "It is better to act and be wrong, than to not act." In QLF, to do is to close: an agent is a system that closes, and nothing has happened until something does (<a href="https://github.com/rhovision-org/quantum-logical-framework/blob/main/Philosophy.md" target="_blank" rel="noopener noreferrer">Philosophy.md</a> §3c).</p>
+<p><strong>"Nothing is an accident."</strong> I never fully understood this one until I grokked deterministic QLF. We call a decay random because we can't track everything that led up to it, not because it had no reason (<a href="https://github.com/rhovision-org/quantum-logical-framework/blob/main/Decay.md" target="_blank" rel="noopener noreferrer">Decay.md</a> §1a). That is a choice of interpretation. The data allow it but don't force it (<a href="https://github.com/rhovision-org/quantum-logical-framework/blob/main/UniversalRelativity.md" target="_blank" rel="noopener noreferrer">UniversalRelativity.md</a> §6a).</p>
+<p><strong>"All people are logical."</strong> I protested, "What about Mom?!" Females, to me, answered perfectly logical questions with info that didn't answer the question. It was only after marrying one that I realized they are usually right. :) We all think with amazingly perfect logic. Our error is applying it in the wrong context. Damn, he was right again.</p>
+<p><strong>"The impossible just takes longer."</strong> The guy only willing to try 99 times can't succeed. The <a href="https://github.com/rhovision-org/quantum-logical-framework/blob/main/Law_Of_Exceptions.md" target="_blank" rel="noopener noreferrer">Law of Exceptions</a> has a version of this, proved in Lean: whatever limit you set, some history that doesn't close within it closes one step beyond. Not everything closes, but no limit is the last one.</p>
+<p><strong>"The smartest person is the one who makes the most mistakes first."</strong> And if you didn't do anything right, at least you could serve as a bad example. Nature works that way in QLF: every possibility is there to be tried, and only what balances becomes real.</p>
+<p><strong>"Every problem is an opportunity."</strong> Solving problems creates value, and it is the manifestation of intelligence. Dad made his money solving problems.</p>
+<p><strong>"Don't do what other people want you to do, do what you want to do."</strong> And its partner, <strong>"What do you care what other people think?"</strong> He gave me great freedom, so that I might learn by the consequences. I say autonomy is the key to collective intelligence too: a group can only think together if its members think for themselves.</p>
+<p><strong>"Read Einstein, don't read <em>about</em> Einstein."</strong> The scientist himself is often easier to understand than the textbook. In my teens I read Einstein's own little book on relativity and was amazed.</p>
+<p><strong>"If you need to turn, lean!"</strong> I leaned twenty feet too soon and met a fire hydrant.</p>
+<p>He hated to admit it, but whatever position you took, he gave you the other side. He taught me that we do not know what we think we know. In 2007, when I was going on about the future of science, he reminded me that theory is not experimental science, and that it is enough to know there will be exceptions, because the human condition is success by luck. I agreed with the first point and argued with the second.</p>
+<p>It didn't only run one way. I tried for 35 years to convince him that the universe was discrete and digital, until I gave him Wolfram's <em>A New Kind of Science</em> for Father's Day and he was converted. The three rules he taught me about the physical world are in the <a href="https://github.com/rhovision-org/quantum-logical-framework/blob/main/Origin_Story.md" target="_blank" rel="noopener noreferrer">Origin Story</a>.</p>
+<p><a href="/view/the-knee-lessons/">The Knee Lessons</a> · <a href="/view/my-story/">My Story</a> · <a href="/view/school-days-and-the-family-business/">School Days and the Family Business</a> · <a href="/view/welcome-visitors/">Welcome Visitors</a></p></article>
+      <footer class="page-foot">
+        <p class="principle">Equal and opposite action. The universe cannot get free action from nowhere.</p><p class="anchor">Not in the current on-chain anchor.</p><p class="issues">Page issue: <a href="https://github.com/jimscarver/jimscarver.github.io/issues/new?title=Wiki%3A%20Frankly%20Speaking&body=Page%3A%20Frankly%20Speaking%0AView%3A%20https%3A%2F%2Fjimscarver.com%2Fview%2Ffrankly-speaking%2F%0AJSON%3A%20https%3A%2F%2Fjimscarver.com%2Ffrankly-speaking.json%0A%0AWhat%20should%20change%3F%0A">Add issue</a> · <a href="https://github.com/jimscarver/jimscarver.github.io/issues?q=is%3Aissue%20%22Frankly%20Speaking%22">Update issue</a></p><p class="meta"><a href="/frankly-speaking.json">Page JSON</a> · <a href="/view/">All pages</a> · <a href="/">Interactive reader</a></p>
+      </footer>
+    </main>
+  </body>
+</html>
