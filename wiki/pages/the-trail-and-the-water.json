@@ -18,14 +18,19 @@
       "text": "That October I sailed the *Lucky Duck* in Florida with my cousin Ted. My mother spoiled me with unconditional love and my father taught me that the impossible just takes longer, so I want to do everything."
     },
     {
-      "type": "image",
+      "type": "markdown",
       "id": "84fa6d051a210060",
+      "text": "I have been a sailor since I was nine. I started on a Sailfish, got a MacGregor 17 and worked my way up, and finally I got the boat of my dreams, a MacGregor 26 sailing cruiser. Then I found I had lost my sea legs after a couple of surgeries. So the boat is at my brother Bob's in New Jersey, and we go on a family sailing reunion every year, hopefully."
+    },
+    {
+      "type": "image",
+      "id": "ad38acb2df5187c5",
       "text": "https://jimscarver.com/mystory/JimSail2006.jpg",
       "caption": "Sailing in Florida, October 2006"
     },
     {
       "type": "markdown",
-      "id": "ad38acb2df5187c5",
+      "id": "839a4b63eeb8d9d5",
       "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[AT&T Shannon Research Labs]] · [[Welcome Visitors]]"
     }
   ],
@@ -75,10 +80,9 @@
       "type": "add",
       "id": "84fa6d051a210060",
       "item": {
-        "type": "image",
+        "type": "markdown",
         "id": "84fa6d051a210060",
-        "text": "https://jimscarver.com/mystory/JimSail2006.jpg",
-        "caption": "Sailing in Florida, October 2006"
+        "text": "I have been a sailor since I was nine. I started on a Sailfish, got a MacGregor 17 and worked my way up, and finally I got the boat of my dreams, a MacGregor 26 sailing cruiser. Then I found I had lost my sea legs after a couple of surgeries. So the boat is at my brother Bob's in New Jersey, and we go on a family sailing reunion every year, hopefully."
       },
       "date": 1796170204000,
       "after": "a2fc49e4fee76671"
@@ -87,12 +91,24 @@
       "type": "add",
       "id": "ad38acb2df5187c5",
       "item": {
-        "type": "markdown",
+        "type": "image",
         "id": "ad38acb2df5187c5",
-        "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[AT&T Shannon Research Labs]] · [[Welcome Visitors]]"
+        "text": "https://jimscarver.com/mystory/JimSail2006.jpg",
+        "caption": "Sailing in Florida, October 2006"
       },
       "date": 1796170205000,
       "after": "84fa6d051a210060"
+    },
+    {
+      "type": "add",
+      "id": "839a4b63eeb8d9d5",
+      "item": {
+        "type": "markdown",
+        "id": "839a4b63eeb8d9d5",
+        "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[AT&T Shannon Research Labs]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170206000,
+      "after": "ad38acb2df5187c5"
     }
   ]
 }

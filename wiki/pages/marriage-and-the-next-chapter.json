@@ -9,11 +9,16 @@
     {
       "type": "markdown",
       "id": "980aee38cd5ca0a0",
-      "text": "Eventually I grew tired of writing the same payroll, accounts payable, general ledger, etc. that thousands of other programmers were writing. Shouldn’t computers eliminate this redundancy? Maybe AI was the answer. I wrote an Eliza-like program that passed the Turing test trivially by including specific information about people in the office. I took courses at Fairleigh Dickinson, and in 1974 I went back to school in earnest to learn real AI."
+      "text": "The kids and I did a lot together: hiking, camping and sailing, and a weekly excursion, usually to Grandma's, singing all the way. Our favorite was \"Side by Side.\" The Johnson O'Connor tests had said I had no musical aptitude, and I mused at how all my children turned out so musical. My daughter Amy explained it: \"Dad, you may not have rhythm, and you sing off key, but Dad, you taught us to sing with heart.\""
     },
     {
       "type": "markdown",
       "id": "76a3e445c228059b",
+      "text": "Eventually I grew tired of writing the same payroll, accounts payable, general ledger, etc. that thousands of other programmers were writing. Shouldn’t computers eliminate this redundancy? Maybe AI was the answer. I wrote an Eliza-like program that passed the Turing test trivially by including specific information about people in the office. I took courses at Fairleigh Dickinson, and in 1974 I went back to school in earnest to learn real AI."
+    },
+    {
+      "type": "markdown",
+      "id": "76f27aef39565232",
       "text": "[[Flapjack and Moozic]] · [[My Story]] · [[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[Welcome Visitors]]"
     }
   ],
@@ -42,7 +47,7 @@
       "item": {
         "type": "markdown",
         "id": "980aee38cd5ca0a0",
-        "text": "Eventually I grew tired of writing the same payroll, accounts payable, general ledger, etc. that thousands of other programmers were writing. Shouldn’t computers eliminate this redundancy? Maybe AI was the answer. I wrote an Eliza-like program that passed the Turing test trivially by including specific information about people in the office. I took courses at Fairleigh Dickinson, and in 1974 I went back to school in earnest to learn real AI."
+        "text": "The kids and I did a lot together: hiking, camping and sailing, and a weekly excursion, usually to Grandma's, singing all the way. Our favorite was \"Side by Side.\" The Johnson O'Connor tests had said I had no musical aptitude, and I mused at how all my children turned out so musical. My daughter Amy explained it: \"Dad, you may not have rhythm, and you sing off key, but Dad, you taught us to sing with heart.\""
       },
       "date": 1796169902000,
       "after": "b1e01eb21054b750"
@@ -53,10 +58,21 @@
       "item": {
         "type": "markdown",
         "id": "76a3e445c228059b",
-        "text": "[[Flapjack and Moozic]] · [[My Story]] · [[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[Welcome Visitors]]"
+        "text": "Eventually I grew tired of writing the same payroll, accounts payable, general ledger, etc. that thousands of other programmers were writing. Shouldn’t computers eliminate this redundancy? Maybe AI was the answer. I wrote an Eliza-like program that passed the Turing test trivially by including specific information about people in the office. I took courses at Fairleigh Dickinson, and in 1974 I went back to school in earnest to learn real AI."
       },
       "date": 1796169903000,
       "after": "980aee38cd5ca0a0"
+    },
+    {
+      "type": "add",
+      "id": "76f27aef39565232",
+      "item": {
+        "type": "markdown",
+        "id": "76f27aef39565232",
+        "text": "[[Flapjack and Moozic]] · [[My Story]] · [[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[Welcome Visitors]]"
+      },
+      "date": 1796169904000,
+      "after": "76a3e445c228059b"
     }
   ]
 }
