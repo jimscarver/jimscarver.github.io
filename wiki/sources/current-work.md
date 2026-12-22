@@ -7,7 +7,11 @@ QLF begins with one conjecture: **Zero Free Action (ZFA)**. Every quantum event 
 
 The program follows the three rules Jim learned from his father: only events happen, energy is inverse size, and everything waves like a clock. Local time is Kitada's; joint closures synchronize clocks; one action quantum belongs to a closure rather than a step; Planck-localized closures are priced out of ordinary matter; gravity is read from delay.
 
-The results are machine-checked in Lean 4 with no `sorry`, with a combinatorial core inside RCA₀, and executable in Python. [[Origin Story]] follows the path from the three rules to the Planck scale; [[My Story]] gives the personal route. The repository records what is proved, what is a named bridge, and what is still open.
+The results are machine-checked in Lean 4 with no `sorry`, with a combinatorial core inside RCA₀, and executable in Python. The eight-twist alphabet has a precursor in Jim's own notebook. In November 2006 he put a page called [Querk Calculus](https://wikiworld.com/view/querkcalculus/) on WikiWorld: eight marks in four equal and opposite pairs, each distinction one bit, each fold a square root of minus one. It had no closure rule and no proofs; those came with QLF.
+
+![The querk diagram from WikiWorld, 2006](https://jimscarver.com/mystory/Querks2006.gif)
+
+[[Origin Story]] follows the path from the three rules to the Planck scale; [[My Story]] gives the personal route. The repository records what is proved, what is a named bridge, and what is still open.
 
 - [Quantum Logical Framework repository](https://github.com/rhovision-org/quantum-logical-framework)
 - [Origin_Story.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Origin_Story.md)
@@ -22,6 +26,8 @@ QuantumOS is a serverless, peer-to-peer room for people and AI agents. A room is
 
 Rooms carry chat, polls, estimates, trust-weighted governance, lemmas, consensus probes and Federated Wiki pages. Agents can join as full members — facilitator, scribe, skeptic — governed by the same liquid trust as the people.
 
+It has a long lineage. EIES (1976) let its users write their own commands; WikiWorld's [NetOS](https://wikiworld.com/view/netos/) page pictured the Internet as one huge computer that everyone's machine is part of, an operating system made of distributed services. [The EIES legacy](https://github.com/rhovision-org/quantum-os/blob/main/EIES_Legacy.md) tells what carried over.
+
 The wiki pages you are reading are the same `{ title, story, journal }` JSON the room uses. A room can load this site with `/wiki import-site https://jimscarver.com/system/sitemap.json`; edits and forks stay in the room's Voices until they are proposed and merged.
 
 - [Open a QuantumOS room](https://rhovision-org.github.io/quantum-os/)
@@ -35,6 +41,8 @@ synopsis: Groups, liquid democracy, trust and councils over rholo's governance c
 group: Current Work
 
 RhoGov is the governance UI for rholo: groups, liquid democracy, a web of trust with censure, multi-stakeholder councils, and inboxes. The facts live in the Inbox, Group and Issue contracts from quantum-os's rgov-core; the policy is computed by rholo's `rho:gov:*` natives; the browser holds the key and signs locally.
+
+A council has one facilitator and records its dissent, for a reason: in the EIES experiments, groups with one leader reached consensus and groups with two split. See [[Collective Intelligence]].
 
 It runs serverless at [rhovision-org.github.io/rhogov](https://rhovision-org.github.io/rhogov/) and opens on the Rholang playground at `playground.rhobot.net`. A community is three contract addresses; an invite link carries the node and the addresses.
 
@@ -64,6 +72,18 @@ synopsis: From EIES to QuantumOS: keeping plurality, trust and judgment in a gro
 group: Current Work
 
 The through-line from EIES to QuantumOS is a single question: how can a group think together without a central server, and without flattening the differences that make the group smarter? Murray Turoff gave Jim the mission; EIES, WikiWorld, FreeTrust, DivvyDAO, CoLab, RChain and RhoGov were attempts; QuantumOS is the current one.
+
+![The ribbon-cutting at the home of EIES, NJIT](https://jimscarver.com/mystory/EIES_Ribbon_Cutting.jpg)
+
+EIES was a laboratory as well as a system, and its bar was strict: a group is collectively intelligent only when its solution beats the best one any member had alone. Some of what it found, as Jim recorded it [on WikiWorld](https://wikiworld.com/view/collectiveintelligence/):
+
+- Without structure, the larger the group, the worse the decision.
+- People take part equally on line, where one or two dominate face to face.
+- People collaborate only if their privacy and control are protected; competitors, only on shared principles.
+- The ideal group size is two. Larger groups work best by making each pairing work.
+- About a quarter of members never use the system, so success often means reaching the absent.
+
+Jim programmed a "computer leader" for those experiments. Groups with an elected leader or the computer leader reached consensus; groups with both split between them. He also built a tool that suggested minimal compromises. In his informal tests it got perfect consensus every time and did worse than the best individual. Agreement is not intelligence.
 
 The design keeps plurality visible. A Federated Wiki page has one canonical version and as many forks as there are voices; a proposal merges a fork only after the room's rule is met. Trust is explicit, delegation is liquid, and AI agents join as members rather than as an oracle.
 

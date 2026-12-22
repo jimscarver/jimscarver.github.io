@@ -167,7 +167,7 @@ The build writes:
 - `anchors/index.html` — the anchor verifier (it shows a not-anchored state when no snapshot exists).
 
 `scripts/build_mystory.py` additionally writes `mystory/index.html`. The
-story's two photographs (`Jim1954.jpg` and `JimXmas2006.jpg`) must already be in
+story's images (listed in `STORY_PHOTOS` in `wiki/build_wiki.py`) must already be in
 `mystory/`; the renderer expects them there.
 
 ## 6. Preview locally

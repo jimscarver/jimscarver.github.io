@@ -51,14 +51,14 @@
     "slug": "marriage-and-the-next-chapter",
     "title": "Marriage and the Next Chapter",
     "date": 1796169843000,
-    "synopsis": "After a year I bicycled home through Wyoming and Nebraska, then hitched back and stopped at Widener, where I met the woman who would become my wife.",
+    "synopsis": "After a year I started home by bicycle, rode about 500 miles, hitched the rest of the way and stopped at Widener, where I met the woman who would become my wife.",
     "group": "My Story",
     "order": 105
   },
   {
     "slug": "njit-eies-murray-turoff--roxanne-hiltz",
     "title": "NJIT, EIES, Murray Turoff & Roxanne Hiltz",
-    "date": 1796169911000,
+    "date": 1796169915000,
     "synopsis": "Then came NJIT — New Jersey Institute of Technology.",
     "group": "My Story",
     "order": 106
@@ -72,52 +72,68 @@
     "order": 107
   },
   {
-    "slug": "consulting-shannon-labs-and-the-patent",
-    "title": "Consulting, Shannon Labs, and the Patent",
-    "date": 1796170022000,
-    "synopsis": "After NJIT I went into consulting with NJIT cohorts.",
+    "slug": "wikiworld-and-the-querks",
+    "title": "WikiWorld and the querks",
+    "date": 1796170025000,
+    "synopsis": "From 2002 I kept a public wiki, WikiWorld, where anyone could think out loud with me.",
     "group": "My Story",
     "order": 108
   },
   {
-    "slug": "att-shannon-research-labs",
-    "title": "AT&T Shannon Research Labs",
+    "slug": "consulting-shannon-labs-and-the-patent",
+    "title": "Consulting, Shannon Labs, and the Patent",
     "date": 1796170082000,
-    "synopsis": "One of the highlights was my time at AT&T Shannon Research Labs.",
+    "synopsis": "After NJIT I went into consulting with NJIT cohorts.",
     "group": "My Story",
     "order": 109
   },
   {
-    "slug": "retirement--and-the-real-work-begins",
-    "title": "Retirement — and the Real Work Begins",
-    "date": 1796170143000,
-    "synopsis": "When I retired, I was done.",
+    "slug": "the-trail-and-the-water",
+    "title": "The trail and the water",
+    "date": 1796170145000,
+    "synopsis": "Many people have told me to go take a hike, so at the end of August 2006 I did, on the Appalachian Trail through Pennsylvania to the Delaware Water Gap.",
     "group": "My Story",
     "order": 110
   },
   {
-    "slug": "rho-calculus-and-rchain",
-    "title": "Rho calculus and RChain",
+    "slug": "att-shannon-research-labs",
+    "title": "AT&T Shannon Research Labs",
     "date": 1796170202000,
-    "synopsis": "I was always seeking a better communication language both for human communication and modeling of quantum communication.",
+    "synopsis": "One of the highlights was my time at AT&T Shannon Research Labs.",
     "group": "My Story",
     "order": 111
   },
   {
-    "slug": "today",
-    "title": "Today",
-    "date": 1796170264000,
-    "synopsis": "With no more dayjob distractions, I sat down and started writing profusely, and then the code, the proofs, and the documents that became the Quantum Logical Framework.",
+    "slug": "retirement--and-the-real-work-begins",
+    "title": "Retirement — and the Real Work Begins",
+    "date": 1796170263000,
+    "synopsis": "When I retired, I was done.",
     "group": "My Story",
     "order": 112
   },
   {
-    "slug": "the-dream-running",
-    "title": "The dream, running",
-    "date": 1796170327000,
-    "synopsis": "I have to add this in June 2026, because the other half of my life just came back from the dead.",
+    "slug": "rho-calculus-and-rchain",
+    "title": "Rho calculus and RChain",
+    "date": 1796170322000,
+    "synopsis": "I was always seeking a better communication language both for human communication and modeling of quantum communication.",
     "group": "My Story",
     "order": 113
+  },
+  {
+    "slug": "today",
+    "title": "Today",
+    "date": 1796170384000,
+    "synopsis": "With no more dayjob distractions, I sat down and started writing profusely, and then the code, the proofs, and the documents that became the Quantum Logical Framework.",
+    "group": "My Story",
+    "order": 114
+  },
+  {
+    "slug": "the-dream-running",
+    "title": "The dream, running",
+    "date": 1796170447000,
+    "synopsis": "I have to add this in June 2026, because the other half of my life just came back from the dead.",
+    "group": "My Story",
+    "order": 115
   },
   {
     "slug": "current-work",
@@ -130,7 +146,7 @@
   {
     "slug": "quantum-logical-framework",
     "title": "Quantum Logical Framework",
-    "date": 1796256065000,
+    "date": 1796256067000,
     "synopsis": "One conjecture, ZFA, and the closure-first account of space, time, matter and gravity.",
     "group": "Current Work",
     "order": 201
@@ -138,7 +154,7 @@
   {
     "slug": "quantumos",
     "title": "QuantumOS",
-    "date": 1796256185000,
+    "date": 1796256186000,
     "synopsis": "Serverless peer-to-peer rooms where people and AI agents share a ZFA process space.",
     "group": "Current Work",
     "order": 203
@@ -146,7 +162,7 @@
   {
     "slug": "rhogov",
     "title": "RhoGov",
-    "date": 1796256305000,
+    "date": 1796256306000,
     "synopsis": "Groups, liquid democracy, trust and councils over rholo's governance contracts.",
     "group": "Current Work",
     "order": 205
@@ -162,7 +178,7 @@
   {
     "slug": "collective-intelligence",
     "title": "Collective Intelligence",
-    "date": 1796256548000,
+    "date": 1796256552000,
     "synopsis": "From EIES to QuantumOS: keeping plurality, trust and judgment in a group that thinks together.",
     "group": "Current Work",
     "order": 209

@@ -14,7 +14,7 @@ SRC = ROOT / "wiki" / "sources" / "MyStory.md"
 OUT = ROOT / "mystory" / "index.html"
 REPO = "https://github.com/rhovision-org/quantum-logical-framework"
 BLOB = REPO + "/blob/main/"
-LAST_COMMIT = "7aeace8"
+LAST_COMMIT = "8eb1542"
 SITE = "https://jimscarver.com"
 ISSUE_TITLE = "MyStory.md: page issue"
 ISSUE_BODY = (
@@ -56,7 +56,7 @@ body_html = md.convert(body)
 toc_html = re.sub(r'^<div class="toc">\s*', "", md.toc)
 toc_html = re.sub(r"\s*</div>\s*$", "", toc_html)
 
-# Turn the two photographs into figures with captions.
+# Turn the images into figures with captions.
 def figure(m):
     alt, src = m.group(1), m.group(2)
     return (

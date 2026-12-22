@@ -23,7 +23,9 @@
       "marriage-and-the-next-chapter": "b798815ee9fcc8fa",
       "njit-eies-murray-turoff--roxanne-hiltz": "b798815ee9fcc8fa",
       "ultimate-reality-conference": "b798815ee9fcc8fa",
+      "wikiworld-and-the-querks": "b798815ee9fcc8fa",
       "consulting-shannon-labs-and-the-patent": "b798815ee9fcc8fa",
+      "the-trail-and-the-water": "b798815ee9fcc8fa",
       "att-shannon-research-labs": "b798815ee9fcc8fa",
       "retirement--and-the-real-work-begins": "b798815ee9fcc8fa",
       "rho-calculus-and-rchain": "b798815ee9fcc8fa",
@@ -85,7 +87,7 @@
     "slug": "marriage-and-the-next-chapter",
     "title": "Marriage and the Next Chapter",
     "date": 1796169843000,
-    "synopsis": "After a year I bicycled home through Wyoming and Nebraska, then hitched back and stopped at Widener, where I met the woman who would become my wife.",
+    "synopsis": "After a year I started home by bicycle, rode about 500 miles, hitched the rest of the way and stopped at Widener, where I met the woman who would become my wife.",
     "links": {
       "flapjack-and-moozic": "76a3e445c228059b",
       "my-story": "76a3e445c228059b",
@@ -96,13 +98,13 @@
   {
     "slug": "njit-eies-murray-turoff--roxanne-hiltz",
     "title": "NJIT, EIES, Murray Turoff & Roxanne Hiltz",
-    "date": 1796169911000,
+    "date": 1796169915000,
     "synopsis": "Then came NJIT — New Jersey Institute of Technology.",
     "links": {
-      "marriage-and-the-next-chapter": "f7a607d91a569068",
-      "my-story": "f7a607d91a569068",
-      "ultimate-reality-conference": "f7a607d91a569068",
-      "welcome-visitors": "f7a607d91a569068"
+      "marriage-and-the-next-chapter": "89958a43e5f23568",
+      "my-story": "89958a43e5f23568",
+      "ultimate-reality-conference": "89958a43e5f23568",
+      "welcome-visitors": "89958a43e5f23568"
     }
   },
   {
@@ -113,29 +115,53 @@
     "links": {
       "njit-eies-murray-turoff--roxanne-hiltz": "8174a23d7c7697da",
       "my-story": "8174a23d7c7697da",
-      "consulting-shannon-labs-and-the-patent": "8174a23d7c7697da",
+      "wikiworld-and-the-querks": "8174a23d7c7697da",
       "welcome-visitors": "8174a23d7c7697da"
+    }
+  },
+  {
+    "slug": "wikiworld-and-the-querks",
+    "title": "WikiWorld and the querks",
+    "date": 1796170025000,
+    "synopsis": "From 2002 I kept a public wiki, WikiWorld, where anyone could think out loud with me.",
+    "links": {
+      "ultimate-reality-conference": "91d3a16378a9e0b3",
+      "my-story": "91d3a16378a9e0b3",
+      "consulting-shannon-labs-and-the-patent": "91d3a16378a9e0b3",
+      "welcome-visitors": "91d3a16378a9e0b3"
     }
   },
   {
     "slug": "consulting-shannon-labs-and-the-patent",
     "title": "Consulting, Shannon Labs, and the Patent",
-    "date": 1796170022000,
+    "date": 1796170082000,
     "synopsis": "After NJIT I went into consulting with NJIT cohorts.",
     "links": {
-      "ultimate-reality-conference": "a27c59f323dfe0ec",
+      "wikiworld-and-the-querks": "a27c59f323dfe0ec",
       "my-story": "a27c59f323dfe0ec",
-      "att-shannon-research-labs": "a27c59f323dfe0ec",
+      "the-trail-and-the-water": "a27c59f323dfe0ec",
       "welcome-visitors": "a27c59f323dfe0ec"
+    }
+  },
+  {
+    "slug": "the-trail-and-the-water",
+    "title": "The trail and the water",
+    "date": 1796170145000,
+    "synopsis": "Many people have told me to go take a hike, so at the end of August 2006 I did, on the Appalachian Trail through Pennsylvania to the Delaware Water Gap.",
+    "links": {
+      "consulting-shannon-labs-and-the-patent": "ad38acb2df5187c5",
+      "my-story": "ad38acb2df5187c5",
+      "att-shannon-research-labs": "ad38acb2df5187c5",
+      "welcome-visitors": "ad38acb2df5187c5"
     }
   },
   {
     "slug": "att-shannon-research-labs",
     "title": "AT&T Shannon Research Labs",
-    "date": 1796170082000,
+    "date": 1796170202000,
     "synopsis": "One of the highlights was my time at AT&T Shannon Research Labs.",
     "links": {
-      "consulting-shannon-labs-and-the-patent": "edf92ad92b26f3db",
+      "the-trail-and-the-water": "edf92ad92b26f3db",
       "my-story": "edf92ad92b26f3db",
       "retirement--and-the-real-work-begins": "edf92ad92b26f3db",
       "welcome-visitors": "edf92ad92b26f3db"
@@ -144,7 +170,7 @@
   {
     "slug": "retirement--and-the-real-work-begins",
     "title": "Retirement — and the Real Work Begins",
-    "date": 1796170143000,
+    "date": 1796170263000,
     "synopsis": "When I retired, I was done.",
     "links": {
       "att-shannon-research-labs": "5822ced3ab8b57a2",
@@ -156,7 +182,7 @@
   {
     "slug": "rho-calculus-and-rchain",
     "title": "Rho calculus and RChain",
-    "date": 1796170202000,
+    "date": 1796170322000,
     "synopsis": "I was always seeking a better communication language both for human communication and modeling of quantum communication.",
     "links": {
       "retirement--and-the-real-work-begins": "6061a35bcc86429e",
@@ -168,7 +194,7 @@
   {
     "slug": "today",
     "title": "Today",
-    "date": 1796170264000,
+    "date": 1796170384000,
     "synopsis": "With no more dayjob distractions, I sat down and started writing profusely, and then the code, the proofs, and the documents that became the Quantum Logical Framework.",
     "links": {
       "rho-calculus-and-rchain": "cb43ebedd43415cd",
@@ -180,7 +206,7 @@
   {
     "slug": "the-dream-running",
     "title": "The dream, running",
-    "date": 1796170327000,
+    "date": 1796170447000,
     "synopsis": "I have to add this in June 2026, because the other half of my life just came back from the dead.",
     "links": {
       "today": "aea2ce81ca43e363",
@@ -207,33 +233,34 @@
   {
     "slug": "quantum-logical-framework",
     "title": "Quantum Logical Framework",
-    "date": 1796256065000,
+    "date": 1796256067000,
     "synopsis": "One conjecture, ZFA, and the closure-first account of space, time, matter and gravity.",
     "links": {
-      "origin-story": "f20d3aee8ecd660c",
-      "my-story": "f20d3aee8ecd660c",
-      "current-work": "35246bbb89747f9d",
-      "welcome-visitors": "35246bbb89747f9d"
+      "origin-story": "35246bbb89747f9d",
+      "my-story": "35246bbb89747f9d",
+      "current-work": "3da70741f930efdb",
+      "welcome-visitors": "3da70741f930efdb"
     }
   },
   {
     "slug": "quantumos",
     "title": "QuantumOS",
-    "date": 1796256185000,
+    "date": 1796256186000,
     "synopsis": "Serverless peer-to-peer rooms where people and AI agents share a ZFA process space.",
     "links": {
-      "current-work": "7de74dbb1285cba0",
-      "welcome-visitors": "7de74dbb1285cba0"
+      "current-work": "441537cdfdf0aede",
+      "welcome-visitors": "441537cdfdf0aede"
     }
   },
   {
     "slug": "rhogov",
     "title": "RhoGov",
-    "date": 1796256305000,
+    "date": 1796256306000,
     "synopsis": "Groups, liquid democracy, trust and councils over rholo's governance contracts.",
     "links": {
-      "current-work": "9a0ac73bec7cfa16",
-      "welcome-visitors": "9a0ac73bec7cfa16"
+      "collective-intelligence": "5543dd8181d6cfb7",
+      "current-work": "65f215da0cad0f73",
+      "welcome-visitors": "65f215da0cad0f73"
     }
   },
   {
@@ -249,13 +276,13 @@
   {
     "slug": "collective-intelligence",
     "title": "Collective Intelligence",
-    "date": 1796256548000,
+    "date": 1796256552000,
     "synopsis": "From EIES to QuantumOS: keeping plurality, trust and judgment in a group that thinks together.",
     "links": {
-      "my-story": "364e67dee333efe8",
-      "current-work": "364e67dee333efe8",
-      "jimbot": "21b6bc8b096c4247",
-      "welcome-visitors": "53e0a6de5eb9c429"
+      "my-story": "c85fe1b95ae24e3b",
+      "current-work": "c85fe1b95ae24e3b",
+      "jimbot": "2383c7c115a1f6fd",
+      "welcome-visitors": "42cf2eae5b3ff9e0"
     }
   },
   {

@@ -14,16 +14,21 @@
     {
       "type": "markdown",
       "id": "4c8e93e91447952d",
-      "text": "The wiki pages you are reading are the same `{ title, story, journal }` JSON the room uses. A room can load this site with `/wiki import-site https://jimscarver.com/system/sitemap.json`; edits and forks stay in the room's Voices until they are proposed and merged."
+      "text": "It has a long lineage. EIES (1976) let its users write their own commands; WikiWorld's [NetOS](https://wikiworld.com/view/netos/) page pictured the Internet as one huge computer that everyone's machine is part of, an operating system made of distributed services. [The EIES legacy](https://github.com/rhovision-org/quantum-os/blob/main/EIES_Legacy.md) tells what carried over."
     },
     {
       "type": "markdown",
       "id": "9162b458bad75cfb",
-      "text": "- [Open a QuantumOS room](https://rhovision-org.github.io/quantum-os/)\n- [QuantumOS repository](https://github.com/rhovision-org/quantum-os)\n- [Room wiki documentation](https://github.com/rhovision-org/quantum-os/blob/main/docs/wiki.md)\n- [The QuantumOS section of the portfolio](https://jimscarver.com/about/#quantumos)"
+      "text": "The wiki pages you are reading are the same `{ title, story, journal }` JSON the room uses. A room can load this site with `/wiki import-site https://jimscarver.com/system/sitemap.json`; edits and forks stay in the room's Voices until they are proposed and merged."
     },
     {
       "type": "markdown",
       "id": "7de74dbb1285cba0",
+      "text": "- [Open a QuantumOS room](https://rhovision-org.github.io/quantum-os/)\n- [QuantumOS repository](https://github.com/rhovision-org/quantum-os)\n- [Room wiki documentation](https://github.com/rhovision-org/quantum-os/blob/main/docs/wiki.md)\n- [The QuantumOS section of the portfolio](https://jimscarver.com/about/#quantumos)"
+    },
+    {
+      "type": "markdown",
+      "id": "441537cdfdf0aede",
       "text": "[[Current Work]] · [[Welcome Visitors]]"
     }
   ],
@@ -63,7 +68,7 @@
       "item": {
         "type": "markdown",
         "id": "4c8e93e91447952d",
-        "text": "The wiki pages you are reading are the same `{ title, story, journal }` JSON the room uses. A room can load this site with `/wiki import-site https://jimscarver.com/system/sitemap.json`; edits and forks stay in the room's Voices until they are proposed and merged."
+        "text": "It has a long lineage. EIES (1976) let its users write their own commands; WikiWorld's [NetOS](https://wikiworld.com/view/netos/) page pictured the Internet as one huge computer that everyone's machine is part of, an operating system made of distributed services. [The EIES legacy](https://github.com/rhovision-org/quantum-os/blob/main/EIES_Legacy.md) tells what carried over."
       },
       "date": 1796256183000,
       "after": "ebdf312be13d5a92"
@@ -74,7 +79,7 @@
       "item": {
         "type": "markdown",
         "id": "9162b458bad75cfb",
-        "text": "- [Open a QuantumOS room](https://rhovision-org.github.io/quantum-os/)\n- [QuantumOS repository](https://github.com/rhovision-org/quantum-os)\n- [Room wiki documentation](https://github.com/rhovision-org/quantum-os/blob/main/docs/wiki.md)\n- [The QuantumOS section of the portfolio](https://jimscarver.com/about/#quantumos)"
+        "text": "The wiki pages you are reading are the same `{ title, story, journal }` JSON the room uses. A room can load this site with `/wiki import-site https://jimscarver.com/system/sitemap.json`; edits and forks stay in the room's Voices until they are proposed and merged."
       },
       "date": 1796256184000,
       "after": "4c8e93e91447952d"
@@ -85,10 +90,21 @@
       "item": {
         "type": "markdown",
         "id": "7de74dbb1285cba0",
-        "text": "[[Current Work]] · [[Welcome Visitors]]"
+        "text": "- [Open a QuantumOS room](https://rhovision-org.github.io/quantum-os/)\n- [QuantumOS repository](https://github.com/rhovision-org/quantum-os)\n- [Room wiki documentation](https://github.com/rhovision-org/quantum-os/blob/main/docs/wiki.md)\n- [The QuantumOS section of the portfolio](https://jimscarver.com/about/#quantumos)"
       },
       "date": 1796256185000,
       "after": "9162b458bad75cfb"
+    },
+    {
+      "type": "add",
+      "id": "441537cdfdf0aede",
+      "item": {
+        "type": "markdown",
+        "id": "441537cdfdf0aede",
+        "text": "[[Current Work]] · [[Welcome Visitors]]"
+      },
+      "date": 1796256186000,
+      "after": "7de74dbb1285cba0"
     }
   ]
 }

@@ -14,16 +14,27 @@
     {
       "type": "markdown",
       "id": "f20d3aee8ecd660c",
-      "text": "The results are machine-checked in Lean 4 with no `sorry`, with a combinatorial core inside RCA₀, and executable in Python. [[Origin Story]] follows the path from the three rules to the Planck scale; [[My Story]] gives the personal route. The repository records what is proved, what is a named bridge, and what is still open."
+      "text": "The results are machine-checked in Lean 4 with no `sorry`, with a combinatorial core inside RCA₀, and executable in Python. The eight-twist alphabet has a precursor in Jim's own notebook. In November 2006 he put a page called [Querk Calculus](https://wikiworld.com/view/querkcalculus/) on WikiWorld: eight marks in four equal and opposite pairs, each distinction one bit, each fold a square root of minus one. It had no closure rule and no proofs; those came with QLF."
     },
     {
-      "type": "markdown",
+      "type": "image",
       "id": "2b62706b8f250f93",
-      "text": "- [Quantum Logical Framework repository](https://github.com/rhovision-org/quantum-logical-framework)\n- [Origin_Story.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Origin_Story.md)\n- [The QLF section of the portfolio](https://jimscarver.com/about/#qlf)"
+      "text": "https://jimscarver.com/mystory/Querks2006.gif",
+      "caption": "The querk diagram from WikiWorld, 2006"
     },
     {
       "type": "markdown",
       "id": "35246bbb89747f9d",
+      "text": "[[Origin Story]] follows the path from the three rules to the Planck scale; [[My Story]] gives the personal route. The repository records what is proved, what is a named bridge, and what is still open."
+    },
+    {
+      "type": "markdown",
+      "id": "3035c4da1693cdd6",
+      "text": "- [Quantum Logical Framework repository](https://github.com/rhovision-org/quantum-logical-framework)\n- [Origin_Story.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Origin_Story.md)\n- [The QLF section of the portfolio](https://jimscarver.com/about/#qlf)"
+    },
+    {
+      "type": "markdown",
+      "id": "3da70741f930efdb",
       "text": "[[Current Work]] · [[Welcome Visitors]]"
     }
   ],
@@ -63,7 +74,7 @@
       "item": {
         "type": "markdown",
         "id": "f20d3aee8ecd660c",
-        "text": "The results are machine-checked in Lean 4 with no `sorry`, with a combinatorial core inside RCA₀, and executable in Python. [[Origin Story]] follows the path from the three rules to the Planck scale; [[My Story]] gives the personal route. The repository records what is proved, what is a named bridge, and what is still open."
+        "text": "The results are machine-checked in Lean 4 with no `sorry`, with a combinatorial core inside RCA₀, and executable in Python. The eight-twist alphabet has a precursor in Jim's own notebook. In November 2006 he put a page called [Querk Calculus](https://wikiworld.com/view/querkcalculus/) on WikiWorld: eight marks in four equal and opposite pairs, each distinction one bit, each fold a square root of minus one. It had no closure rule and no proofs; those came with QLF."
       },
       "date": 1796256063000,
       "after": "280b5063785f735a"
@@ -72,9 +83,10 @@
       "type": "add",
       "id": "2b62706b8f250f93",
       "item": {
-        "type": "markdown",
+        "type": "image",
         "id": "2b62706b8f250f93",
-        "text": "- [Quantum Logical Framework repository](https://github.com/rhovision-org/quantum-logical-framework)\n- [Origin_Story.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Origin_Story.md)\n- [The QLF section of the portfolio](https://jimscarver.com/about/#qlf)"
+        "text": "https://jimscarver.com/mystory/Querks2006.gif",
+        "caption": "The querk diagram from WikiWorld, 2006"
       },
       "date": 1796256064000,
       "after": "f20d3aee8ecd660c"
@@ -85,10 +97,32 @@
       "item": {
         "type": "markdown",
         "id": "35246bbb89747f9d",
-        "text": "[[Current Work]] · [[Welcome Visitors]]"
+        "text": "[[Origin Story]] follows the path from the three rules to the Planck scale; [[My Story]] gives the personal route. The repository records what is proved, what is a named bridge, and what is still open."
       },
       "date": 1796256065000,
       "after": "2b62706b8f250f93"
+    },
+    {
+      "type": "add",
+      "id": "3035c4da1693cdd6",
+      "item": {
+        "type": "markdown",
+        "id": "3035c4da1693cdd6",
+        "text": "- [Quantum Logical Framework repository](https://github.com/rhovision-org/quantum-logical-framework)\n- [Origin_Story.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Origin_Story.md)\n- [The QLF section of the portfolio](https://jimscarver.com/about/#qlf)"
+      },
+      "date": 1796256066000,
+      "after": "35246bbb89747f9d"
+    },
+    {
+      "type": "add",
+      "id": "3da70741f930efdb",
+      "item": {
+        "type": "markdown",
+        "id": "3da70741f930efdb",
+        "text": "[[Current Work]] · [[Welcome Visitors]]"
+      },
+      "date": 1796256067000,
+      "after": "3035c4da1693cdd6"
     }
   ]
 }
