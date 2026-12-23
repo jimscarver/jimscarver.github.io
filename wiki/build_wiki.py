@@ -61,6 +61,7 @@ STORY_PHOTOS = (
     "ChapelPainting.jpg",
     "FrankSeaKing.jpg",
     "MomSeaKing.jpg",
+    "SailAmy2009.jpg",
     "SailDog2012.jpg",
     "SailBeach.jpg",
 )
