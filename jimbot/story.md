@@ -139,7 +139,7 @@ My father taught me to question everything. Here is the rest of what he taught, 
 - **A sage.** My dad is a great sage, but those are my words.
 - **Mister Science.** He read everything and knew the latest progress on any question you asked. He taught that if you didn't do anything right, at least you could serve as a bad example, and that the smartest person is the one who makes the most mistakes first. I was 24 before he shocked me with "I don't know."
 
-My father won the sailing race on Smoke Rise lake, way ahead of the pack, at 92 years old. The photos are from May 2007: the pack, then him all alone out in front, then him passing the chapel on the island.
+My father won the sailing race on Smoke Rise lake, way ahead of the pack, at 92 years old. The photos are from May 2007: the pack, then him all alone out in front, then him passing the chapel on the island. My mother had painted that chapel. She added my dad's boat to the painting after she watched him win, and the geese came later. She was always munging her paintings.
 
 My parents honeymooned in Florida in 1947. There are photos of each of them aboard a boat called the *Sea King*.
 

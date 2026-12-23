@@ -52,26 +52,37 @@
       "caption": "My father, first one around the chapel on the island in Smoke Rise lake, May 2007"
     },
     {
-      "type": "image",
+      "type": "markdown",
       "id": "0fb62137275210be",
+      "text": "My mother painted the chapel. She added my dad's boat after she watched him win at 92, and the geese came later. She was always munging her paintings."
+    },
+    {
+      "type": "image",
+      "id": "4974e7eb79c2f5d9",
+      "text": "https://jimscarver.com/mystory/ChapelPainting.jpg",
+      "caption": "My mother's painting of the chapel, with my dad's boat"
+    },
+    {
+      "type": "image",
+      "id": "7a4d6d8334ad1b80",
       "text": "https://jimscarver.com/mystory/SailDog2012.jpg",
       "caption": "On watch in a life jacket, June 2012"
     },
     {
       "type": "image",
-      "id": "4974e7eb79c2f5d9",
+      "id": "7aa58d6351c40ea2",
       "text": "https://jimscarver.com/mystory/SailBeach.jpg",
       "caption": "Pulled up on the beach"
     },
     {
       "type": "image",
-      "id": "7a4d6d8334ad1b80",
+      "id": "df730616a2dea837",
       "text": "https://jimscarver.com/mystory/JimSail2006.jpg",
       "caption": "Sailing in Florida, October 2006"
     },
     {
       "type": "markdown",
-      "id": "7aa58d6351c40ea2",
+      "id": "39998de40ee4c880",
       "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[AT&T Shannon Research Labs]] · [[Welcome Visitors]]"
     }
   ],
@@ -191,10 +202,9 @@
       "type": "add",
       "id": "0fb62137275210be",
       "item": {
-        "type": "image",
+        "type": "markdown",
         "id": "0fb62137275210be",
-        "text": "https://jimscarver.com/mystory/SailDog2012.jpg",
-        "caption": "On watch in a life jacket, June 2012"
+        "text": "My mother painted the chapel. She added my dad's boat after she watched him win at 92, and the geese came later. She was always munging her paintings."
       },
       "date": 1796170330000,
       "after": "a55965d61998ac9a"
@@ -205,8 +215,8 @@
       "item": {
         "type": "image",
         "id": "4974e7eb79c2f5d9",
-        "text": "https://jimscarver.com/mystory/SailBeach.jpg",
-        "caption": "Pulled up on the beach"
+        "text": "https://jimscarver.com/mystory/ChapelPainting.jpg",
+        "caption": "My mother's painting of the chapel, with my dad's boat"
       },
       "date": 1796170331000,
       "after": "0fb62137275210be"
@@ -217,8 +227,8 @@
       "item": {
         "type": "image",
         "id": "7a4d6d8334ad1b80",
-        "text": "https://jimscarver.com/mystory/JimSail2006.jpg",
-        "caption": "Sailing in Florida, October 2006"
+        "text": "https://jimscarver.com/mystory/SailDog2012.jpg",
+        "caption": "On watch in a life jacket, June 2012"
       },
       "date": 1796170332000,
       "after": "4974e7eb79c2f5d9"
@@ -227,12 +237,36 @@
       "type": "add",
       "id": "7aa58d6351c40ea2",
       "item": {
-        "type": "markdown",
+        "type": "image",
         "id": "7aa58d6351c40ea2",
-        "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[AT&T Shannon Research Labs]] · [[Welcome Visitors]]"
+        "text": "https://jimscarver.com/mystory/SailBeach.jpg",
+        "caption": "Pulled up on the beach"
       },
       "date": 1796170333000,
       "after": "7a4d6d8334ad1b80"
+    },
+    {
+      "type": "add",
+      "id": "df730616a2dea837",
+      "item": {
+        "type": "image",
+        "id": "df730616a2dea837",
+        "text": "https://jimscarver.com/mystory/JimSail2006.jpg",
+        "caption": "Sailing in Florida, October 2006"
+      },
+      "date": 1796170334000,
+      "after": "7aa58d6351c40ea2"
+    },
+    {
+      "type": "add",
+      "id": "39998de40ee4c880",
+      "item": {
+        "type": "markdown",
+        "id": "39998de40ee4c880",
+        "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[AT&T Shannon Research Labs]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170335000,
+      "after": "df730616a2dea837"
     }
   ]
 }
