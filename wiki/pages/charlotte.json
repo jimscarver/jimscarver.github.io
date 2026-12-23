@@ -14,16 +14,21 @@
     {
       "type": "markdown",
       "id": "245ddb261611a6b5",
-      "text": "For ten years we did everything together. Then we didn't, and eventually she moved out."
+      "text": "For ten years we did everything together. After those ten years of bliss she was constantly annoyed by me, and rarely wanted to go anywhere with me. Eventually she moved out."
     },
     {
       "type": "markdown",
       "id": "de37abed3d3a2d44",
-      "text": "Strangely, I ended up in the same community. I stop by each day walking the dog. She can stand me for ten minutes, long enough for Felix to get his treats."
+      "text": "It seems she could only stand people for ten minutes. The one job she loved was working in a photo booth, where she would see people for ten minutes and then they were gone. Her customers loved her, and she got lots of presents from them at Christmas."
     },
     {
       "type": "markdown",
       "id": "0bc344f922c510aa",
+      "text": "Strangely, I ended up in the same community. I stop by each day walking the dog. She can stand me for ten minutes, long enough for Felix to get his treats."
+    },
+    {
+      "type": "markdown",
+      "id": "4352be428c5567e0",
       "text": "[[Marriage and the Next Chapter]] · [[My Story]] · [[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[Welcome Visitors]]"
     }
   ],
@@ -63,7 +68,7 @@
       "item": {
         "type": "markdown",
         "id": "245ddb261611a6b5",
-        "text": "For ten years we did everything together. Then we didn't, and eventually she moved out."
+        "text": "For ten years we did everything together. After those ten years of bliss she was constantly annoyed by me, and rarely wanted to go anywhere with me. Eventually she moved out."
       },
       "date": 1796170023000,
       "after": "999a41a5eb2c3dbb"
@@ -74,7 +79,7 @@
       "item": {
         "type": "markdown",
         "id": "de37abed3d3a2d44",
-        "text": "Strangely, I ended up in the same community. I stop by each day walking the dog. She can stand me for ten minutes, long enough for Felix to get his treats."
+        "text": "It seems she could only stand people for ten minutes. The one job she loved was working in a photo booth, where she would see people for ten minutes and then they were gone. Her customers loved her, and she got lots of presents from them at Christmas."
       },
       "date": 1796170024000,
       "after": "245ddb261611a6b5"
@@ -85,10 +90,21 @@
       "item": {
         "type": "markdown",
         "id": "0bc344f922c510aa",
-        "text": "[[Marriage and the Next Chapter]] · [[My Story]] · [[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[Welcome Visitors]]"
+        "text": "Strangely, I ended up in the same community. I stop by each day walking the dog. She can stand me for ten minutes, long enough for Felix to get his treats."
       },
       "date": 1796170025000,
       "after": "de37abed3d3a2d44"
+    },
+    {
+      "type": "add",
+      "id": "4352be428c5567e0",
+      "item": {
+        "type": "markdown",
+        "id": "4352be428c5567e0",
+        "text": "[[Marriage and the Next Chapter]] · [[My Story]] · [[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170026000,
+      "after": "0bc344f922c510aa"
     }
   ]
 }
