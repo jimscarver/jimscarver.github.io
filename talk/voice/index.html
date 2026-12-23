@@ -154,6 +154,24 @@ async function sendData(obj) {
   return true;
 }
 
+// Jimbot prefixes an answer with "@Name " when several people are in the room.
+// A name can have spaces — the voice page's own defaults are "Visitor 427",
+// and people type names like "Jim Whitescarver" — so match the room's known
+// names (longest first) instead of stopping at the first space; fall back to
+// one word when the name hasn't been announced to us.
+function splitAddressee(text) {
+  if (!text.startsWith("@")) return { to: null, text };
+  const rest = text.slice(1);
+  const known = [...new Set([myName, ...names.values()].filter(Boolean))].sort((a, b) => b.length - a.length);
+  for (const n of known) {
+    if (!rest.toLowerCase().startsWith(n.toLowerCase())) continue;
+    const sep = /^[:,]?\s+/.exec(rest.slice(n.length));
+    if (sep) return { to: n, text: rest.slice(n.length + sep[0].length) };
+  }
+  const m = /^@([^\s:,]+)[:,]?\s+/.exec(text);
+  return m ? { to: m[1], text: text.slice(m[0].length) } : { to: null, text };
+}
+
 async function connect() {
   myName = ($("name").value.trim() || defaultName).slice(0, 40);
   key ??= await roomKey(ROOM);
@@ -186,10 +204,10 @@ async function connect() {
           const isBot = m.from === botId;
           // With several people here Jimbot starts each answer "@Name"; one for
           // someone else is shown but not read aloud or counted as ours.
-          const to = isBot ? /^@(.+?)[:,]?\s+/.exec(d.text) : null;
-          const forMe = !to || to[1].trim().toLowerCase() === myName.toLowerCase();
-          const text = isBot && to && forMe ? d.text.slice(to[0].length) : d.text;
-          addLine(isBot ? "bot" : "other", isBot ? (forMe ? "Jimbot" : "Jimbot to " + to[1]) : (names.get(m.from) ?? "someone"), text);
+          const said = isBot ? splitAddressee(d.text) : { to: null, text: d.text };
+          const forMe = !said.to || said.to.toLowerCase() === myName.toLowerCase();
+          const text = isBot && said.to && forMe ? said.text : d.text;
+          addLine(isBot ? "bot" : "other", isBot ? (forMe ? "Jimbot" : "Jimbot to " + said.to) : (names.get(m.from) ?? "someone"), text);
           // Speak only answers to what we asked; room notices are shown, not read aloud.
           if (isBot && forMe && awaiting > 0) {
             awaiting--; clearTimeout(waitTimer); $("heard").textContent = ""; say(text);
