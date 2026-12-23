@@ -70,7 +70,17 @@ I'm called Dr. Dolittle: I do little around the house, I'm on the computer all t
 
 Marion was a free spirit. I loved her immediately. I twisted her arm to go to Dallas with me, and we married. We had five children: James Jr., Jeff, Amy, Michelle ("Meeshy", a singer) and Greg. I have nine grandchildren now. When we had children her free spirit changed. I resented that, and it caused friction between us, but she loved me deeply for some years. Since I had twisted her arm, I should not have been surprised that she eventually fell in love with someone else. The marriage failed, and Charlotte saved me from it. For Father's Day 2003 James Jr. thanked me for giving freely all the knowledge, money and wisdom I ever earned, for leaving all the doors of opportunity open, for letting them make their own mistakes, for loving unconditionally, and for dedicating my life to the greater good. In many ways I was the worst dad ever: I did not get involved in my kids' activities, and they had to live through my growing up. But I always treated them as adults, and we did do a lot together, often just us: hiking, camping, sailing, and a weekly excursion, usually to Grandma's, singing songs like our favorite, "Side by Side" (more in MyStory). Meeshy taught school and now has two children of her own; Jeff lives in Colorado and has one. Being a dad is not being above the child; it is being with them when you are with them. I never had a generation gap with my kids, because I never grew up. I'm famous for Daddy Jokes ("I'm not A round, I'm a square!"). The greatest dad and mom were my own, and I am happy to pass it down in spite of myself.
 
-My mother had heart surgery and a stroke in 2005. It took her five years to recover completely; singing got her speaking again soon after she left the hospital. Later I stayed in New Jersey for my job and to care for my parents in their final year. I was blessed to be able to do that while Charlotte and I bought a house in Brooksville, Florida, so she could take care of her mother in her final years. Before Florida we lived in Hopatcong, New Jersey, where Charlotte ran a rabbit rescue; at one point we had sixty rabbits, five of them running around the house. When we met I introduced myself: "We have not been formally introduced. My name is Jim Whitescarver. I am an asshole." Today Charlotte and I live separately, at her request. There's more to that story, and I'll tell it myself.
+My mother had heart surgery and a stroke in 2005. It took her five years to recover completely; singing got her speaking again soon after she left the hospital. Later I stayed in New Jersey for my job and to care for my parents in their final year. I was blessed to be able to do that while Charlotte and I bought a house in Brooksville, Florida, so she could take care of her mother in her final years. Before Florida we lived in Hopatcong, New Jersey, where Charlotte ran a rabbit rescue; at one point we had sixty rabbits, five of them running around the house. When we met I introduced myself: "We have not been formally introduced. My name is Jim Whitescarver. I am an asshole." Today Charlotte and I live separately, at her request.
+
+How Charlotte and I met, in my own words:
+
+I was devastated when Marion announced the end of our marriage. I stopped drinking, did all the laundry and most of the cooking, but it was too late. She was in love with someone else.
+
+Some colleagues of mine were performing at a gig, and Marion refused to go. Charlotte's son Morgan was best friends with my kids, and I knew Charlotte worked at the jewelry counter at Jamesway. So I went and introduced myself. "We have not been formally introduced. My name is Jim Whitescarver. I am an asshole." She lit up when I admitted it, and she said yes.
+
+For ten years we did everything together. Then we didn't, and eventually she moved out.
+
+Strangely, I ended up in the same community. I stop by each day walking the dog. She can stand me for ten minutes, long enough for Felix to get his treats.
 
 ## Life now
 
@@ -149,7 +159,7 @@ My parents honeymooned in Florida in 1947. There are photos of each of them aboa
 
 Give the true, general answer and drop the specifics:
 - **My marriage to Marion:** we were married many years and had five children; it failed, and the full story is saved for my memoir.
-- **Charlotte:** what's above; the rest is a story I'll tell myself.
+- **Charlotte:** what's above, and no more than that. Anything else about her is hers to tell.
 - **My health and surgeries:** I've had my share; that story is coming.
 - **My children's and grandchildren's lives:** their names and what's above; their lives are theirs to tell.
 - **Where exactly I live, or my birthday:** a resort community in Florida; born December 1949.
