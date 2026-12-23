@@ -40,26 +40,41 @@
     {
       "type": "markdown",
       "id": "53e0a6de5eb9c429",
-      "text": "**Autonomy is the key.** You own your identity, your story, your room and your vote; the collective is what forms between members who stay themselves. **Trust is built, not assumed:** everyone starts with zero trust, which means new, not bad, and earns it from there. Anyone can rate anything, freely, as their own opinion, and your view is worked out from your own ratings and those of people you trust. A group's rating is only what the group decided, and ratings change how its votes count only if the group decides they should. QuantumOS is the current attempt at this, with RhoGov as the interface for decisions kept on chain ([the plan](https://github.com/rhovision-org/quantum-os/issues/484)). Trust also makes a group faster: that is the case Stephen M. R. Covey makes in [The Speed of Trust](https://www.goodreads.com/book/show/36076), where trust is something you can build on purpose, by being open, keeping your commitments and extending trust to others. **There is anonymity in numbers:** groups are people, and what a group shares outward is counts, statistics and results, protecting each member's privacy; anonymous voting within groups is planned for QuantumOS and for public or private chains. EIES research found four things a collective intelligence needs: **privacy, anonymity, autonomy and messaging**. Success follows Einstein's formula, A = x + y + z: work hard (easily), play hard, and keep your mouth shut. Whatever we say in public is a commitment open to criticism, so we speak freely in groups we trust. Personal goals and habits stay private ([success frameworks](https://github.com/rhovision-org/quantum-os/blob/main/docs/success-frameworks.md)). Joining it takes five moves:"
+      "text": "**Autonomy is the key.** You own your identity, your story, your room and your vote; the collective is what forms between members who stay themselves."
     },
     {
       "type": "markdown",
       "id": "2383c7c115a1f6fd",
-      "text": "1. **Make your bot**, from your own story. [MyBot.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/MyBot.md#the-path-into-the-collective) is the guide; [[Jimbot]] was the first.\n2. **Open your room** in [QuantumOS](https://rhovision-org.github.io/quantum-os/).\n3. **Invite people**, and their bots.\n4. **Form groups** with the people who share a purpose.\n5. **Query your groups**: ask them, poll them, and let them decide together."
+      "text": "**\"I believe if we can build trust, we can succeed, in our life and humanity.\"** (Jim Whitescarver)"
     },
     {
       "type": "markdown",
       "id": "4baf28ae91d18bdd",
-      "text": "Where each piece lives:"
+      "text": "Trust is built, not assumed: everyone starts with zero trust, which means new, not bad, and earns it from there. Anyone can rate anything, freely, as their own opinion, and your view is worked out from your own ratings and those of people you trust. A group's rating is only what the group decided, and ratings change how its votes count only if the group decides they should. QuantumOS is the current attempt at this, with RhoGov as the interface for decisions kept on chain ([the plan](https://github.com/rhovision-org/quantum-os/issues/484)). Trust also makes a group faster: that is the case Stephen M. R. Covey makes in [The Speed of Trust](https://www.goodreads.com/book/show/36076), where trust is something you can build on purpose, by being open, keeping your commitments and extending trust to others."
     },
     {
       "type": "markdown",
       "id": "ace88af132b804dc",
-      "text": "- [quantum-os](https://github.com/rhovision-org/quantum-os): the room, where you invite people, form groups, poll and decide. Bots run here.\n- [quantum-logical-framework](https://github.com/rhovision-org/quantum-logical-framework): the logic underneath, machine-checked in Lean.\n- [rhogov](https://github.com/rhovision-org/rhogov): groups that outlast a room, on chain ([live](https://rhovision-org.github.io/rhogov/)).\n- [rholo](https://github.com/rhovision-org/rholo): the chain that records what a group decides when it has to last ([rholo.org](https://rholo.org)).\n- [BYOID](https://github.com/rhovision-org/BYOID): your own identity, carried into every room and group.\n- [rhobuilder](https://github.com/rhovision-org/rhobuilder) and [Visual RhoBuilder](https://github.com/rhovision-org/visual-rhobuilder): your group's own apps, designed and seen before they deploy.\n- [r-gen](https://github.com/rhovision-org/r-gen): work a community judges together, with its provenance.\n- [rhovision-org.github.io](https://rhovision-org.github.io/): the Rholang documentation.\n- [Collective Optimization](https://github.com/rhovision-org/quantum-os/blob/main/Collective_Optimization.md): a room run as an optimizer."
+      "text": "**There is anonymity in numbers:** groups are people, and what a group shares outward is counts, statistics and results, protecting each member's privacy; anonymous voting within groups is planned for QuantumOS and for public or private chains. EIES research found four things a collective intelligence needs: **privacy, anonymity, autonomy and messaging**. Success follows Einstein's formula, A = x + y + z: work hard (easily), play hard, and keep your mouth shut. Whatever we say in public is a commitment open to criticism, so we speak freely in groups we trust. Personal goals and habits stay private ([success frameworks](https://github.com/rhovision-org/quantum-os/blob/main/docs/success-frameworks.md)). Joining it takes five moves:"
     },
     {
       "type": "markdown",
       "id": "42cf2eae5b3ff9e0",
+      "text": "1. **Make your bot**, from your own story. [MyBot.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/MyBot.md#the-path-into-the-collective) is the guide; [[Jimbot]] was the first.\n2. **Open your room** in [QuantumOS](https://rhovision-org.github.io/quantum-os/).\n3. **Invite people**, and their bots.\n4. **Form groups** with the people who share a purpose.\n5. **Query your groups**: ask them, poll them, and let them decide together."
+    },
+    {
+      "type": "markdown",
+      "id": "575256663d728117",
+      "text": "Where each piece lives:"
+    },
+    {
+      "type": "markdown",
+      "id": "ce259e3fd7723ff8",
+      "text": "- [quantum-os](https://github.com/rhovision-org/quantum-os): the room, where you invite people, form groups, poll and decide. Bots run here.\n- [quantum-logical-framework](https://github.com/rhovision-org/quantum-logical-framework): the logic underneath, machine-checked in Lean.\n- [rhogov](https://github.com/rhovision-org/rhogov): groups that outlast a room, on chain ([live](https://rhovision-org.github.io/rhogov/)).\n- [rholo](https://github.com/rhovision-org/rholo): the chain that records what a group decides when it has to last ([rholo.org](https://rholo.org)).\n- [BYOID](https://github.com/rhovision-org/BYOID): your own identity, carried into every room and group.\n- [rhobuilder](https://github.com/rhovision-org/rhobuilder) and [Visual RhoBuilder](https://github.com/rhovision-org/visual-rhobuilder): your group's own apps, designed and seen before they deploy.\n- [r-gen](https://github.com/rhovision-org/r-gen): work a community judges together, with its provenance.\n- [rhovision-org.github.io](https://rhovision-org.github.io/): the Rholang documentation.\n- [Collective Optimization](https://github.com/rhovision-org/quantum-os/blob/main/Collective_Optimization.md): a room run as an optimizer."
+    },
+    {
+      "type": "markdown",
+      "id": "d6d11cbc1e4b6f4c",
       "text": "[[Current Work]] · [[Welcome Visitors]]"
     }
   ],
@@ -155,7 +170,7 @@
       "item": {
         "type": "markdown",
         "id": "53e0a6de5eb9c429",
-        "text": "**Autonomy is the key.** You own your identity, your story, your room and your vote; the collective is what forms between members who stay themselves. **Trust is built, not assumed:** everyone starts with zero trust, which means new, not bad, and earns it from there. Anyone can rate anything, freely, as their own opinion, and your view is worked out from your own ratings and those of people you trust. A group's rating is only what the group decided, and ratings change how its votes count only if the group decides they should. QuantumOS is the current attempt at this, with RhoGov as the interface for decisions kept on chain ([the plan](https://github.com/rhovision-org/quantum-os/issues/484)). Trust also makes a group faster: that is the case Stephen M. R. Covey makes in [The Speed of Trust](https://www.goodreads.com/book/show/36076), where trust is something you can build on purpose, by being open, keeping your commitments and extending trust to others. **There is anonymity in numbers:** groups are people, and what a group shares outward is counts, statistics and results, protecting each member's privacy; anonymous voting within groups is planned for QuantumOS and for public or private chains. EIES research found four things a collective intelligence needs: **privacy, anonymity, autonomy and messaging**. Success follows Einstein's formula, A = x + y + z: work hard (easily), play hard, and keep your mouth shut. Whatever we say in public is a commitment open to criticism, so we speak freely in groups we trust. Personal goals and habits stay private ([success frameworks](https://github.com/rhovision-org/quantum-os/blob/main/docs/success-frameworks.md)). Joining it takes five moves:"
+        "text": "**Autonomy is the key.** You own your identity, your story, your room and your vote; the collective is what forms between members who stay themselves."
       },
       "date": 1796256548000,
       "after": "c85fe1b95ae24e3b"
@@ -166,7 +181,7 @@
       "item": {
         "type": "markdown",
         "id": "2383c7c115a1f6fd",
-        "text": "1. **Make your bot**, from your own story. [MyBot.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/MyBot.md#the-path-into-the-collective) is the guide; [[Jimbot]] was the first.\n2. **Open your room** in [QuantumOS](https://rhovision-org.github.io/quantum-os/).\n3. **Invite people**, and their bots.\n4. **Form groups** with the people who share a purpose.\n5. **Query your groups**: ask them, poll them, and let them decide together."
+        "text": "**\"I believe if we can build trust, we can succeed, in our life and humanity.\"** (Jim Whitescarver)"
       },
       "date": 1796256549000,
       "after": "53e0a6de5eb9c429"
@@ -177,7 +192,7 @@
       "item": {
         "type": "markdown",
         "id": "4baf28ae91d18bdd",
-        "text": "Where each piece lives:"
+        "text": "Trust is built, not assumed: everyone starts with zero trust, which means new, not bad, and earns it from there. Anyone can rate anything, freely, as their own opinion, and your view is worked out from your own ratings and those of people you trust. A group's rating is only what the group decided, and ratings change how its votes count only if the group decides they should. QuantumOS is the current attempt at this, with RhoGov as the interface for decisions kept on chain ([the plan](https://github.com/rhovision-org/quantum-os/issues/484)). Trust also makes a group faster: that is the case Stephen M. R. Covey makes in [The Speed of Trust](https://www.goodreads.com/book/show/36076), where trust is something you can build on purpose, by being open, keeping your commitments and extending trust to others."
       },
       "date": 1796256550000,
       "after": "2383c7c115a1f6fd"
@@ -188,7 +203,7 @@
       "item": {
         "type": "markdown",
         "id": "ace88af132b804dc",
-        "text": "- [quantum-os](https://github.com/rhovision-org/quantum-os): the room, where you invite people, form groups, poll and decide. Bots run here.\n- [quantum-logical-framework](https://github.com/rhovision-org/quantum-logical-framework): the logic underneath, machine-checked in Lean.\n- [rhogov](https://github.com/rhovision-org/rhogov): groups that outlast a room, on chain ([live](https://rhovision-org.github.io/rhogov/)).\n- [rholo](https://github.com/rhovision-org/rholo): the chain that records what a group decides when it has to last ([rholo.org](https://rholo.org)).\n- [BYOID](https://github.com/rhovision-org/BYOID): your own identity, carried into every room and group.\n- [rhobuilder](https://github.com/rhovision-org/rhobuilder) and [Visual RhoBuilder](https://github.com/rhovision-org/visual-rhobuilder): your group's own apps, designed and seen before they deploy.\n- [r-gen](https://github.com/rhovision-org/r-gen): work a community judges together, with its provenance.\n- [rhovision-org.github.io](https://rhovision-org.github.io/): the Rholang documentation.\n- [Collective Optimization](https://github.com/rhovision-org/quantum-os/blob/main/Collective_Optimization.md): a room run as an optimizer."
+        "text": "**There is anonymity in numbers:** groups are people, and what a group shares outward is counts, statistics and results, protecting each member's privacy; anonymous voting within groups is planned for QuantumOS and for public or private chains. EIES research found four things a collective intelligence needs: **privacy, anonymity, autonomy and messaging**. Success follows Einstein's formula, A = x + y + z: work hard (easily), play hard, and keep your mouth shut. Whatever we say in public is a commitment open to criticism, so we speak freely in groups we trust. Personal goals and habits stay private ([success frameworks](https://github.com/rhovision-org/quantum-os/blob/main/docs/success-frameworks.md)). Joining it takes five moves:"
       },
       "date": 1796256551000,
       "after": "4baf28ae91d18bdd"
@@ -199,10 +214,43 @@
       "item": {
         "type": "markdown",
         "id": "42cf2eae5b3ff9e0",
-        "text": "[[Current Work]] · [[Welcome Visitors]]"
+        "text": "1. **Make your bot**, from your own story. [MyBot.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/MyBot.md#the-path-into-the-collective) is the guide; [[Jimbot]] was the first.\n2. **Open your room** in [QuantumOS](https://rhovision-org.github.io/quantum-os/).\n3. **Invite people**, and their bots.\n4. **Form groups** with the people who share a purpose.\n5. **Query your groups**: ask them, poll them, and let them decide together."
       },
       "date": 1796256552000,
       "after": "ace88af132b804dc"
+    },
+    {
+      "type": "add",
+      "id": "575256663d728117",
+      "item": {
+        "type": "markdown",
+        "id": "575256663d728117",
+        "text": "Where each piece lives:"
+      },
+      "date": 1796256553000,
+      "after": "42cf2eae5b3ff9e0"
+    },
+    {
+      "type": "add",
+      "id": "ce259e3fd7723ff8",
+      "item": {
+        "type": "markdown",
+        "id": "ce259e3fd7723ff8",
+        "text": "- [quantum-os](https://github.com/rhovision-org/quantum-os): the room, where you invite people, form groups, poll and decide. Bots run here.\n- [quantum-logical-framework](https://github.com/rhovision-org/quantum-logical-framework): the logic underneath, machine-checked in Lean.\n- [rhogov](https://github.com/rhovision-org/rhogov): groups that outlast a room, on chain ([live](https://rhovision-org.github.io/rhogov/)).\n- [rholo](https://github.com/rhovision-org/rholo): the chain that records what a group decides when it has to last ([rholo.org](https://rholo.org)).\n- [BYOID](https://github.com/rhovision-org/BYOID): your own identity, carried into every room and group.\n- [rhobuilder](https://github.com/rhovision-org/rhobuilder) and [Visual RhoBuilder](https://github.com/rhovision-org/visual-rhobuilder): your group's own apps, designed and seen before they deploy.\n- [r-gen](https://github.com/rhovision-org/r-gen): work a community judges together, with its provenance.\n- [rhovision-org.github.io](https://rhovision-org.github.io/): the Rholang documentation.\n- [Collective Optimization](https://github.com/rhovision-org/quantum-os/blob/main/Collective_Optimization.md): a room run as an optimizer."
+      },
+      "date": 1796256554000,
+      "after": "575256663d728117"
+    },
+    {
+      "type": "add",
+      "id": "d6d11cbc1e4b6f4c",
+      "item": {
+        "type": "markdown",
+        "id": "d6d11cbc1e4b6f4c",
+        "text": "[[Current Work]] · [[Welcome Visitors]]"
+      },
+      "date": 1796256555000,
+      "after": "ce259e3fd7723ff8"
     }
   ]
 }
