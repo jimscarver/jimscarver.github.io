@@ -29,7 +29,7 @@
         "title": "Consulting, Shannon Labs, and the Patent",
         "story": []
       },
-      "date": 1796170200000
+      "date": 1796170260000
     },
     {
       "type": "add",
@@ -39,7 +39,7 @@
         "id": "25a5b5953b3a935f",
         "text": "After NJIT I went into consulting with NJIT cohorts. Big companies, small startups, government projects — wherever someone needed systems that actually worked. Everyone was jumping on the world wide web but could only make pretty pages and not make it do anything worthwhile. We developed the first complex travel fulfillment, the first online banking system that fulfilled accounts and loans totally online and converted documents for the likes of AT&T and the Catholic Church to the web with automatic links and glossaries. Our web expertise made us very valuable until the dot com crash. I turned to process automation and financial services, online trading and  arbitrage products. We won a DARPA cyber security research award on determining risk based on maximum relative entropy ([Relative_Entropy.md](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Relative_Entropy.md))."
       },
-      "date": 1796170201000
+      "date": 1796170261000
     },
     {
       "type": "add",
@@ -49,7 +49,7 @@
         "id": "a27c59f323dfe0ec",
         "text": "Then it was back to my roots in transportation problems. I had been job hunting for a while, so I shaved my beard and cut my hair, and got hired at the first interview, at UPS. A delivery company echoed my past at Whitescarver Transportation, and it felt like a completion of my career. Because of my experience I was very effective there, and well liked by my colleagues."
       },
-      "date": 1796170202000,
+      "date": 1796170262000,
       "after": "25a5b5953b3a935f"
     },
     {
@@ -60,7 +60,7 @@
         "id": "764f389b566bb2c8",
         "text": "Later I finally landed my dream job."
       },
-      "date": 1796170203000,
+      "date": 1796170263000,
       "after": "a27c59f323dfe0ec"
     },
     {
@@ -71,7 +71,7 @@
         "id": "fe9b2f9a8b99becb",
         "text": "[[WikiWorld and the querks]] · [[My Story]] · [[The trail and the water]] · [[Welcome Visitors]]"
       },
-      "date": 1796170204000,
+      "date": 1796170264000,
       "after": "764f389b566bb2c8"
     }
   ]

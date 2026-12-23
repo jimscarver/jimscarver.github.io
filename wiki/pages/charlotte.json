@@ -1,0 +1,94 @@
+{
+  "title": "Charlotte",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "89768ac322aaae9e",
+      "text": "I was devastated when Marion announced the end of our marriage. I stopped drinking, did all the laundry and most of the cooking, but it was too late. She was in love with someone else."
+    },
+    {
+      "type": "markdown",
+      "id": "999a41a5eb2c3dbb",
+      "text": "Some colleagues of mine were performing at a gig, and Marion refused to go. Charlotte's son Morgan was best friends with my kids, and I knew Charlotte worked at the jewelry counter at Jamesway. So I went and introduced myself. \"We have not been formally introduced. My name is Jim Whitescarver. I am an asshole.\" She lit up when I admitted it, and she said yes."
+    },
+    {
+      "type": "markdown",
+      "id": "245ddb261611a6b5",
+      "text": "For ten years we did everything together. Then we didn't, and eventually she moved out."
+    },
+    {
+      "type": "markdown",
+      "id": "de37abed3d3a2d44",
+      "text": "Strangely, I ended up in the same community. I stop by each day walking the dog. She can stand me for ten minutes, long enough for Felix to get his treats."
+    },
+    {
+      "type": "markdown",
+      "id": "0bc344f922c510aa",
+      "text": "[[Marriage and the Next Chapter]] · [[My Story]] · [[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "Charlotte",
+        "story": []
+      },
+      "date": 1796170020000
+    },
+    {
+      "type": "add",
+      "id": "89768ac322aaae9e",
+      "item": {
+        "type": "markdown",
+        "id": "89768ac322aaae9e",
+        "text": "I was devastated when Marion announced the end of our marriage. I stopped drinking, did all the laundry and most of the cooking, but it was too late. She was in love with someone else."
+      },
+      "date": 1796170021000
+    },
+    {
+      "type": "add",
+      "id": "999a41a5eb2c3dbb",
+      "item": {
+        "type": "markdown",
+        "id": "999a41a5eb2c3dbb",
+        "text": "Some colleagues of mine were performing at a gig, and Marion refused to go. Charlotte's son Morgan was best friends with my kids, and I knew Charlotte worked at the jewelry counter at Jamesway. So I went and introduced myself. \"We have not been formally introduced. My name is Jim Whitescarver. I am an asshole.\" She lit up when I admitted it, and she said yes."
+      },
+      "date": 1796170022000,
+      "after": "89768ac322aaae9e"
+    },
+    {
+      "type": "add",
+      "id": "245ddb261611a6b5",
+      "item": {
+        "type": "markdown",
+        "id": "245ddb261611a6b5",
+        "text": "For ten years we did everything together. Then we didn't, and eventually she moved out."
+      },
+      "date": 1796170023000,
+      "after": "999a41a5eb2c3dbb"
+    },
+    {
+      "type": "add",
+      "id": "de37abed3d3a2d44",
+      "item": {
+        "type": "markdown",
+        "id": "de37abed3d3a2d44",
+        "text": "Strangely, I ended up in the same community. I stop by each day walking the dog. She can stand me for ten minutes, long enough for Felix to get his treats."
+      },
+      "date": 1796170024000,
+      "after": "245ddb261611a6b5"
+    },
+    {
+      "type": "add",
+      "id": "0bc344f922c510aa",
+      "item": {
+        "type": "markdown",
+        "id": "0bc344f922c510aa",
+        "text": "[[Marriage and the Next Chapter]] · [[My Story]] · [[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170025000,
+      "after": "de37abed3d3a2d44"
+    }
+  ]
+}
