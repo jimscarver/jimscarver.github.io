@@ -247,6 +247,18 @@ addEventListener("pagehide", () => { if (ws?.readyState === WebSocket.OPEN) ws.s
 async function ask(text) {
   text = text.trim();
   if (!text) return;
+  // `/name <new name>` changes the name the room sees. The voice page isn't
+  // the full app (commands like /jim off only work there), so handle this one
+  // here — Jimbot tells people to type it when they ask to be named.
+  const nameCmd = /^\/name(?:\s+(.*))?$/i.exec(text);
+  if (nameCmd) {
+    const n = (nameCmd[1] || "").trim().slice(0, 40);
+    if (!n) { addLine("sys", "", myName ? `You are ${myName}. Type /name <new name> to change it.` : "Type /name <new name> to set your name."); return; }
+    myName = n; $("name").value = n;
+    if (ws && ws.readyState === WebSocket.OPEN) await sendData({ kind: "name", name: myName });
+    addLine("sys", "", `You're now ${myName}.`);
+    return;
+  }
   // Not in the room yet: join, and send it as soon as we're in.
   if (!ws || ws.readyState !== WebSocket.OPEN) { pending.push(text); addLine("sys", "", "Connecting to the room; your question goes as soon as we're in."); if (!ws) connect(); return; }
   // Addressed by mention so Jimbot answers even when others are in the room.
