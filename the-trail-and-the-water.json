@@ -65,24 +65,30 @@
     {
       "type": "image",
       "id": "7a4d6d8334ad1b80",
+      "text": "https://jimscarver.com/mystory/SailAmy2009.jpg",
+      "caption": "Sailing with Amy, her husband Mike, and three of my grandchildren, September 2009"
+    },
+    {
+      "type": "image",
+      "id": "7aa58d6351c40ea2",
       "text": "https://jimscarver.com/mystory/SailDog2012.jpg",
       "caption": "On watch in a life jacket, June 2012"
     },
     {
       "type": "image",
-      "id": "7aa58d6351c40ea2",
+      "id": "df730616a2dea837",
       "text": "https://jimscarver.com/mystory/SailBeach.jpg",
       "caption": "Pulled up on the beach"
     },
     {
       "type": "image",
-      "id": "df730616a2dea837",
+      "id": "39998de40ee4c880",
       "text": "https://jimscarver.com/mystory/JimSail2006.jpg",
       "caption": "Sailing in Florida, October 2006"
     },
     {
       "type": "markdown",
-      "id": "39998de40ee4c880",
+      "id": "d8294dbe9a31773f",
       "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[AT&T Shannon Research Labs]] · [[Welcome Visitors]]"
     }
   ],
@@ -227,8 +233,8 @@
       "item": {
         "type": "image",
         "id": "7a4d6d8334ad1b80",
-        "text": "https://jimscarver.com/mystory/SailDog2012.jpg",
-        "caption": "On watch in a life jacket, June 2012"
+        "text": "https://jimscarver.com/mystory/SailAmy2009.jpg",
+        "caption": "Sailing with Amy, her husband Mike, and three of my grandchildren, September 2009"
       },
       "date": 1796170332000,
       "after": "4974e7eb79c2f5d9"
@@ -239,8 +245,8 @@
       "item": {
         "type": "image",
         "id": "7aa58d6351c40ea2",
-        "text": "https://jimscarver.com/mystory/SailBeach.jpg",
-        "caption": "Pulled up on the beach"
+        "text": "https://jimscarver.com/mystory/SailDog2012.jpg",
+        "caption": "On watch in a life jacket, June 2012"
       },
       "date": 1796170333000,
       "after": "7a4d6d8334ad1b80"
@@ -251,8 +257,8 @@
       "item": {
         "type": "image",
         "id": "df730616a2dea837",
-        "text": "https://jimscarver.com/mystory/JimSail2006.jpg",
-        "caption": "Sailing in Florida, October 2006"
+        "text": "https://jimscarver.com/mystory/SailBeach.jpg",
+        "caption": "Pulled up on the beach"
       },
       "date": 1796170334000,
       "after": "7aa58d6351c40ea2"
@@ -261,12 +267,24 @@
       "type": "add",
       "id": "39998de40ee4c880",
       "item": {
-        "type": "markdown",
+        "type": "image",
         "id": "39998de40ee4c880",
-        "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[AT&T Shannon Research Labs]] · [[Welcome Visitors]]"
+        "text": "https://jimscarver.com/mystory/JimSail2006.jpg",
+        "caption": "Sailing in Florida, October 2006"
       },
       "date": 1796170335000,
       "after": "df730616a2dea837"
+    },
+    {
+      "type": "add",
+      "id": "d8294dbe9a31773f",
+      "item": {
+        "type": "markdown",
+        "id": "d8294dbe9a31773f",
+        "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[AT&T Shannon Research Labs]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170336000,
+      "after": "39998de40ee4c880"
     }
   ]
 }
