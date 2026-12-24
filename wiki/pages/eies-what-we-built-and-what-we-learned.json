@@ -14,56 +14,61 @@
     {
       "type": "markdown",
       "id": "26d6440c84e3a857",
-      "text": "Tom Moulton was my cohort for many of the first EIES developments and the early experiments. He is a ham, call sign W2VY, and he built the packet radio interface to EIES. By 1982 he had EIES running over a ham packet radio network he helped develop. Locally it worked, though it could take a couple of days to get a packet from New Jersey to Florida. Tom went on to write [ROSE](https://web.tapr.org/meetings/CNC_1989/CNC1989-ROSE-PacketSwitch-W2VY.pdf), a packet switch for ham radio that by 1989 was running at fifty or more places around the world. Some police forces hired him to set up packet networks. He is known in ham packet circles, but few outside really saw the significance of what he did then. Later he was my partner at Xanthus, where he ran the hosting. He is a legend in communications, and he represents the best we have to offer."
+      "text": "Al Leurck led the EIES 1 team. He was a terrific manager and co-developer. Dave Harvey rewrote most of our tools in Pascal practically overnight, including my macro assembler Fortran post-processor, which let multiple users share a single-user machine. John Howell contributed significantly to Interact, among other things. In 1981 Murray, Al, John, Tom and I, with B. Voyce, wrote a paper together, \"On the Design of an Information Marketplace.\""
     },
     {
       "type": "markdown",
       "id": "2cff4e71043598b2",
-      "text": "Here is some of what we learned about groups on line:"
+      "text": "Tom Moulton was my cohort for many of the first EIES developments and the early experiments. Working with Tom was like magic, as though our brains were connected. He is a ham, call sign W2VY, and he built the packet radio interface to EIES. By 1982 he had EIES running over a ham packet radio network he helped develop. Locally it worked, though it could take a couple of days to get a packet from New Jersey to Florida. Tom went on to write [ROSE](https://web.tapr.org/meetings/CNC_1989/CNC1989-ROSE-PacketSwitch-W2VY.pdf), a packet switch for ham radio that by 1989 was running at fifty or more places around the world. Some police forces hired him to set up packet networks. He is known in ham packet circles, but few outside really saw the significance of what he did then. Later he was my partner at Xanthus, where he ran the hosting. He is a legend in communications, and he represents the best we have to offer."
     },
     {
       "type": "markdown",
       "id": "01b849ce4c8140a8",
-      "text": "- About a quarter of the members get addicted, and use the system for things it was never meant for. Another quarter use it effectively, a quarter use it because of group pressure, and a quarter never use it.\n- Up to five experts can improve a group's decision. Without structure, more people only make it worse.\n- The ideal group size is two. Larger groups work best when you break the work down into pairs.\n- People will collaborate only if their privacy and their control are protected. Competitors will collaborate only on principles they already share.\n- Anonymity and pen names help people say what they really think, especially where there is a boss.\n- When a group can tailor its own system, it feels that it owns it, and uses it more.\n- On line, everyone takes part about equally, men and women. A few subjects had to be physically restrained from going after the people who objected to their dictates."
+      "text": "Here is some of what we learned about groups on line:"
     },
     {
       "type": "markdown",
       "id": "1279a8aaebf1023e",
-      "text": "Roxanne had the idea of a classroom without walls, and it became the Virtual Classroom. We found it as effective as the traditional kind, without having to be there at a set time and place."
+      "text": "- About a quarter of the members get addicted, and use the system for things it was never meant for. Another quarter use it effectively, a quarter use it because of group pressure, and a quarter never use it.\n- Up to five experts can improve a group's decision. Without structure, more people only make it worse.\n- The ideal group size is two. Larger groups work best when you break the work down into pairs.\n- People will collaborate only if their privacy and their control are protected. Competitors will collaborate only on principles they already share.\n- Anonymity and pen names help people say what they really think, especially where there is a boss.\n- When a group can tailor its own system, it feels that it owns it, and uses it more.\n- On line, everyone takes part about equally, men and women. A few subjects had to be physically restrained from going after the people who objected to their dictates."
     },
     {
       "type": "markdown",
       "id": "4f4961cf4cc6a12f",
-      "text": "EIES also got hacked. In 1978 the first one was dialing random addresses on Telenet. Most systems of the day were not friendly. Ours said, \"Welcome. Name or number?\" He typed \"John,\" which was his name, and when his access code was wrong our help told him that often your initials are your first code. A few guesses later he was somebody else named John, who had never used his account. Our policy was to give free accounts to hackers who showed us a hole, in exchange for their help with security."
+      "text": "Roxanne had the idea of a classroom without walls, and it became the Virtual Classroom. We found it as effective as the traditional kind, without having to be there at a set time and place."
     },
     {
       "type": "markdown",
       "id": "6ebbd4d9a735a623",
-      "text": "In 1984 the State of New Jersey asked for a better EIES and helped pay for it, along with IBM and the state's Commission on Science and Technology. That was EIES2, built on our distributed Smalltalk. You kept ownership of what you wrote, and could change or delete it after you sent it. There were nodes in Denmark, Oslo, Oklahoma, Oregon and the Virgin Islands. In 1988 it took ten seconds to answer when ten people were on. By 1994 it took one."
+      "text": "EIES also got hacked. In 1978 the first one was dialing random addresses on Telenet. Most systems of the day were not friendly. Ours said, \"Welcome. Name or number?\" He typed \"John,\" which was his name, and when his access code was wrong our help told him that often your initials are your first code. A few guesses later he was somebody else named John, who had never used his account. Our policy was to give free accounts to hackers who showed us a hole, in exchange for their help with security."
     },
     {
       "type": "markdown",
       "id": "464d341d6d2b3150",
-      "text": "Around 1986 I gave a public address to the people funding the collaborative system I had designed for the state. A colleague told the audience that for some the cup is half empty, for some it is half full, but for Jim it is flowing over the top. Right after that I came down with Bell's palsy, which the doctor said was a delayed result of Lyme disease. I could not speak above a whisper for three months. Needless to say, I did not get the funding to complete the project."
+      "text": "In 1984 the State of New Jersey asked for a better EIES and helped pay for it, along with IBM and the state's Commission on Science and Technology. That was EIES2, built on our distributed Smalltalk. You kept ownership of what you wrote, and could change or delete it after you sent it. There were nodes in Denmark, Oslo, Oklahoma, Oregon and the Virgin Islands. In 1988 it took ten seconds to answer when ten people were on. By 1994 it took one."
     },
     {
       "type": "markdown",
       "id": "10f22b96dcd939ff",
-      "text": "We joined the World Wide Web people in 1991 and opened public access to the web at NJIT in 1992. We gave away a free browser that ran on a plain text screen, and we showed how a simple script could put a manual, a calculator or a phone book on the web. As far as we knew, we were the first to put group communication on it."
+      "text": "Around 1986 I gave a public address to the people funding the collaborative system I had designed for the state. A colleague told the audience that for some the cup is half empty, for some it is half full, but for Jim it is flowing over the top. Right after that I came down with Bell's palsy, which the doctor said was a delayed result of Lyme disease. I could not speak above a whisper for three months. Needless to say, I did not get the funding to complete the project."
     },
     {
       "type": "markdown",
       "id": "ecd1df9db78390b2",
-      "text": "Years later, when Murray and Roxanne retired, I presented a paper on our 25 years of research. Ben Shneiderman spoke there too, and called their work Science 2.0. Remember when very few in computer science believed that email or group applications would ever be worthwhile? I guess we have the last laugh now."
+      "text": "We joined the World Wide Web people in 1991 and opened public access to the web at NJIT in 1992. We gave away a free browser that ran on a plain text screen, and we showed how a simple script could put a manual, a calculator or a phone book on the web. As far as we knew, we were the first to put group communication on it."
     },
     {
       "type": "markdown",
       "id": "09c6651b3e1b439b",
-      "text": "There is more on the old wiki, in [EIES History](https://wikiworld.com/view/eies-history/) and [EIES Legacy](https://wikiworld.com/view/eies-legacy/)."
+      "text": "Years later, when Murray and Roxanne retired, I presented a paper on our 25 years of research. Ben Shneiderman spoke there too, and called their work Science 2.0. Remember when very few in computer science believed that email or group applications would ever be worthwhile? I guess we have the last laugh now."
     },
     {
       "type": "markdown",
       "id": "df2024c8a0e91809",
+      "text": "There is more on the old wiki, in [EIES History](https://wikiworld.com/view/eies-history/) and [EIES Legacy](https://wikiworld.com/view/eies-legacy/)."
+    },
+    {
+      "type": "markdown",
+      "id": "28b9f87e1d843527",
       "text": "[[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[My Story]] · [[Ultimate Reality conference]] · [[Welcome Visitors]]"
     }
   ],
@@ -103,7 +108,7 @@
       "item": {
         "type": "markdown",
         "id": "26d6440c84e3a857",
-        "text": "Tom Moulton was my cohort for many of the first EIES developments and the early experiments. He is a ham, call sign W2VY, and he built the packet radio interface to EIES. By 1982 he had EIES running over a ham packet radio network he helped develop. Locally it worked, though it could take a couple of days to get a packet from New Jersey to Florida. Tom went on to write [ROSE](https://web.tapr.org/meetings/CNC_1989/CNC1989-ROSE-PacketSwitch-W2VY.pdf), a packet switch for ham radio that by 1989 was running at fifty or more places around the world. Some police forces hired him to set up packet networks. He is known in ham packet circles, but few outside really saw the significance of what he did then. Later he was my partner at Xanthus, where he ran the hosting. He is a legend in communications, and he represents the best we have to offer."
+        "text": "Al Leurck led the EIES 1 team. He was a terrific manager and co-developer. Dave Harvey rewrote most of our tools in Pascal practically overnight, including my macro assembler Fortran post-processor, which let multiple users share a single-user machine. John Howell contributed significantly to Interact, among other things. In 1981 Murray, Al, John, Tom and I, with B. Voyce, wrote a paper together, \"On the Design of an Information Marketplace.\""
       },
       "date": 1796170443000,
       "after": "c6546748090f08c1"
@@ -114,7 +119,7 @@
       "item": {
         "type": "markdown",
         "id": "2cff4e71043598b2",
-        "text": "Here is some of what we learned about groups on line:"
+        "text": "Tom Moulton was my cohort for many of the first EIES developments and the early experiments. Working with Tom was like magic, as though our brains were connected. He is a ham, call sign W2VY, and he built the packet radio interface to EIES. By 1982 he had EIES running over a ham packet radio network he helped develop. Locally it worked, though it could take a couple of days to get a packet from New Jersey to Florida. Tom went on to write [ROSE](https://web.tapr.org/meetings/CNC_1989/CNC1989-ROSE-PacketSwitch-W2VY.pdf), a packet switch for ham radio that by 1989 was running at fifty or more places around the world. Some police forces hired him to set up packet networks. He is known in ham packet circles, but few outside really saw the significance of what he did then. Later he was my partner at Xanthus, where he ran the hosting. He is a legend in communications, and he represents the best we have to offer."
       },
       "date": 1796170444000,
       "after": "26d6440c84e3a857"
@@ -125,7 +130,7 @@
       "item": {
         "type": "markdown",
         "id": "01b849ce4c8140a8",
-        "text": "- About a quarter of the members get addicted, and use the system for things it was never meant for. Another quarter use it effectively, a quarter use it because of group pressure, and a quarter never use it.\n- Up to five experts can improve a group's decision. Without structure, more people only make it worse.\n- The ideal group size is two. Larger groups work best when you break the work down into pairs.\n- People will collaborate only if their privacy and their control are protected. Competitors will collaborate only on principles they already share.\n- Anonymity and pen names help people say what they really think, especially where there is a boss.\n- When a group can tailor its own system, it feels that it owns it, and uses it more.\n- On line, everyone takes part about equally, men and women. A few subjects had to be physically restrained from going after the people who objected to their dictates."
+        "text": "Here is some of what we learned about groups on line:"
       },
       "date": 1796170445000,
       "after": "2cff4e71043598b2"
@@ -136,7 +141,7 @@
       "item": {
         "type": "markdown",
         "id": "1279a8aaebf1023e",
-        "text": "Roxanne had the idea of a classroom without walls, and it became the Virtual Classroom. We found it as effective as the traditional kind, without having to be there at a set time and place."
+        "text": "- About a quarter of the members get addicted, and use the system for things it was never meant for. Another quarter use it effectively, a quarter use it because of group pressure, and a quarter never use it.\n- Up to five experts can improve a group's decision. Without structure, more people only make it worse.\n- The ideal group size is two. Larger groups work best when you break the work down into pairs.\n- People will collaborate only if their privacy and their control are protected. Competitors will collaborate only on principles they already share.\n- Anonymity and pen names help people say what they really think, especially where there is a boss.\n- When a group can tailor its own system, it feels that it owns it, and uses it more.\n- On line, everyone takes part about equally, men and women. A few subjects had to be physically restrained from going after the people who objected to their dictates."
       },
       "date": 1796170446000,
       "after": "01b849ce4c8140a8"
@@ -147,7 +152,7 @@
       "item": {
         "type": "markdown",
         "id": "4f4961cf4cc6a12f",
-        "text": "EIES also got hacked. In 1978 the first one was dialing random addresses on Telenet. Most systems of the day were not friendly. Ours said, \"Welcome. Name or number?\" He typed \"John,\" which was his name, and when his access code was wrong our help told him that often your initials are your first code. A few guesses later he was somebody else named John, who had never used his account. Our policy was to give free accounts to hackers who showed us a hole, in exchange for their help with security."
+        "text": "Roxanne had the idea of a classroom without walls, and it became the Virtual Classroom. We found it as effective as the traditional kind, without having to be there at a set time and place."
       },
       "date": 1796170447000,
       "after": "1279a8aaebf1023e"
@@ -158,7 +163,7 @@
       "item": {
         "type": "markdown",
         "id": "6ebbd4d9a735a623",
-        "text": "In 1984 the State of New Jersey asked for a better EIES and helped pay for it, along with IBM and the state's Commission on Science and Technology. That was EIES2, built on our distributed Smalltalk. You kept ownership of what you wrote, and could change or delete it after you sent it. There were nodes in Denmark, Oslo, Oklahoma, Oregon and the Virgin Islands. In 1988 it took ten seconds to answer when ten people were on. By 1994 it took one."
+        "text": "EIES also got hacked. In 1978 the first one was dialing random addresses on Telenet. Most systems of the day were not friendly. Ours said, \"Welcome. Name or number?\" He typed \"John,\" which was his name, and when his access code was wrong our help told him that often your initials are your first code. A few guesses later he was somebody else named John, who had never used his account. Our policy was to give free accounts to hackers who showed us a hole, in exchange for their help with security."
       },
       "date": 1796170448000,
       "after": "4f4961cf4cc6a12f"
@@ -169,7 +174,7 @@
       "item": {
         "type": "markdown",
         "id": "464d341d6d2b3150",
-        "text": "Around 1986 I gave a public address to the people funding the collaborative system I had designed for the state. A colleague told the audience that for some the cup is half empty, for some it is half full, but for Jim it is flowing over the top. Right after that I came down with Bell's palsy, which the doctor said was a delayed result of Lyme disease. I could not speak above a whisper for three months. Needless to say, I did not get the funding to complete the project."
+        "text": "In 1984 the State of New Jersey asked for a better EIES and helped pay for it, along with IBM and the state's Commission on Science and Technology. That was EIES2, built on our distributed Smalltalk. You kept ownership of what you wrote, and could change or delete it after you sent it. There were nodes in Denmark, Oslo, Oklahoma, Oregon and the Virgin Islands. In 1988 it took ten seconds to answer when ten people were on. By 1994 it took one."
       },
       "date": 1796170449000,
       "after": "6ebbd4d9a735a623"
@@ -180,7 +185,7 @@
       "item": {
         "type": "markdown",
         "id": "10f22b96dcd939ff",
-        "text": "We joined the World Wide Web people in 1991 and opened public access to the web at NJIT in 1992. We gave away a free browser that ran on a plain text screen, and we showed how a simple script could put a manual, a calculator or a phone book on the web. As far as we knew, we were the first to put group communication on it."
+        "text": "Around 1986 I gave a public address to the people funding the collaborative system I had designed for the state. A colleague told the audience that for some the cup is half empty, for some it is half full, but for Jim it is flowing over the top. Right after that I came down with Bell's palsy, which the doctor said was a delayed result of Lyme disease. I could not speak above a whisper for three months. Needless to say, I did not get the funding to complete the project."
       },
       "date": 1796170450000,
       "after": "464d341d6d2b3150"
@@ -191,7 +196,7 @@
       "item": {
         "type": "markdown",
         "id": "ecd1df9db78390b2",
-        "text": "Years later, when Murray and Roxanne retired, I presented a paper on our 25 years of research. Ben Shneiderman spoke there too, and called their work Science 2.0. Remember when very few in computer science believed that email or group applications would ever be worthwhile? I guess we have the last laugh now."
+        "text": "We joined the World Wide Web people in 1991 and opened public access to the web at NJIT in 1992. We gave away a free browser that ran on a plain text screen, and we showed how a simple script could put a manual, a calculator or a phone book on the web. As far as we knew, we were the first to put group communication on it."
       },
       "date": 1796170451000,
       "after": "10f22b96dcd939ff"
@@ -202,7 +207,7 @@
       "item": {
         "type": "markdown",
         "id": "09c6651b3e1b439b",
-        "text": "There is more on the old wiki, in [EIES History](https://wikiworld.com/view/eies-history/) and [EIES Legacy](https://wikiworld.com/view/eies-legacy/)."
+        "text": "Years later, when Murray and Roxanne retired, I presented a paper on our 25 years of research. Ben Shneiderman spoke there too, and called their work Science 2.0. Remember when very few in computer science believed that email or group applications would ever be worthwhile? I guess we have the last laugh now."
       },
       "date": 1796170452000,
       "after": "ecd1df9db78390b2"
@@ -213,10 +218,21 @@
       "item": {
         "type": "markdown",
         "id": "df2024c8a0e91809",
-        "text": "[[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[My Story]] · [[Ultimate Reality conference]] · [[Welcome Visitors]]"
+        "text": "There is more on the old wiki, in [EIES History](https://wikiworld.com/view/eies-history/) and [EIES Legacy](https://wikiworld.com/view/eies-legacy/)."
       },
       "date": 1796170453000,
       "after": "09c6651b3e1b439b"
+    },
+    {
+      "type": "add",
+      "id": "28b9f87e1d843527",
+      "item": {
+        "type": "markdown",
+        "id": "28b9f87e1d843527",
+        "text": "[[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[My Story]] · [[Ultimate Reality conference]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170454000,
+      "after": "df2024c8a0e91809"
     }
   ]
 }
