@@ -1,0 +1,144 @@
+{
+  "title": "Dr. Dolittle and the Sixty Rabbits",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "b44f33aba765ff5d",
+      "text": "They call me Dr. Dolittle, because I do little around the house, I'm on the computer all the time, and I talk to the animals."
+    },
+    {
+      "type": "markdown",
+      "id": "2c4681ab41c4493a",
+      "text": "In Hopatcong, New Jersey, Charlotte ran a rabbit rescue. In the summer of 2004 we had twelve, and then three more, plus two more degus. One Saturday in July a truck delivered five. By May of 2005 we had twenty-six, one of them named Tibbar, which is rabbit spelled backwards, and two weeks later thirty-one. At the end of 2007 there were sixty, with five running around the house. It was like the *Star Trek* episode with the tribbles. She worked night and day caring for them."
+    },
+    {
+      "type": "markdown",
+      "id": "0688933267dd0158",
+      "text": "A rabbit ate my mouse cord. Another time it was the keyboard cord. I finally got a wireless keyboard and mouse. \"I got no strings...,\" happy, happy day."
+    },
+    {
+      "type": "markdown",
+      "id": "232624cad9c028aa",
+      "text": "We also had cats, birds, and always a dog. Between the cats and the rabbits, the lion lay down with the lamb at our house. Thor was a Norwegian elkhound who confronted a deer in the snow. A moment later the deer attacked, and Thor ran. Baby, our eldest bird, once dominated the house, the cats, the dog and us."
+    },
+    {
+      "type": "image",
+      "id": "510061c2c380ea21",
+      "text": "https://jimscarver.com/mystory/HopatcongSnow2005.jpg",
+      "caption": "Lake Hopatcong station in the snow, March 2005"
+    },
+    {
+      "type": "markdown",
+      "id": "9e6f1f5779e36731",
+      "text": "Then there was Luke, a perfect gentleman. He pretended to show perfect obedience, allowing me to be lead dog on demand, while he subversively got everything he wanted. One Christmas there was an ice storm coming, and we left the gate open so it would not freeze shut. I was thinking how stupid Luke was not to notice. He was waiting patiently for me to come and usher him out. The next morning the gate was open by mistake, and he stood by it gloating: he had been right not to pass without my permission. I may be deluded, but I think he laughed at my blissful ignorance."
+    },
+    {
+      "type": "markdown",
+      "id": "b8aee91d3b37567f",
+      "text": "My dog now is Felix, a gentleman in fur that looks like a tuxedo. Everyone in the community knows his name. Most don't know mine."
+    },
+    {
+      "type": "markdown",
+      "id": "8d6daf5d91c3a499",
+      "text": "[[Charlotte]] · [[My Story]] · [[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "Dr. Dolittle and the Sixty Rabbits",
+        "story": []
+      },
+      "date": 1796170320000
+    },
+    {
+      "type": "add",
+      "id": "b44f33aba765ff5d",
+      "item": {
+        "type": "markdown",
+        "id": "b44f33aba765ff5d",
+        "text": "They call me Dr. Dolittle, because I do little around the house, I'm on the computer all the time, and I talk to the animals."
+      },
+      "date": 1796170321000
+    },
+    {
+      "type": "add",
+      "id": "2c4681ab41c4493a",
+      "item": {
+        "type": "markdown",
+        "id": "2c4681ab41c4493a",
+        "text": "In Hopatcong, New Jersey, Charlotte ran a rabbit rescue. In the summer of 2004 we had twelve, and then three more, plus two more degus. One Saturday in July a truck delivered five. By May of 2005 we had twenty-six, one of them named Tibbar, which is rabbit spelled backwards, and two weeks later thirty-one. At the end of 2007 there were sixty, with five running around the house. It was like the *Star Trek* episode with the tribbles. She worked night and day caring for them."
+      },
+      "date": 1796170322000,
+      "after": "b44f33aba765ff5d"
+    },
+    {
+      "type": "add",
+      "id": "0688933267dd0158",
+      "item": {
+        "type": "markdown",
+        "id": "0688933267dd0158",
+        "text": "A rabbit ate my mouse cord. Another time it was the keyboard cord. I finally got a wireless keyboard and mouse. \"I got no strings...,\" happy, happy day."
+      },
+      "date": 1796170323000,
+      "after": "2c4681ab41c4493a"
+    },
+    {
+      "type": "add",
+      "id": "232624cad9c028aa",
+      "item": {
+        "type": "markdown",
+        "id": "232624cad9c028aa",
+        "text": "We also had cats, birds, and always a dog. Between the cats and the rabbits, the lion lay down with the lamb at our house. Thor was a Norwegian elkhound who confronted a deer in the snow. A moment later the deer attacked, and Thor ran. Baby, our eldest bird, once dominated the house, the cats, the dog and us."
+      },
+      "date": 1796170324000,
+      "after": "0688933267dd0158"
+    },
+    {
+      "type": "add",
+      "id": "510061c2c380ea21",
+      "item": {
+        "type": "image",
+        "id": "510061c2c380ea21",
+        "text": "https://jimscarver.com/mystory/HopatcongSnow2005.jpg",
+        "caption": "Lake Hopatcong station in the snow, March 2005"
+      },
+      "date": 1796170325000,
+      "after": "232624cad9c028aa"
+    },
+    {
+      "type": "add",
+      "id": "9e6f1f5779e36731",
+      "item": {
+        "type": "markdown",
+        "id": "9e6f1f5779e36731",
+        "text": "Then there was Luke, a perfect gentleman. He pretended to show perfect obedience, allowing me to be lead dog on demand, while he subversively got everything he wanted. One Christmas there was an ice storm coming, and we left the gate open so it would not freeze shut. I was thinking how stupid Luke was not to notice. He was waiting patiently for me to come and usher him out. The next morning the gate was open by mistake, and he stood by it gloating: he had been right not to pass without my permission. I may be deluded, but I think he laughed at my blissful ignorance."
+      },
+      "date": 1796170326000,
+      "after": "510061c2c380ea21"
+    },
+    {
+      "type": "add",
+      "id": "b8aee91d3b37567f",
+      "item": {
+        "type": "markdown",
+        "id": "b8aee91d3b37567f",
+        "text": "My dog now is Felix, a gentleman in fur that looks like a tuxedo. Everyone in the community knows his name. Most don't know mine."
+      },
+      "date": 1796170327000,
+      "after": "9e6f1f5779e36731"
+    },
+    {
+      "type": "add",
+      "id": "8d6daf5d91c3a499",
+      "item": {
+        "type": "markdown",
+        "id": "8d6daf5d91c3a499",
+        "text": "[[Charlotte]] · [[My Story]] · [[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170328000,
+      "after": "b8aee91d3b37567f"
+    }
+  ]
+}

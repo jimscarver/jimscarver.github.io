@@ -1,0 +1,110 @@
+{
+  "title": "A Legend in My Own Mind",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "8238e86e58795200",
+      "text": "From 1974 to 2001 I was a regular at McGovern's, the Irish bar in Newark near NJIT. One December night in 2003 I missed my train and lucked into Skipper's retirement party. Skipper gave me his usual greeting: \"Jimbo, a hell of a man. Good to see you.\" Then Scully, who used to own the place and has always been a god to me, gave me a hug and announced, \"Jimbo, a legend in his own mind.\""
+    },
+    {
+      "type": "markdown",
+      "id": "36faae5b44986380",
+      "text": "I decided that should be the title of my autobiography. Nobody had put me in my place like that since Frank Zappa, live in '69: \"You are a groovy man! ... You ain't gone nowhere, man.\""
+    },
+    {
+      "type": "markdown",
+      "id": "98db077cce564e91",
+      "text": "So in my own mind I am many things. I am Buckaroo Banzai: rock star, rocket scientist, race driver, crime fighter. I am King of the Beach. I built the best igloo in Aspen. I am a sort of pathetic but noble Don Quixote, knight of the truth table, a lonely crusader for collaboration, incapable of it."
+    },
+    {
+      "type": "markdown",
+      "id": "da065fd138a9540b",
+      "text": "Pessimists claim to be realists. I say they are victims of their future. Optimists create theirs."
+    },
+    {
+      "type": "markdown",
+      "id": "8527d67fbb158b45",
+      "text": "I am not very socially aware, and I don't say thank you as often as I should. But one Thanksgiving I wrote that I was sweetly surprised at how truly wonderful my pathetic life really is. I am not rich financially, but my life is rich."
+    },
+    {
+      "type": "markdown",
+      "id": "8a034292077e1077",
+      "text": "[[Xanthus]] · [[My Story]] · [[The trail and the water]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "A Legend in My Own Mind",
+        "story": []
+      },
+      "date": 1796170800000
+    },
+    {
+      "type": "add",
+      "id": "8238e86e58795200",
+      "item": {
+        "type": "markdown",
+        "id": "8238e86e58795200",
+        "text": "From 1974 to 2001 I was a regular at McGovern's, the Irish bar in Newark near NJIT. One December night in 2003 I missed my train and lucked into Skipper's retirement party. Skipper gave me his usual greeting: \"Jimbo, a hell of a man. Good to see you.\" Then Scully, who used to own the place and has always been a god to me, gave me a hug and announced, \"Jimbo, a legend in his own mind.\""
+      },
+      "date": 1796170801000
+    },
+    {
+      "type": "add",
+      "id": "36faae5b44986380",
+      "item": {
+        "type": "markdown",
+        "id": "36faae5b44986380",
+        "text": "I decided that should be the title of my autobiography. Nobody had put me in my place like that since Frank Zappa, live in '69: \"You are a groovy man! ... You ain't gone nowhere, man.\""
+      },
+      "date": 1796170802000,
+      "after": "8238e86e58795200"
+    },
+    {
+      "type": "add",
+      "id": "98db077cce564e91",
+      "item": {
+        "type": "markdown",
+        "id": "98db077cce564e91",
+        "text": "So in my own mind I am many things. I am Buckaroo Banzai: rock star, rocket scientist, race driver, crime fighter. I am King of the Beach. I built the best igloo in Aspen. I am a sort of pathetic but noble Don Quixote, knight of the truth table, a lonely crusader for collaboration, incapable of it."
+      },
+      "date": 1796170803000,
+      "after": "36faae5b44986380"
+    },
+    {
+      "type": "add",
+      "id": "da065fd138a9540b",
+      "item": {
+        "type": "markdown",
+        "id": "da065fd138a9540b",
+        "text": "Pessimists claim to be realists. I say they are victims of their future. Optimists create theirs."
+      },
+      "date": 1796170804000,
+      "after": "98db077cce564e91"
+    },
+    {
+      "type": "add",
+      "id": "8527d67fbb158b45",
+      "item": {
+        "type": "markdown",
+        "id": "8527d67fbb158b45",
+        "text": "I am not very socially aware, and I don't say thank you as often as I should. But one Thanksgiving I wrote that I was sweetly surprised at how truly wonderful my pathetic life really is. I am not rich financially, but my life is rich."
+      },
+      "date": 1796170805000,
+      "after": "da065fd138a9540b"
+    },
+    {
+      "type": "add",
+      "id": "8a034292077e1077",
+      "item": {
+        "type": "markdown",
+        "id": "8a034292077e1077",
+        "text": "[[Xanthus]] · [[My Story]] · [[The trail and the water]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170806000,
+      "after": "8527d67fbb158b45"
+    }
+  ]
+}

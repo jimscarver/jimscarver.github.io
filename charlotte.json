@@ -29,7 +29,7 @@
     {
       "type": "markdown",
       "id": "4352be428c5567e0",
-      "text": "[[Marriage and the Next Chapter]] · [[My Story]] · [[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[Welcome Visitors]]"
+      "text": "[[Being a Dad]] · [[My Story]] · [[Dr. Dolittle and the Sixty Rabbits]] · [[Welcome Visitors]]"
     }
   ],
   "journal": [
@@ -39,7 +39,7 @@
         "title": "Charlotte",
         "story": []
       },
-      "date": 1796170020000
+      "date": 1796170260000
     },
     {
       "type": "add",
@@ -49,7 +49,7 @@
         "id": "89768ac322aaae9e",
         "text": "I was devastated when Marion announced the end of our marriage. I stopped drinking, did all the laundry and most of the cooking, but it was too late. She was in love with someone else."
       },
-      "date": 1796170021000
+      "date": 1796170261000
     },
     {
       "type": "add",
@@ -59,7 +59,7 @@
         "id": "999a41a5eb2c3dbb",
         "text": "Some colleagues of mine were performing at a gig, and Marion refused to go. Charlotte's son Morgan was best friends with my kids, and I knew Charlotte worked at the jewelry counter at Jamesway. So I went and introduced myself. \"We have not been formally introduced. My name is Jim Whitescarver. I am an asshole.\" She lit up when I admitted it, and she said yes."
       },
-      "date": 1796170022000,
+      "date": 1796170262000,
       "after": "89768ac322aaae9e"
     },
     {
@@ -70,7 +70,7 @@
         "id": "245ddb261611a6b5",
         "text": "For ten years we did everything together. After those ten years of bliss she was constantly annoyed by me, and rarely wanted to go anywhere with me. Eventually she moved out."
       },
-      "date": 1796170023000,
+      "date": 1796170263000,
       "after": "999a41a5eb2c3dbb"
     },
     {
@@ -81,7 +81,7 @@
         "id": "de37abed3d3a2d44",
         "text": "It seems she could only stand people for ten minutes. The one job she loved was working in a photo booth, where she would see people for ten minutes and then they were gone. Her customers loved her, and she got lots of presents from them at Christmas."
       },
-      "date": 1796170024000,
+      "date": 1796170264000,
       "after": "245ddb261611a6b5"
     },
     {
@@ -92,7 +92,7 @@
         "id": "0bc344f922c510aa",
         "text": "Strangely, I ended up in the same community. I stop by each day walking the dog. She can stand me for ten minutes, long enough for Felix to get his treats."
       },
-      "date": 1796170025000,
+      "date": 1796170265000,
       "after": "de37abed3d3a2d44"
     },
     {
@@ -101,9 +101,9 @@
       "item": {
         "type": "markdown",
         "id": "4352be428c5567e0",
-        "text": "[[Marriage and the Next Chapter]] · [[My Story]] · [[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[Welcome Visitors]]"
+        "text": "[[Being a Dad]] · [[My Story]] · [[Dr. Dolittle and the Sixty Rabbits]] · [[Welcome Visitors]]"
       },
-      "date": 1796170026000,
+      "date": 1796170266000,
       "after": "0bc344f922c510aa"
     }
   ]

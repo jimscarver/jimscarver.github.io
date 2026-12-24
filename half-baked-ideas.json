@@ -1,0 +1,158 @@
+{
+  "title": "Half-Baked Ideas",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "804f89e0395a3a0f",
+      "text": "I am always having business ideas that never go anywhere. WikiWorld was full of them."
+    },
+    {
+      "type": "markdown",
+      "id": "54a0072d6e92ac8a",
+      "text": "**Levelators.** I rode crowded trains to Newark for years, and dreamed about something better. Picture light cars hanging under a monorail, running along the interstates and the old railroad beds. You push a button and the next car stops for you, like an elevator. You punch in where you want to go, lay your seat back, and nap until it tells you to get off."
+    },
+    {
+      "type": "markdown",
+      "id": "7488bd763f59fb78",
+      "text": "**Laptops in Paradise.** Laptops are duty free in St. Thomas. So buy your laptop, pick it up there, and the savings help pay for the trip. In my informal survey, everyone said they would go."
+    },
+    {
+      "type": "markdown",
+      "id": "91bd066d3db9f722",
+      "text": "**Tax the bad things.** We tax income and sales, which are signs that things are going well. I would tax the using up of resources instead."
+    },
+    {
+      "type": "markdown",
+      "id": "031fa4e674396d3f",
+      "text": "**ItFromChit.** Money anyone can issue, backed by trust and value. The notes in [QuantumOS](https://github.com/rhovision-org/quantum-os) are much like it, so that one got somewhere."
+    },
+    {
+      "type": "markdown",
+      "id": "ba29fe171c9d0d4a",
+      "text": "**We, Inc.** A company that belongs to everybody and invests in the future, with one vote for each owner no matter how many shares they have."
+    },
+    {
+      "type": "markdown",
+      "id": "01aded5a29f08ba0",
+      "text": "**A Declaration of Interdependence.** You start out dependent, you grow to be independent, and then you learn to be interdependent. \"Our success collectively results from the thriving of our individuals.\""
+    },
+    {
+      "type": "markdown",
+      "id": "06971ac46a1ab507",
+      "text": "A friend made up a word, JimSpeak, for the way I talk. \"Busy\" means I have discovered the structure of matter but have no time to write it up."
+    },
+    {
+      "type": "markdown",
+      "id": "ecb3252b1c3ca85e",
+      "text": "[[WikiWorld and the querks]] · [[My Story]] · [[Consulting, Shannon Labs, and the Patent]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "Half-Baked Ideas",
+        "story": []
+      },
+      "date": 1796170620000
+    },
+    {
+      "type": "add",
+      "id": "804f89e0395a3a0f",
+      "item": {
+        "type": "markdown",
+        "id": "804f89e0395a3a0f",
+        "text": "I am always having business ideas that never go anywhere. WikiWorld was full of them."
+      },
+      "date": 1796170621000
+    },
+    {
+      "type": "add",
+      "id": "54a0072d6e92ac8a",
+      "item": {
+        "type": "markdown",
+        "id": "54a0072d6e92ac8a",
+        "text": "**Levelators.** I rode crowded trains to Newark for years, and dreamed about something better. Picture light cars hanging under a monorail, running along the interstates and the old railroad beds. You push a button and the next car stops for you, like an elevator. You punch in where you want to go, lay your seat back, and nap until it tells you to get off."
+      },
+      "date": 1796170622000,
+      "after": "804f89e0395a3a0f"
+    },
+    {
+      "type": "add",
+      "id": "7488bd763f59fb78",
+      "item": {
+        "type": "markdown",
+        "id": "7488bd763f59fb78",
+        "text": "**Laptops in Paradise.** Laptops are duty free in St. Thomas. So buy your laptop, pick it up there, and the savings help pay for the trip. In my informal survey, everyone said they would go."
+      },
+      "date": 1796170623000,
+      "after": "54a0072d6e92ac8a"
+    },
+    {
+      "type": "add",
+      "id": "91bd066d3db9f722",
+      "item": {
+        "type": "markdown",
+        "id": "91bd066d3db9f722",
+        "text": "**Tax the bad things.** We tax income and sales, which are signs that things are going well. I would tax the using up of resources instead."
+      },
+      "date": 1796170624000,
+      "after": "7488bd763f59fb78"
+    },
+    {
+      "type": "add",
+      "id": "031fa4e674396d3f",
+      "item": {
+        "type": "markdown",
+        "id": "031fa4e674396d3f",
+        "text": "**ItFromChit.** Money anyone can issue, backed by trust and value. The notes in [QuantumOS](https://github.com/rhovision-org/quantum-os) are much like it, so that one got somewhere."
+      },
+      "date": 1796170625000,
+      "after": "91bd066d3db9f722"
+    },
+    {
+      "type": "add",
+      "id": "ba29fe171c9d0d4a",
+      "item": {
+        "type": "markdown",
+        "id": "ba29fe171c9d0d4a",
+        "text": "**We, Inc.** A company that belongs to everybody and invests in the future, with one vote for each owner no matter how many shares they have."
+      },
+      "date": 1796170626000,
+      "after": "031fa4e674396d3f"
+    },
+    {
+      "type": "add",
+      "id": "01aded5a29f08ba0",
+      "item": {
+        "type": "markdown",
+        "id": "01aded5a29f08ba0",
+        "text": "**A Declaration of Interdependence.** You start out dependent, you grow to be independent, and then you learn to be interdependent. \"Our success collectively results from the thriving of our individuals.\""
+      },
+      "date": 1796170627000,
+      "after": "ba29fe171c9d0d4a"
+    },
+    {
+      "type": "add",
+      "id": "06971ac46a1ab507",
+      "item": {
+        "type": "markdown",
+        "id": "06971ac46a1ab507",
+        "text": "A friend made up a word, JimSpeak, for the way I talk. \"Busy\" means I have discovered the structure of matter but have no time to write it up."
+      },
+      "date": 1796170628000,
+      "after": "01aded5a29f08ba0"
+    },
+    {
+      "type": "add",
+      "id": "ecb3252b1c3ca85e",
+      "item": {
+        "type": "markdown",
+        "id": "ecb3252b1c3ca85e",
+        "text": "[[WikiWorld and the querks]] · [[My Story]] · [[Consulting, Shannon Labs, and the Patent]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170629000,
+      "after": "06971ac46a1ab507"
+    }
+  ]
+}

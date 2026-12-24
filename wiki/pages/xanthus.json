@@ -1,0 +1,110 @@
+{
+  "title": "Xanthus",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "a8d8d3e781fe4e8c",
+      "text": "When I left NJIT I went with Al to run Xanthus, the company we had started with people from NJIT and EIES. I had been part time there for fifteen years, and then I was full time for five. Al is a turkey. Gobble gobble gobble! Actually he is just about the most professional person you can find."
+    },
+    {
+      "type": "markdown",
+      "id": "de974fd18c59c961",
+      "text": "We put vacation packages on line for Liberty Travel and GoGo Worldwide Vacations, and on-line banking for Sovereign Bank. We delivered great technology at great prices, I enjoyed solving the problems, and we just couldn't seem to make a profit."
+    },
+    {
+      "type": "markdown",
+      "id": "4ec66cfd502b73d1",
+      "text": "The part I enjoyed most was the war on spam. Our machines were getting over 8,000 spams a day. I wrote a program that blocked the address each one came from, and if three came from the same neighborhood, the whole neighborhood was blocked. In a month I went through 176,000 of them. \"Spam me once, shame on you. Spam me twice, shame on me!\" After a week I forgave the first offense."
+    },
+    {
+      "type": "markdown",
+      "id": "f993cd418c0ae09f",
+      "text": "In November 2003 we lost the main disk on our office server. Everyone said it was impossible to get anything back. Being a Unix god, I thought I could do it. I worked like a madman, and in the end a little C program I wrote pulled seven gigabytes of text off it, including most of our source code. But the rest was gone, and all the hair fell off my face. Actually, Charlotte made me take the beard off, and then she wouldn't speak to me until it grew back."
+    },
+    {
+      "type": "markdown",
+      "id": "76ff97417d4779fd",
+      "text": "The bank took its work in house after four years, and in May 2005 I left. I was gainfully unemployed. \"I can't afford myself,\" I wrote. By the next fall I had a regular job, and boy was it great to be working and not selling myself. I have been in the right place at the right time in technology again and again, but I lack the business sense to make it pay."
+    },
+    {
+      "type": "markdown",
+      "id": "e348b63120d36bd1",
+      "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[A Legend in My Own Mind]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "Xanthus",
+        "story": []
+      },
+      "date": 1796170740000
+    },
+    {
+      "type": "add",
+      "id": "a8d8d3e781fe4e8c",
+      "item": {
+        "type": "markdown",
+        "id": "a8d8d3e781fe4e8c",
+        "text": "When I left NJIT I went with Al to run Xanthus, the company we had started with people from NJIT and EIES. I had been part time there for fifteen years, and then I was full time for five. Al is a turkey. Gobble gobble gobble! Actually he is just about the most professional person you can find."
+      },
+      "date": 1796170741000
+    },
+    {
+      "type": "add",
+      "id": "de974fd18c59c961",
+      "item": {
+        "type": "markdown",
+        "id": "de974fd18c59c961",
+        "text": "We put vacation packages on line for Liberty Travel and GoGo Worldwide Vacations, and on-line banking for Sovereign Bank. We delivered great technology at great prices, I enjoyed solving the problems, and we just couldn't seem to make a profit."
+      },
+      "date": 1796170742000,
+      "after": "a8d8d3e781fe4e8c"
+    },
+    {
+      "type": "add",
+      "id": "4ec66cfd502b73d1",
+      "item": {
+        "type": "markdown",
+        "id": "4ec66cfd502b73d1",
+        "text": "The part I enjoyed most was the war on spam. Our machines were getting over 8,000 spams a day. I wrote a program that blocked the address each one came from, and if three came from the same neighborhood, the whole neighborhood was blocked. In a month I went through 176,000 of them. \"Spam me once, shame on you. Spam me twice, shame on me!\" After a week I forgave the first offense."
+      },
+      "date": 1796170743000,
+      "after": "de974fd18c59c961"
+    },
+    {
+      "type": "add",
+      "id": "f993cd418c0ae09f",
+      "item": {
+        "type": "markdown",
+        "id": "f993cd418c0ae09f",
+        "text": "In November 2003 we lost the main disk on our office server. Everyone said it was impossible to get anything back. Being a Unix god, I thought I could do it. I worked like a madman, and in the end a little C program I wrote pulled seven gigabytes of text off it, including most of our source code. But the rest was gone, and all the hair fell off my face. Actually, Charlotte made me take the beard off, and then she wouldn't speak to me until it grew back."
+      },
+      "date": 1796170744000,
+      "after": "4ec66cfd502b73d1"
+    },
+    {
+      "type": "add",
+      "id": "76ff97417d4779fd",
+      "item": {
+        "type": "markdown",
+        "id": "76ff97417d4779fd",
+        "text": "The bank took its work in house after four years, and in May 2005 I left. I was gainfully unemployed. \"I can't afford myself,\" I wrote. By the next fall I had a regular job, and boy was it great to be working and not selling myself. I have been in the right place at the right time in technology again and again, but I lack the business sense to make it pay."
+      },
+      "date": 1796170745000,
+      "after": "f993cd418c0ae09f"
+    },
+    {
+      "type": "add",
+      "id": "e348b63120d36bd1",
+      "item": {
+        "type": "markdown",
+        "id": "e348b63120d36bd1",
+        "text": "[[Consulting, Shannon Labs, and the Patent]] · [[My Story]] · [[A Legend in My Own Mind]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170746000,
+      "after": "76ff97417d4779fd"
+    }
+  ]
+}

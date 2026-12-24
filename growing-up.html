@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Growing Up — Jim Whitescarver’s Wiki</title>
+    <meta name="description" content="I was born in December 1949, in New Jersey." />
+    <link rel="canonical" href="https://jimscarver.com/view/growing-up/" />
+    <link rel="alternate" type="application/json" href="https://jimscarver.com/growing-up.json" title="fedWiki JSON">
+    <style>
+:root {
+  color-scheme: light dark;
+  --bg: #fcfbf7;
+  --fg: #1c1b18;
+  --muted: #5d5a52;
+  --rule: #d9d4c8;
+  --accent: #7a4a1f;
+  --card: #fffdf8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151513;
+    --fg: #f4f1e8;
+    --muted: #b9b4a8;
+    --rule: #3a3833;
+    --accent: #e0b07a;
+    --card: #1d1c19;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 1.06rem/1.7 Georgia, "Times New Roman", serif;
+}
+a { color: var(--accent); text-underline-offset: 0.15em; }
+.top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 1.1rem 1.4rem;
+  border-bottom: 1px solid var(--rule);
+  background: var(--card);
+}
+.brand {
+  color: var(--fg);
+  text-decoration: none;
+  font: 600 1.05rem/1.2 ui-sans-serif, system-ui, sans-serif;
+}
+.brand span { color: var(--accent); }
+.top-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font: 500 0.86rem/1.4 ui-sans-serif, system-ui, sans-serif;
+}
+.top-links a { color: var(--muted); text-decoration: none; }
+.top-links a:hover { color: var(--accent); text-decoration: underline; }
+main { max-width: 46rem; margin: 0 auto; padding: 2.4rem 1.25rem 4rem; }
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: var(--accent);
+  font: 600 0.78rem/1.2 ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+h1 { margin: 0 0 1.5rem; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.08; font-weight: 600; }
+.article h2, .article h3, .article h4 {
+  margin: 2.4rem 0 0.6rem;
+  line-height: 1.25;
+  font-weight: 600;
+  scroll-margin-top: 1rem;
+}
+.article h2 { font-size: 1.5rem; }
+.article h3 { font-size: 1.28rem; }
+.article p { margin: 0 0 1.05rem; }
+.article ul, .article ol { margin: 0 0 1.2rem; padding-left: 1.35rem; }
+.article li { margin: 0.4rem 0; }
+.article blockquote {
+  margin: 1.4rem 0;
+  padding: 0.2rem 1rem;
+  border-left: 3px solid var(--accent);
+  color: var(--muted);
+}
+.article code {
+  font: 0.88em/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+  overflow-wrap: anywhere;
+}
+.article pre {
+  overflow-x: auto;
+  padding: 0.9rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--rule);
+}
+.article hr { border: 0; border-top: 1px solid var(--rule); margin: 2.2rem 0; }
+.wiki-figure { margin: 2rem 0; }
+.wiki-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+}
+.wiki-figure figcaption {
+  margin-top: 0.4rem;
+  color: var(--muted);
+  font: 0.84rem/1.4 ui-sans-serif, system-ui, sans-serif;
+}
+.lede { color: var(--muted); font-size: 1.1rem; }
+.index { list-style: none; margin: 0 0 1.5rem; padding: 0; }
+.index li { margin: 0 0 0.85rem; }
+.index a { font-weight: 600; }
+.index span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+.page-foot {
+  margin-top: 3rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font: 0.88rem/1.55 ui-sans-serif, system-ui, sans-serif;
+}
+.page-foot p { margin: 0 0 0.6rem; }
+.principle {
+  padding-left: 0.8rem;
+  border-left: 3px solid var(--accent);
+  color: var(--fg);
+  font-style: italic;
+}
+.issues a { font-weight: 600; }
+.meta { font-size: 0.84rem; }
+.anchor {
+  color: var(--fg);
+  font-size: 0.88rem;
+}
+.anchor code { font-size: 0.84em; }
+.proof {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.25rem 1rem;
+  margin: 1.2rem 0 1.5rem;
+  font: 0.86rem/1.5 ui-sans-serif, system-ui, sans-serif;
+}
+.proof dt { color: var(--muted); }
+.proof dd { margin: 0; overflow-wrap: anywhere; }
+table.anchors {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  font: 0.84rem/1.45 ui-sans-serif, system-ui, sans-serif;
+}
+table.anchors th, table.anchors td {
+  padding: 0.45rem 0.4rem;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+table.anchors th { color: var(--muted); font-weight: 600; }
+.verify {
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--rule);
+  background: var(--card);
+  color: var(--accent);
+  font: 600 0.8rem/1.2 ui-sans-serif, system-ui, sans-serif;
+  cursor: pointer;
+}
+.match { color: #2e7d32; font-weight: 600; }
+.mismatch { color: #b3261e; font-weight: 600; }
+@media (prefers-color-scheme: dark) {
+  .match { color: #81c784; }
+  .mismatch { color: #f28b82; }
+}
+@media print {
+  .top, .page-foot { display: none; }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  a { color: #000; }
+}
+</style>
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/">Jim Whitescarver<span>’s Wiki</span></a>
+      <nav class="top-links" aria-label="Site">
+        <a href="/view/">All pages</a>
+        <a href="/">Interactive reader</a>
+        <a href="/about/">About Jim</a>
+        <a href="https://wikiworld.com/">WikiWorld</a>
+        <a href="https://github.com/jimscarver">GitHub</a>
+        <a href="https://www.linkedin.com/in/jimscarver">LinkedIn</a>
+        <a href="https://www.quora.com/profile/Jim-Whitescarver">Quora</a>
+        <a href="https://www.facebook.com/jim.whitescarver">Facebook</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow">Federated Wiki</p>
+      <h1>Growing Up</h1>
+      <article class="article"><p>I was born in December 1949, in New Jersey. My mother was passion and my father was reason. In <em>The Prophet</em>, Gibran calls them the rudder and the sails, and without either you can but drift. I had both. In my mother's eyes I never did anything wrong, and I could do anything. She taught me to use a sewing machine. My father taught me to question everything. All the kids in the neighborhood wished they had my parents.</p>
+<p>I learned to ride a bike in Springfield, when I was four. My father took off the training wheels, held the seat until I got the hang of it, and sent me off with one instruction: "If you need to turn, lean!" I leaned twenty feet before the corner and caught a fire hydrant square in the forehead. When I woke up nobody was on the street. From then on I stammered, and I have been slow ever since, and left-handed besides.</p>
+<p>Soon after that I was in our garage trying to get the fenders off that bike, because all the cool older kids had no fenders. My brother Bill came in. He was almost six, but he sounded exactly like my dad: copying them won't make you cool, it just makes you like everybody else, and if they jumped off a bridge, would you? The fenders keep mud from spraying all over you. Mom and Dad paid good money for that bike. So I got the idea that if I ruined the fender, it would have to come off. I raised the hammer high, closed my eyes and brought it down hard. Thud. It hit Bill's head. He must have ducked when he saw the hammer coming. He got a minor concussion, and I already had mine from the hydrant. I guess we know now why we are the way we are.</p>
+<p>When I was five we moved to Mountainside. I put on magic shows for the little kids at a nickel apiece. We raced soapbox derbies, turned the basement into a dungeon of horrors for Halloween, swung on vines, and caught turtles and frogs on the mountainside.</p>
+<p>When I was nine we moved to Smoke Rise. My father called it Shangri-La, and for me it was: a lake with a beach, club boats, and 2,500 acres of undeveloped land for camping and fishing. We could go into the woods, smoke cigars, turn green and fall down. It was my freedom that made every place I grew up great.</p>
+<p>I was a child of the fifties. They were building the interstates and getting ready to send men to the moon, and I expected robots would do all the work and make us all rich in my lifetime. My first heroes were Zorro, Mighty Mouse and Tom Terrific, who figured out that the planet Munimula must be hollow, since it is aluminum spelled backwards. Later it was Mr. Spock.</p>
+<p>I knew from an early age that I was not like other people. What is simple to others, I don't get, and vice versa. I figured I must be from outer space. My parents sent me for counseling, and it took about four years to convince my analyst that I really am different. The Johnson O'Connor aptitude tests, when I was eleven, put me above the 99th percentile in abstract reasoning and near zero in objective reasoning. They recommended corporate law. On the math SAT I scored above the 99th percentile with fourteen problems left unfinished. I told you I was slow.</p>
+<p><a href="/view/frankly-speaking/">Frankly Speaking</a> · <a href="/view/my-story/">My Story</a> · <a href="/view/my-family/">My Family</a> · <a href="/view/welcome-visitors/">Welcome Visitors</a></p></article>
+      <footer class="page-foot">
+        <p class="principle">Equal and opposite action. The universe cannot get free action from nowhere.</p><p class="anchor">Not in the current on-chain anchor.</p><p class="issues">Page issue: <a href="https://github.com/jimscarver/jimscarver.github.io/issues/new?title=Wiki%3A%20Growing%20Up&body=Page%3A%20Growing%20Up%0AView%3A%20https%3A%2F%2Fjimscarver.com%2Fview%2Fgrowing-up%2F%0AJSON%3A%20https%3A%2F%2Fjimscarver.com%2Fgrowing-up.json%0A%0AWhat%20should%20change%3F%0A">Add issue</a> · <a href="https://github.com/jimscarver/jimscarver.github.io/issues?q=is%3Aissue%20%22Growing%20Up%22">Update issue</a></p><p class="meta"><a href="/growing-up.json">Page JSON</a> · <a href="/view/">All pages</a> · <a href="/">Interactive reader</a></p>
+      </footer>
+    </main>
+  </body>
+</html>

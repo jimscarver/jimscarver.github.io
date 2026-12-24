@@ -1,0 +1,142 @@
+{
+  "title": "Growing Up",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "aa8de0acc38fc4f9",
+      "text": "I was born in December 1949, in New Jersey. My mother was passion and my father was reason. In *The Prophet*, Gibran calls them the rudder and the sails, and without either you can but drift. I had both. In my mother's eyes I never did anything wrong, and I could do anything. She taught me to use a sewing machine. My father taught me to question everything. All the kids in the neighborhood wished they had my parents."
+    },
+    {
+      "type": "markdown",
+      "id": "fa287ad1d337d0a8",
+      "text": "I learned to ride a bike in Springfield, when I was four. My father took off the training wheels, held the seat until I got the hang of it, and sent me off with one instruction: \"If you need to turn, lean!\" I leaned twenty feet before the corner and caught a fire hydrant square in the forehead. When I woke up nobody was on the street. From then on I stammered, and I have been slow ever since, and left-handed besides."
+    },
+    {
+      "type": "markdown",
+      "id": "e0ad7daa69a14fd4",
+      "text": "Soon after that I was in our garage trying to get the fenders off that bike, because all the cool older kids had no fenders. My brother Bill came in. He was almost six, but he sounded exactly like my dad: copying them won't make you cool, it just makes you like everybody else, and if they jumped off a bridge, would you? The fenders keep mud from spraying all over you. Mom and Dad paid good money for that bike. So I got the idea that if I ruined the fender, it would have to come off. I raised the hammer high, closed my eyes and brought it down hard. Thud. It hit Bill's head. He must have ducked when he saw the hammer coming. He got a minor concussion, and I already had mine from the hydrant. I guess we know now why we are the way we are."
+    },
+    {
+      "type": "markdown",
+      "id": "492360082d63a88a",
+      "text": "When I was five we moved to Mountainside. I put on magic shows for the little kids at a nickel apiece. We raced soapbox derbies, turned the basement into a dungeon of horrors for Halloween, swung on vines, and caught turtles and frogs on the mountainside."
+    },
+    {
+      "type": "markdown",
+      "id": "a15d357df855c403",
+      "text": "When I was nine we moved to Smoke Rise. My father called it Shangri-La, and for me it was: a lake with a beach, club boats, and 2,500 acres of undeveloped land for camping and fishing. We could go into the woods, smoke cigars, turn green and fall down. It was my freedom that made every place I grew up great."
+    },
+    {
+      "type": "markdown",
+      "id": "a76e91a5839ad7cc",
+      "text": "I was a child of the fifties. They were building the interstates and getting ready to send men to the moon, and I expected robots would do all the work and make us all rich in my lifetime. My first heroes were Zorro, Mighty Mouse and Tom Terrific, who figured out that the planet Munimula must be hollow, since it is aluminum spelled backwards. Later it was Mr. Spock."
+    },
+    {
+      "type": "markdown",
+      "id": "b170531eaaeee68a",
+      "text": "I knew from an early age that I was not like other people. What is simple to others, I don't get, and vice versa. I figured I must be from outer space. My parents sent me for counseling, and it took about four years to convince my analyst that I really am different. The Johnson O'Connor aptitude tests, when I was eleven, put me above the 99th percentile in abstract reasoning and near zero in objective reasoning. They recommended corporate law. On the math SAT I scored above the 99th percentile with fourteen problems left unfinished. I told you I was slow."
+    },
+    {
+      "type": "markdown",
+      "id": "9bb54acf42c517fe",
+      "text": "[[Frankly Speaking]] · [[My Story]] · [[My Family]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "Growing Up",
+        "story": []
+      },
+      "date": 1796169720000
+    },
+    {
+      "type": "add",
+      "id": "aa8de0acc38fc4f9",
+      "item": {
+        "type": "markdown",
+        "id": "aa8de0acc38fc4f9",
+        "text": "I was born in December 1949, in New Jersey. My mother was passion and my father was reason. In *The Prophet*, Gibran calls them the rudder and the sails, and without either you can but drift. I had both. In my mother's eyes I never did anything wrong, and I could do anything. She taught me to use a sewing machine. My father taught me to question everything. All the kids in the neighborhood wished they had my parents."
+      },
+      "date": 1796169721000
+    },
+    {
+      "type": "add",
+      "id": "fa287ad1d337d0a8",
+      "item": {
+        "type": "markdown",
+        "id": "fa287ad1d337d0a8",
+        "text": "I learned to ride a bike in Springfield, when I was four. My father took off the training wheels, held the seat until I got the hang of it, and sent me off with one instruction: \"If you need to turn, lean!\" I leaned twenty feet before the corner and caught a fire hydrant square in the forehead. When I woke up nobody was on the street. From then on I stammered, and I have been slow ever since, and left-handed besides."
+      },
+      "date": 1796169722000,
+      "after": "aa8de0acc38fc4f9"
+    },
+    {
+      "type": "add",
+      "id": "e0ad7daa69a14fd4",
+      "item": {
+        "type": "markdown",
+        "id": "e0ad7daa69a14fd4",
+        "text": "Soon after that I was in our garage trying to get the fenders off that bike, because all the cool older kids had no fenders. My brother Bill came in. He was almost six, but he sounded exactly like my dad: copying them won't make you cool, it just makes you like everybody else, and if they jumped off a bridge, would you? The fenders keep mud from spraying all over you. Mom and Dad paid good money for that bike. So I got the idea that if I ruined the fender, it would have to come off. I raised the hammer high, closed my eyes and brought it down hard. Thud. It hit Bill's head. He must have ducked when he saw the hammer coming. He got a minor concussion, and I already had mine from the hydrant. I guess we know now why we are the way we are."
+      },
+      "date": 1796169723000,
+      "after": "fa287ad1d337d0a8"
+    },
+    {
+      "type": "add",
+      "id": "492360082d63a88a",
+      "item": {
+        "type": "markdown",
+        "id": "492360082d63a88a",
+        "text": "When I was five we moved to Mountainside. I put on magic shows for the little kids at a nickel apiece. We raced soapbox derbies, turned the basement into a dungeon of horrors for Halloween, swung on vines, and caught turtles and frogs on the mountainside."
+      },
+      "date": 1796169724000,
+      "after": "e0ad7daa69a14fd4"
+    },
+    {
+      "type": "add",
+      "id": "a15d357df855c403",
+      "item": {
+        "type": "markdown",
+        "id": "a15d357df855c403",
+        "text": "When I was nine we moved to Smoke Rise. My father called it Shangri-La, and for me it was: a lake with a beach, club boats, and 2,500 acres of undeveloped land for camping and fishing. We could go into the woods, smoke cigars, turn green and fall down. It was my freedom that made every place I grew up great."
+      },
+      "date": 1796169725000,
+      "after": "492360082d63a88a"
+    },
+    {
+      "type": "add",
+      "id": "a76e91a5839ad7cc",
+      "item": {
+        "type": "markdown",
+        "id": "a76e91a5839ad7cc",
+        "text": "I was a child of the fifties. They were building the interstates and getting ready to send men to the moon, and I expected robots would do all the work and make us all rich in my lifetime. My first heroes were Zorro, Mighty Mouse and Tom Terrific, who figured out that the planet Munimula must be hollow, since it is aluminum spelled backwards. Later it was Mr. Spock."
+      },
+      "date": 1796169726000,
+      "after": "a15d357df855c403"
+    },
+    {
+      "type": "add",
+      "id": "b170531eaaeee68a",
+      "item": {
+        "type": "markdown",
+        "id": "b170531eaaeee68a",
+        "text": "I knew from an early age that I was not like other people. What is simple to others, I don't get, and vice versa. I figured I must be from outer space. My parents sent me for counseling, and it took about four years to convince my analyst that I really am different. The Johnson O'Connor aptitude tests, when I was eleven, put me above the 99th percentile in abstract reasoning and near zero in objective reasoning. They recommended corporate law. On the math SAT I scored above the 99th percentile with fourteen problems left unfinished. I told you I was slow."
+      },
+      "date": 1796169727000,
+      "after": "a76e91a5839ad7cc"
+    },
+    {
+      "type": "add",
+      "id": "9bb54acf42c517fe",
+      "item": {
+        "type": "markdown",
+        "id": "9bb54acf42c517fe",
+        "text": "[[Frankly Speaking]] · [[My Story]] · [[My Family]] · [[Welcome Visitors]]"
+      },
+      "date": 1796169728000,
+      "after": "b170531eaaeee68a"
+    }
+  ]
+}

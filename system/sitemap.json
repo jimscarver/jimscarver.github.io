@@ -18,17 +18,27 @@
     "links": {
       "the-knee-lessons": "b798815ee9fcc8fa",
       "frankly-speaking": "b798815ee9fcc8fa",
+      "growing-up": "b798815ee9fcc8fa",
+      "my-family": "b798815ee9fcc8fa",
       "school-days-and-the-family-business": "b798815ee9fcc8fa",
       "widener-college": "b798815ee9fcc8fa",
       "flapjack-and-moozic": "b798815ee9fcc8fa",
       "i-was-the-jerk": "b798815ee9fcc8fa",
+      "an-atheist-meets-jesus": "b798815ee9fcc8fa",
       "marriage-and-the-next-chapter": "b798815ee9fcc8fa",
+      "being-a-dad": "b798815ee9fcc8fa",
       "charlotte": "b798815ee9fcc8fa",
+      "dr-dolittle-and-the-sixty-rabbits": "b798815ee9fcc8fa",
       "njit-eies-murray-turoff--roxanne-hiltz": "b798815ee9fcc8fa",
+      "eies-what-we-built-and-what-we-learned": "b798815ee9fcc8fa",
       "ultimate-reality-conference": "b798815ee9fcc8fa",
       "wikiworld-and-the-querks": "b798815ee9fcc8fa",
+      "half-baked-ideas": "b798815ee9fcc8fa",
       "consulting-shannon-labs-and-the-patent": "b798815ee9fcc8fa",
+      "xanthus": "b798815ee9fcc8fa",
+      "a-legend-in-my-own-mind": "b798815ee9fcc8fa",
       "the-trail-and-the-water": "b798815ee9fcc8fa",
+      "sailing": "b798815ee9fcc8fa",
       "att-shannon-research-labs": "b798815ee9fcc8fa",
       "retirement--and-the-real-work-begins": "b798815ee9fcc8fa",
       "rho-calculus-and-rchain": "b798815ee9fcc8fa",
@@ -53,22 +63,46 @@
   {
     "slug": "frankly-speaking",
     "title": "Frankly Speaking",
-    "date": 1796169675000,
+    "date": 1796169676000,
     "synopsis": "My dad was Frank, and I quote him constantly.",
     "links": {
-      "the-knee-lessons": "cd2abfaa98a85a95",
-      "my-story": "cd2abfaa98a85a95",
-      "school-days-and-the-family-business": "cd2abfaa98a85a95",
-      "welcome-visitors": "cd2abfaa98a85a95"
+      "the-knee-lessons": "db45ff90730f330d",
+      "my-story": "db45ff90730f330d",
+      "growing-up": "db45ff90730f330d",
+      "welcome-visitors": "db45ff90730f330d"
+    }
+  },
+  {
+    "slug": "growing-up",
+    "title": "Growing Up",
+    "date": 1796169728000,
+    "synopsis": "I was born in December 1949, in New Jersey.",
+    "links": {
+      "frankly-speaking": "9bb54acf42c517fe",
+      "my-story": "9bb54acf42c517fe",
+      "my-family": "9bb54acf42c517fe",
+      "welcome-visitors": "9bb54acf42c517fe"
+    }
+  },
+  {
+    "slug": "my-family",
+    "title": "My Family",
+    "date": 1796169789000,
+    "synopsis": "There were four Scarver brothers, in this order: Bill, Jim, Bob and John.",
+    "links": {
+      "growing-up": "af036e56def4eef9",
+      "my-story": "af036e56def4eef9",
+      "school-days-and-the-family-business": "af036e56def4eef9",
+      "welcome-visitors": "af036e56def4eef9"
     }
   },
   {
     "slug": "school-days-and-the-family-business",
     "title": "School Days and the Family Business",
-    "date": 1796169724000,
+    "date": 1796169844000,
     "synopsis": "I didn’t excel in mathematics until 8th grade.",
     "links": {
-      "frankly-speaking": "42084ba1c011507b",
+      "my-family": "42084ba1c011507b",
       "my-story": "42084ba1c011507b",
       "widener-college": "42084ba1c011507b",
       "welcome-visitors": "42084ba1c011507b"
@@ -77,7 +111,7 @@
   {
     "slug": "widener-college",
     "title": "Widener College",
-    "date": 1796169783000,
+    "date": 1796169903000,
     "synopsis": "After high school I headed to Widener College (now Widener University).",
     "links": {
       "school-days-and-the-family-business": "5b36029fede5f9cd",
@@ -89,7 +123,7 @@
   {
     "slug": "flapjack-and-moozic",
     "title": "Flapjack and Moozic",
-    "date": 1796169844000,
+    "date": 1796169964000,
     "synopsis": "Around seventh grade I hung around the stables in our community, and the Little Greek who ran them gave me free lessons training Flapjack, a champion western barrel racer, to ride…",
     "links": {
       "widener-college": "4b4426baab2e0689",
@@ -101,106 +135,202 @@
   {
     "slug": "i-was-the-jerk",
     "title": "I Was the Jerk",
-    "date": 1796169909000,
+    "date": 1796170029000,
     "synopsis": "In 1969 I went to live as a hermit in the abandoned mines of Aspen Mountain, because I thought communication with other human beings was not possible.",
     "links": {
       "flapjack-and-moozic": "90fe233edabe6cda",
       "my-story": "90fe233edabe6cda",
-      "marriage-and-the-next-chapter": "90fe233edabe6cda",
+      "an-atheist-meets-jesus": "90fe233edabe6cda",
       "welcome-visitors": "90fe233edabe6cda"
+    }
+  },
+  {
+    "slug": "an-atheist-meets-jesus",
+    "title": "An Atheist Meets Jesus",
+    "date": 1796170088000,
+    "synopsis": "When my mother told me what an atheist was, I realized I was one.",
+    "links": {
+      "i-was-the-jerk": "0854dd4872d25852",
+      "my-story": "0854dd4872d25852",
+      "marriage-and-the-next-chapter": "0854dd4872d25852",
+      "welcome-visitors": "0854dd4872d25852"
     }
   },
   {
     "slug": "marriage-and-the-next-chapter",
     "title": "Marriage and the Next Chapter",
-    "date": 1796169964000,
+    "date": 1796170144000,
     "synopsis": "After a year I started home by bicycle, rode about 500 miles, hitched the rest of the way and stopped at Widener, where I met the woman who would become my wife.",
     "links": {
-      "i-was-the-jerk": "76f27aef39565232",
+      "an-atheist-meets-jesus": "76f27aef39565232",
       "my-story": "76f27aef39565232",
-      "charlotte": "76f27aef39565232",
+      "being-a-dad": "76f27aef39565232",
       "welcome-visitors": "76f27aef39565232"
+    }
+  },
+  {
+    "slug": "being-a-dad",
+    "title": "Being a Dad",
+    "date": 1796170208000,
+    "synopsis": "In many ways I was the worst dad ever.",
+    "links": {
+      "marriage-and-the-next-chapter": "9962068b578e1f38",
+      "my-story": "9962068b578e1f38",
+      "charlotte": "9962068b578e1f38",
+      "welcome-visitors": "9962068b578e1f38"
     }
   },
   {
     "slug": "charlotte",
     "title": "Charlotte",
-    "date": 1796170026000,
+    "date": 1796170266000,
     "synopsis": "I was devastated when Marion announced the end of our marriage.",
     "links": {
-      "marriage-and-the-next-chapter": "4352be428c5567e0",
+      "being-a-dad": "4352be428c5567e0",
       "my-story": "4352be428c5567e0",
-      "njit-eies-murray-turoff--roxanne-hiltz": "4352be428c5567e0",
+      "dr-dolittle-and-the-sixty-rabbits": "4352be428c5567e0",
       "welcome-visitors": "4352be428c5567e0"
+    }
+  },
+  {
+    "slug": "dr-dolittle-and-the-sixty-rabbits",
+    "title": "Dr. Dolittle and the Sixty Rabbits",
+    "date": 1796170328000,
+    "synopsis": "They call me Dr.",
+    "links": {
+      "charlotte": "8d6daf5d91c3a499",
+      "my-story": "8d6daf5d91c3a499",
+      "njit-eies-murray-turoff--roxanne-hiltz": "8d6daf5d91c3a499",
+      "welcome-visitors": "8d6daf5d91c3a499"
     }
   },
   {
     "slug": "njit-eies-murray-turoff--roxanne-hiltz",
     "title": "NJIT, EIES, Murray Turoff & Roxanne Hiltz",
-    "date": 1796170095000,
+    "date": 1796170395000,
     "synopsis": "Then came NJIT — New Jersey Institute of Technology.",
     "links": {
-      "charlotte": "89958a43e5f23568",
+      "dr-dolittle-and-the-sixty-rabbits": "89958a43e5f23568",
       "my-story": "89958a43e5f23568",
-      "ultimate-reality-conference": "89958a43e5f23568",
+      "eies-what-we-built-and-what-we-learned": "89958a43e5f23568",
       "welcome-visitors": "89958a43e5f23568"
+    }
+  },
+  {
+    "slug": "eies-what-we-built-and-what-we-learned",
+    "title": "EIES: What We Built and What We Learned",
+    "date": 1796170452000,
+    "synopsis": "Murray came to NJIT in 1974 from the President's Office of Emergency Preparedness, where he had built the first computer conferencing system, EMISARI, for managing crises.",
+    "links": {
+      "njit-eies-murray-turoff--roxanne-hiltz": "09c6651b3e1b439b",
+      "my-story": "09c6651b3e1b439b",
+      "ultimate-reality-conference": "09c6651b3e1b439b",
+      "welcome-visitors": "09c6651b3e1b439b"
     }
   },
   {
     "slug": "ultimate-reality-conference",
     "title": "Ultimate Reality conference",
-    "date": 1796170144000,
+    "date": 1796170506000,
     "synopsis": "I attended the Science and Ultimate Reality conference held in March 2002 at Princeton University to honor John Archibald Wheeler's 90th birthday.",
     "links": {
-      "njit-eies-murray-turoff--roxanne-hiltz": "8174a23d7c7697da",
-      "my-story": "8174a23d7c7697da",
-      "wikiworld-and-the-querks": "8174a23d7c7697da",
-      "welcome-visitors": "8174a23d7c7697da"
+      "eies-what-we-built-and-what-we-learned": "7382621b5e24607a",
+      "my-story": "7382621b5e24607a",
+      "wikiworld-and-the-querks": "7382621b5e24607a",
+      "welcome-visitors": "7382621b5e24607a"
     }
   },
   {
     "slug": "wikiworld-and-the-querks",
     "title": "WikiWorld and the querks",
-    "date": 1796170205000,
-    "synopsis": "From 2002 I kept a public wiki, WikiWorld, where anyone could think out loud with me.",
+    "date": 1796170568000,
+    "synopsis": "From June 2002 I kept a public wiki, WikiWorld, where anyone could think out loud with me.",
     "links": {
-      "ultimate-reality-conference": "91d3a16378a9e0b3",
-      "my-story": "91d3a16378a9e0b3",
-      "consulting-shannon-labs-and-the-patent": "91d3a16378a9e0b3",
-      "welcome-visitors": "91d3a16378a9e0b3"
+      "ultimate-reality-conference": "a5772a42fef4898f",
+      "my-story": "a5772a42fef4898f",
+      "half-baked-ideas": "a5772a42fef4898f",
+      "welcome-visitors": "a5772a42fef4898f"
+    }
+  },
+  {
+    "slug": "half-baked-ideas",
+    "title": "Half-Baked Ideas",
+    "date": 1796170629000,
+    "synopsis": "I am always having business ideas that never go anywhere.",
+    "links": {
+      "wikiworld-and-the-querks": "ecb3252b1c3ca85e",
+      "my-story": "ecb3252b1c3ca85e",
+      "consulting-shannon-labs-and-the-patent": "ecb3252b1c3ca85e",
+      "welcome-visitors": "ecb3252b1c3ca85e"
     }
   },
   {
     "slug": "consulting-shannon-labs-and-the-patent",
     "title": "Consulting, Shannon Labs, and the Patent",
-    "date": 1796170264000,
+    "date": 1796170684000,
     "synopsis": "After NJIT I went into consulting with NJIT cohorts.",
     "links": {
-      "wikiworld-and-the-querks": "fe9b2f9a8b99becb",
+      "half-baked-ideas": "fe9b2f9a8b99becb",
       "my-story": "fe9b2f9a8b99becb",
-      "the-trail-and-the-water": "fe9b2f9a8b99becb",
+      "xanthus": "fe9b2f9a8b99becb",
       "welcome-visitors": "fe9b2f9a8b99becb"
+    }
+  },
+  {
+    "slug": "xanthus",
+    "title": "Xanthus",
+    "date": 1796170746000,
+    "synopsis": "When I left NJIT I went with Al to run Xanthus, the company we had started with people from NJIT and EIES.",
+    "links": {
+      "consulting-shannon-labs-and-the-patent": "e348b63120d36bd1",
+      "my-story": "e348b63120d36bd1",
+      "a-legend-in-my-own-mind": "e348b63120d36bd1",
+      "welcome-visitors": "e348b63120d36bd1"
+    }
+  },
+  {
+    "slug": "a-legend-in-my-own-mind",
+    "title": "A Legend in My Own Mind",
+    "date": 1796170806000,
+    "synopsis": "From 1974 to 2001 I was a regular at McGovern's, the Irish bar in Newark near NJIT.",
+    "links": {
+      "xanthus": "8a034292077e1077",
+      "my-story": "8a034292077e1077",
+      "the-trail-and-the-water": "8a034292077e1077",
+      "welcome-visitors": "8a034292077e1077"
     }
   },
   {
     "slug": "the-trail-and-the-water",
     "title": "The trail and the water",
-    "date": 1796170336000,
+    "date": 1796170869000,
     "synopsis": "Many people have told me to go take a hike, so at the end of August 2006 I did, on the Appalachian Trail through Pennsylvania to the Delaware Water Gap.",
     "links": {
-      "consulting-shannon-labs-and-the-patent": "d8294dbe9a31773f",
-      "my-story": "d8294dbe9a31773f",
-      "att-shannon-research-labs": "d8294dbe9a31773f",
-      "welcome-visitors": "d8294dbe9a31773f"
+      "a-legend-in-my-own-mind": "a55965d61998ac9a",
+      "my-story": "a55965d61998ac9a",
+      "sailing": "a55965d61998ac9a",
+      "welcome-visitors": "a55965d61998ac9a"
+    }
+  },
+  {
+    "slug": "sailing",
+    "title": "Sailing",
+    "date": 1796170935000,
+    "synopsis": "I have been a sailor since I was nine.",
+    "links": {
+      "the-trail-and-the-water": "80c4f992e94a6352",
+      "my-story": "80c4f992e94a6352",
+      "att-shannon-research-labs": "80c4f992e94a6352",
+      "welcome-visitors": "80c4f992e94a6352"
     }
   },
   {
     "slug": "att-shannon-research-labs",
     "title": "AT&T Shannon Research Labs",
-    "date": 1796170382000,
+    "date": 1796170982000,
     "synopsis": "One of the highlights was my time at AT&T Shannon Research Labs.",
     "links": {
-      "the-trail-and-the-water": "edf92ad92b26f3db",
+      "sailing": "edf92ad92b26f3db",
       "my-story": "edf92ad92b26f3db",
       "retirement--and-the-real-work-begins": "edf92ad92b26f3db",
       "welcome-visitors": "edf92ad92b26f3db"
@@ -209,7 +339,7 @@
   {
     "slug": "retirement--and-the-real-work-begins",
     "title": "Retirement — and the Real Work Begins",
-    "date": 1796170443000,
+    "date": 1796171043000,
     "synopsis": "When I retired, I was done.",
     "links": {
       "att-shannon-research-labs": "5822ced3ab8b57a2",
@@ -221,7 +351,7 @@
   {
     "slug": "rho-calculus-and-rchain",
     "title": "Rho calculus and RChain",
-    "date": 1796170502000,
+    "date": 1796171102000,
     "synopsis": "I was always seeking a better communication language both for human communication and modeling of quantum communication.",
     "links": {
       "retirement--and-the-real-work-begins": "6061a35bcc86429e",
@@ -233,7 +363,7 @@
   {
     "slug": "today",
     "title": "Today",
-    "date": 1796170564000,
+    "date": 1796171164000,
     "synopsis": "With no more dayjob distractions, I sat down and started writing profusely, and then the code, the proofs, and the documents that became the Quantum Logical Framework.",
     "links": {
       "rho-calculus-and-rchain": "cb43ebedd43415cd",
@@ -245,7 +375,7 @@
   {
     "slug": "the-dream-running",
     "title": "The dream, running",
-    "date": 1796170627000,
+    "date": 1796171227000,
     "synopsis": "I have to add this in June 2026, because the other half of my life just came back from the dead.",
     "links": {
       "today": "aea2ce81ca43e363",
