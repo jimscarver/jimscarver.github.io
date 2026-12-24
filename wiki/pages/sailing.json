@@ -1,0 +1,272 @@
+{
+  "title": "Sailing",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "b7c271859646304d",
+      "text": "I have been a sailor since I was nine. I started on a Sailfish, got a MacGregor 17 and worked my way up, and finally I got the boat of my dreams, a MacGregor 26 sailing cruiser. Then I found I had lost my sea legs after a couple of surgeries. So the boat is at my brother Bob's in New Jersey, and we go on a family sailing reunion every year, hopefully."
+    },
+    {
+      "type": "markdown",
+      "id": "35305ebf62281dd5",
+      "text": "In October 2006 I flew to Florida for $79 to see a dentist, and sailed the *Lucky Duck* with my cousin Ted while I was there. I flew back for $69. Then I booked another appointment, and a second excursion on the *Lucky Duck*. For 2007 I posted a bigger plan: the Delaware River, the Chesapeake, and an overnight sail from Miami to Bimini, fifty miles to paradise."
+    },
+    {
+      "type": "image",
+      "id": "45934d8b965c7a2e",
+      "text": "https://jimscarver.com/mystory/JimSail2006.jpg",
+      "caption": "Sailing in Florida, October 2006"
+    },
+    {
+      "type": "markdown",
+      "id": "c908a02e125f4990",
+      "text": "My parents spent their honeymoon on a boat too, the *Sea King*, in Florida in 1947."
+    },
+    {
+      "type": "image",
+      "id": "caa9120a09af7c0f",
+      "text": "https://jimscarver.com/mystory/MomSeaKing.jpg",
+      "caption": "My mother aboard the Sea King on their honeymoon, Florida, 1947"
+    },
+    {
+      "type": "image",
+      "id": "868ada81608cd469",
+      "text": "https://jimscarver.com/mystory/FrankSeaKing.jpg",
+      "caption": "My dad on the same trip"
+    },
+    {
+      "type": "markdown",
+      "id": "4e01aef84204c99c",
+      "text": "My father won the sailing race, way ahead of the pack, at 92 years old."
+    },
+    {
+      "type": "image",
+      "id": "e8738ea9e31578be",
+      "text": "https://jimscarver.com/mystory/SailRace2007.jpg",
+      "caption": "The pack on the left, and my father out in front all alone on the right, May 2007"
+    },
+    {
+      "type": "image",
+      "id": "05e8a5f2a7312115",
+      "text": "https://jimscarver.com/mystory/SailTower.jpg",
+      "caption": "My father, first one around the chapel on the island in Smoke Rise lake, May 2007"
+    },
+    {
+      "type": "markdown",
+      "id": "c43c7218809ff3ce",
+      "text": "My mother painted the chapel. She added my dad's boat after she watched him win at 92, and the geese came later. She was always munging her paintings."
+    },
+    {
+      "type": "image",
+      "id": "92a6a2aaa36982b8",
+      "text": "https://jimscarver.com/mystory/ChapelPainting.jpg",
+      "caption": "My mother's painting of the chapel, with my dad's boat"
+    },
+    {
+      "type": "image",
+      "id": "7cfaa99a7f7e450a",
+      "text": "https://jimscarver.com/mystory/SailAmy2009.jpg",
+      "caption": "Sailing with Amy, her husband Mike, and three of my grandchildren, September 2009"
+    },
+    {
+      "type": "image",
+      "id": "4b32189c6c61d915",
+      "text": "https://jimscarver.com/mystory/SailDog2012.jpg",
+      "caption": "On watch in a life jacket, June 2012"
+    },
+    {
+      "type": "image",
+      "id": "d9643420a6ebe1cb",
+      "text": "https://jimscarver.com/mystory/SailBeach.jpg",
+      "caption": "Pulled up on the beach"
+    },
+    {
+      "type": "markdown",
+      "id": "80c4f992e94a6352",
+      "text": "[[The trail and the water]] · [[My Story]] · [[AT&T Shannon Research Labs]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "Sailing",
+        "story": []
+      },
+      "date": 1796170920000
+    },
+    {
+      "type": "add",
+      "id": "b7c271859646304d",
+      "item": {
+        "type": "markdown",
+        "id": "b7c271859646304d",
+        "text": "I have been a sailor since I was nine. I started on a Sailfish, got a MacGregor 17 and worked my way up, and finally I got the boat of my dreams, a MacGregor 26 sailing cruiser. Then I found I had lost my sea legs after a couple of surgeries. So the boat is at my brother Bob's in New Jersey, and we go on a family sailing reunion every year, hopefully."
+      },
+      "date": 1796170921000
+    },
+    {
+      "type": "add",
+      "id": "35305ebf62281dd5",
+      "item": {
+        "type": "markdown",
+        "id": "35305ebf62281dd5",
+        "text": "In October 2006 I flew to Florida for $79 to see a dentist, and sailed the *Lucky Duck* with my cousin Ted while I was there. I flew back for $69. Then I booked another appointment, and a second excursion on the *Lucky Duck*. For 2007 I posted a bigger plan: the Delaware River, the Chesapeake, and an overnight sail from Miami to Bimini, fifty miles to paradise."
+      },
+      "date": 1796170922000,
+      "after": "b7c271859646304d"
+    },
+    {
+      "type": "add",
+      "id": "45934d8b965c7a2e",
+      "item": {
+        "type": "image",
+        "id": "45934d8b965c7a2e",
+        "text": "https://jimscarver.com/mystory/JimSail2006.jpg",
+        "caption": "Sailing in Florida, October 2006"
+      },
+      "date": 1796170923000,
+      "after": "35305ebf62281dd5"
+    },
+    {
+      "type": "add",
+      "id": "c908a02e125f4990",
+      "item": {
+        "type": "markdown",
+        "id": "c908a02e125f4990",
+        "text": "My parents spent their honeymoon on a boat too, the *Sea King*, in Florida in 1947."
+      },
+      "date": 1796170924000,
+      "after": "45934d8b965c7a2e"
+    },
+    {
+      "type": "add",
+      "id": "caa9120a09af7c0f",
+      "item": {
+        "type": "image",
+        "id": "caa9120a09af7c0f",
+        "text": "https://jimscarver.com/mystory/MomSeaKing.jpg",
+        "caption": "My mother aboard the Sea King on their honeymoon, Florida, 1947"
+      },
+      "date": 1796170925000,
+      "after": "c908a02e125f4990"
+    },
+    {
+      "type": "add",
+      "id": "868ada81608cd469",
+      "item": {
+        "type": "image",
+        "id": "868ada81608cd469",
+        "text": "https://jimscarver.com/mystory/FrankSeaKing.jpg",
+        "caption": "My dad on the same trip"
+      },
+      "date": 1796170926000,
+      "after": "caa9120a09af7c0f"
+    },
+    {
+      "type": "add",
+      "id": "4e01aef84204c99c",
+      "item": {
+        "type": "markdown",
+        "id": "4e01aef84204c99c",
+        "text": "My father won the sailing race, way ahead of the pack, at 92 years old."
+      },
+      "date": 1796170927000,
+      "after": "868ada81608cd469"
+    },
+    {
+      "type": "add",
+      "id": "e8738ea9e31578be",
+      "item": {
+        "type": "image",
+        "id": "e8738ea9e31578be",
+        "text": "https://jimscarver.com/mystory/SailRace2007.jpg",
+        "caption": "The pack on the left, and my father out in front all alone on the right, May 2007"
+      },
+      "date": 1796170928000,
+      "after": "4e01aef84204c99c"
+    },
+    {
+      "type": "add",
+      "id": "05e8a5f2a7312115",
+      "item": {
+        "type": "image",
+        "id": "05e8a5f2a7312115",
+        "text": "https://jimscarver.com/mystory/SailTower.jpg",
+        "caption": "My father, first one around the chapel on the island in Smoke Rise lake, May 2007"
+      },
+      "date": 1796170929000,
+      "after": "e8738ea9e31578be"
+    },
+    {
+      "type": "add",
+      "id": "c43c7218809ff3ce",
+      "item": {
+        "type": "markdown",
+        "id": "c43c7218809ff3ce",
+        "text": "My mother painted the chapel. She added my dad's boat after she watched him win at 92, and the geese came later. She was always munging her paintings."
+      },
+      "date": 1796170930000,
+      "after": "05e8a5f2a7312115"
+    },
+    {
+      "type": "add",
+      "id": "92a6a2aaa36982b8",
+      "item": {
+        "type": "image",
+        "id": "92a6a2aaa36982b8",
+        "text": "https://jimscarver.com/mystory/ChapelPainting.jpg",
+        "caption": "My mother's painting of the chapel, with my dad's boat"
+      },
+      "date": 1796170931000,
+      "after": "c43c7218809ff3ce"
+    },
+    {
+      "type": "add",
+      "id": "7cfaa99a7f7e450a",
+      "item": {
+        "type": "image",
+        "id": "7cfaa99a7f7e450a",
+        "text": "https://jimscarver.com/mystory/SailAmy2009.jpg",
+        "caption": "Sailing with Amy, her husband Mike, and three of my grandchildren, September 2009"
+      },
+      "date": 1796170932000,
+      "after": "92a6a2aaa36982b8"
+    },
+    {
+      "type": "add",
+      "id": "4b32189c6c61d915",
+      "item": {
+        "type": "image",
+        "id": "4b32189c6c61d915",
+        "text": "https://jimscarver.com/mystory/SailDog2012.jpg",
+        "caption": "On watch in a life jacket, June 2012"
+      },
+      "date": 1796170933000,
+      "after": "7cfaa99a7f7e450a"
+    },
+    {
+      "type": "add",
+      "id": "d9643420a6ebe1cb",
+      "item": {
+        "type": "image",
+        "id": "d9643420a6ebe1cb",
+        "text": "https://jimscarver.com/mystory/SailBeach.jpg",
+        "caption": "Pulled up on the beach"
+      },
+      "date": 1796170934000,
+      "after": "4b32189c6c61d915"
+    },
+    {
+      "type": "add",
+      "id": "80c4f992e94a6352",
+      "item": {
+        "type": "markdown",
+        "id": "80c4f992e94a6352",
+        "text": "[[The trail and the water]] · [[My Story]] · [[AT&T Shannon Research Labs]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170935000,
+      "after": "d9643420a6ebe1cb"
+    }
+  ]
+}

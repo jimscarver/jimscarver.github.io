@@ -12,15 +12,25 @@
       "text": "After the conference I visited him and had sherry with him and his wife. We walked along the river sharing ideas. He loved my idea that [time](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Time.md) was local and everything is a clock. “That’s a wonderful way of looking at it,” he said. He was not satisfied with my answers to his own question, “Why the quantum?”, and told me there is still much more to be understood. When I spoke of wanting to teach information physics, he spoke of the responsibility to teach that learning brings with it.\nHe commanded me to “carry the torch.”"
     },
     {
-      "type": "image",
+      "type": "markdown",
       "id": "869992ff61b1e48f",
+      "text": "That was 27 December 2002. He had a new iMac in the corner, buried under books and papers, and said he didn't know how to use it, so I offered to show him. It took me a while to find the power button. Sherry had been spilled all over it, including in the keyboard, and it was stuck to the table. Amazingly, it worked. All he wanted was to type and print letters, so I got the printer going and showed him how to make a document, print it, and turn the computer off. Then I asked him to sit down and turn it on himself, and he staunchly refused. I could see I had overloaded him. I should have left it on, as he might have tried it. Silly me."
+    },
+    {
+      "type": "markdown",
+      "id": "8174a23d7c7697da",
+      "text": "He was halfway through Smolin's *Three Roads to Quantum Gravity*. He said he had to keep reading physics. I took the train back to the office. Life is wonderful, I wrote in my diary."
+    },
+    {
+      "type": "image",
+      "id": "45060f6fa5cb116a",
       "text": "https://jimscarver.com/mystory/JimXmas2006.jpg",
       "caption": "2006"
     },
     {
       "type": "markdown",
-      "id": "8174a23d7c7697da",
-      "text": "[[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[My Story]] · [[WikiWorld and the querks]] · [[Welcome Visitors]]"
+      "id": "7382621b5e24607a",
+      "text": "[[EIES: What We Built and What We Learned]] · [[My Story]] · [[WikiWorld and the querks]] · [[Welcome Visitors]]"
     }
   ],
   "journal": [
@@ -30,7 +40,7 @@
         "title": "Ultimate Reality conference",
         "story": []
       },
-      "date": 1796170140000
+      "date": 1796170500000
     },
     {
       "type": "add",
@@ -40,7 +50,7 @@
         "id": "29adf61a8a409b66",
         "text": "I attended the Science and Ultimate Reality conference held in March 2002 at Princeton University to honor John Archibald Wheeler's 90th birthday. Wheeler was my hero. He asked all the tough questions, named black holes and wrote the book on gravity. The gathering celebrated Wheeler's visionary work in Information Physics. Over 300 world-class scientists attended, including Freeman Dyson, Anton Zeilinger, and David Deutsch (who presented his paper \"It from Qubit\").\nI had discussions with many of them. Few were responsive to my ideas. At breakfast with the leaders in the field, I mentioned that the number of dimensions is the number of variables. Surprisingly, nobody seemed to know what I was talking about until Wheeler chimed in."
       },
-      "date": 1796170141000
+      "date": 1796170501000
     },
     {
       "type": "add",
@@ -50,19 +60,18 @@
         "id": "2c5f8142aca1adb6",
         "text": "After the conference I visited him and had sherry with him and his wife. We walked along the river sharing ideas. He loved my idea that [time](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Time.md) was local and everything is a clock. “That’s a wonderful way of looking at it,” he said. He was not satisfied with my answers to his own question, “Why the quantum?”, and told me there is still much more to be understood. When I spoke of wanting to teach information physics, he spoke of the responsibility to teach that learning brings with it.\nHe commanded me to “carry the torch.”"
       },
-      "date": 1796170142000,
+      "date": 1796170502000,
       "after": "29adf61a8a409b66"
     },
     {
       "type": "add",
       "id": "869992ff61b1e48f",
       "item": {
-        "type": "image",
+        "type": "markdown",
         "id": "869992ff61b1e48f",
-        "text": "https://jimscarver.com/mystory/JimXmas2006.jpg",
-        "caption": "2006"
+        "text": "That was 27 December 2002. He had a new iMac in the corner, buried under books and papers, and said he didn't know how to use it, so I offered to show him. It took me a while to find the power button. Sherry had been spilled all over it, including in the keyboard, and it was stuck to the table. Amazingly, it worked. All he wanted was to type and print letters, so I got the printer going and showed him how to make a document, print it, and turn the computer off. Then I asked him to sit down and turn it on himself, and he staunchly refused. I could see I had overloaded him. I should have left it on, as he might have tried it. Silly me."
       },
-      "date": 1796170143000,
+      "date": 1796170503000,
       "after": "2c5f8142aca1adb6"
     },
     {
@@ -71,10 +80,33 @@
       "item": {
         "type": "markdown",
         "id": "8174a23d7c7697da",
-        "text": "[[NJIT, EIES, Murray Turoff & Roxanne Hiltz]] · [[My Story]] · [[WikiWorld and the querks]] · [[Welcome Visitors]]"
+        "text": "He was halfway through Smolin's *Three Roads to Quantum Gravity*. He said he had to keep reading physics. I took the train back to the office. Life is wonderful, I wrote in my diary."
       },
-      "date": 1796170144000,
+      "date": 1796170504000,
       "after": "869992ff61b1e48f"
+    },
+    {
+      "type": "add",
+      "id": "45060f6fa5cb116a",
+      "item": {
+        "type": "image",
+        "id": "45060f6fa5cb116a",
+        "text": "https://jimscarver.com/mystory/JimXmas2006.jpg",
+        "caption": "2006"
+      },
+      "date": 1796170505000,
+      "after": "8174a23d7c7697da"
+    },
+    {
+      "type": "add",
+      "id": "7382621b5e24607a",
+      "item": {
+        "type": "markdown",
+        "id": "7382621b5e24607a",
+        "text": "[[EIES: What We Built and What We Learned]] · [[My Story]] · [[WikiWorld and the querks]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170506000,
+      "after": "45060f6fa5cb116a"
     }
   ]
 }

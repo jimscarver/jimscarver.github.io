@@ -4,28 +4,43 @@
     {
       "type": "markdown",
       "id": "3d9bbf4bdaed63b3",
-      "text": "From 2002 I kept a public wiki, WikiWorld, where anyone could think out loud with me. One page, NetOS, imagined the Internet as one huge computer that everyone’s machine is part of: “An operating system is simply a collection of services. Now the services can be distributed anywhere on the Internet.” [QuantumOS](https://github.com/rhovision-org/quantum-os) is close to that dream."
+      "text": "From June 2002 I kept a public wiki, WikiWorld, where anyone could think out loud with me. I want to do everything, and it was a place where I could. StarPilot, David Siegel, Lorraine Lee and Ken Schry were regulars. Anyone could change anything, and if nobody objected, it stood. We called that consensus by default."
     },
     {
       "type": "markdown",
       "id": "918675ffbbf621b6",
+      "text": "One day in January 2003 I opened a chat room called Collective Intelligence, and a stranger asked me what it was. \"We are many,\" I said. He asked how many people call me a nut case. \"Many.\" He asked about my education. I told him I had a B.S. in computer science, went back to school after three kids, and taught at NJIT for twenty years. \"I'm lexdysic, can't spell, figured you thought I was a hillbilly.\" And the goal? To populate the galaxy and beyond."
+    },
+    {
+      "type": "markdown",
+      "id": "d8aa3abfd4db7c8b",
+      "text": "In November 2006 vandals with a lot of time on their hands destroyed the whole site, and it was a week of hell bringing it back. Thank God I made lots of backups. I sympathized with the vandals, because the site stood for freedom of thought."
+    },
+    {
+      "type": "markdown",
+      "id": "c9abf17e9d20851a",
+      "text": "One page, NetOS, imagined the Internet as one huge computer that everyone’s machine is part of: “An operating system is simply a collection of services. Now the services can be distributed anywhere on the Internet.” [QuantumOS](https://github.com/rhovision-org/quantum-os) is close to that dream."
+    },
+    {
+      "type": "markdown",
+      "id": "91d3a16378a9e0b3",
       "text": "On 19 November 2006 I started a page called Querk Calculus, my attempt at Wheeler’s challenge of getting *it* from *bit*. A querk is a distinction that always comes with its equal opposite. I wrote them as four pairs: `^` up and `v` down, `>` right and `<` left, `o` away and `.` toward, `/` elsewhere and `\\` otherwise. Each fold was a square root of minus one into an independent dimension, each action was one bit, and the creation operator always made equal and opposite potentials. “It is not a process of finding out what is already true,” I wrote, “it is the process of synthesizing what is becoming.”"
     },
     {
       "type": "image",
-      "id": "d8aa3abfd4db7c8b",
+      "id": "95d607f2b0dd5a67",
       "text": "https://jimscarver.com/mystory/Querks2006.gif",
       "caption": "The querk diagram from WikiWorld, 2006"
     },
     {
       "type": "markdown",
-      "id": "c9abf17e9d20851a",
+      "id": "d41ce2aa7a888f97",
       "text": "There were no proofs then. The eight twists of today’s [QuCalc](https://github.com/rhovision-org/quantum-logical-framework/blob/main/QuCalc.md) are again four equal and opposite pairs, and now the proofs are checked by machine. The wiki is back on line at [wikiworld.com](https://wikiworld.com/view/querkcalculus/), half-baked ideas and all."
     },
     {
       "type": "markdown",
-      "id": "91d3a16378a9e0b3",
-      "text": "[[Ultimate Reality conference]] · [[My Story]] · [[Consulting, Shannon Labs, and the Patent]] · [[Welcome Visitors]]"
+      "id": "a5772a42fef4898f",
+      "text": "[[Ultimate Reality conference]] · [[My Story]] · [[Half-Baked Ideas]] · [[Welcome Visitors]]"
     }
   ],
   "journal": [
@@ -35,7 +50,7 @@
         "title": "WikiWorld and the querks",
         "story": []
       },
-      "date": 1796170200000
+      "date": 1796170560000
     },
     {
       "type": "add",
@@ -43,9 +58,9 @@
       "item": {
         "type": "markdown",
         "id": "3d9bbf4bdaed63b3",
-        "text": "From 2002 I kept a public wiki, WikiWorld, where anyone could think out loud with me. One page, NetOS, imagined the Internet as one huge computer that everyone’s machine is part of: “An operating system is simply a collection of services. Now the services can be distributed anywhere on the Internet.” [QuantumOS](https://github.com/rhovision-org/quantum-os) is close to that dream."
+        "text": "From June 2002 I kept a public wiki, WikiWorld, where anyone could think out loud with me. I want to do everything, and it was a place where I could. StarPilot, David Siegel, Lorraine Lee and Ken Schry were regulars. Anyone could change anything, and if nobody objected, it stood. We called that consensus by default."
       },
-      "date": 1796170201000
+      "date": 1796170561000
     },
     {
       "type": "add",
@@ -53,21 +68,20 @@
       "item": {
         "type": "markdown",
         "id": "918675ffbbf621b6",
-        "text": "On 19 November 2006 I started a page called Querk Calculus, my attempt at Wheeler’s challenge of getting *it* from *bit*. A querk is a distinction that always comes with its equal opposite. I wrote them as four pairs: `^` up and `v` down, `>` right and `<` left, `o` away and `.` toward, `/` elsewhere and `\\` otherwise. Each fold was a square root of minus one into an independent dimension, each action was one bit, and the creation operator always made equal and opposite potentials. “It is not a process of finding out what is already true,” I wrote, “it is the process of synthesizing what is becoming.”"
+        "text": "One day in January 2003 I opened a chat room called Collective Intelligence, and a stranger asked me what it was. \"We are many,\" I said. He asked how many people call me a nut case. \"Many.\" He asked about my education. I told him I had a B.S. in computer science, went back to school after three kids, and taught at NJIT for twenty years. \"I'm lexdysic, can't spell, figured you thought I was a hillbilly.\" And the goal? To populate the galaxy and beyond."
       },
-      "date": 1796170202000,
+      "date": 1796170562000,
       "after": "3d9bbf4bdaed63b3"
     },
     {
       "type": "add",
       "id": "d8aa3abfd4db7c8b",
       "item": {
-        "type": "image",
+        "type": "markdown",
         "id": "d8aa3abfd4db7c8b",
-        "text": "https://jimscarver.com/mystory/Querks2006.gif",
-        "caption": "The querk diagram from WikiWorld, 2006"
+        "text": "In November 2006 vandals with a lot of time on their hands destroyed the whole site, and it was a week of hell bringing it back. Thank God I made lots of backups. I sympathized with the vandals, because the site stood for freedom of thought."
       },
-      "date": 1796170203000,
+      "date": 1796170563000,
       "after": "918675ffbbf621b6"
     },
     {
@@ -76,9 +90,9 @@
       "item": {
         "type": "markdown",
         "id": "c9abf17e9d20851a",
-        "text": "There were no proofs then. The eight twists of today’s [QuCalc](https://github.com/rhovision-org/quantum-logical-framework/blob/main/QuCalc.md) are again four equal and opposite pairs, and now the proofs are checked by machine. The wiki is back on line at [wikiworld.com](https://wikiworld.com/view/querkcalculus/), half-baked ideas and all."
+        "text": "One page, NetOS, imagined the Internet as one huge computer that everyone’s machine is part of: “An operating system is simply a collection of services. Now the services can be distributed anywhere on the Internet.” [QuantumOS](https://github.com/rhovision-org/quantum-os) is close to that dream."
       },
-      "date": 1796170204000,
+      "date": 1796170564000,
       "after": "d8aa3abfd4db7c8b"
     },
     {
@@ -87,10 +101,44 @@
       "item": {
         "type": "markdown",
         "id": "91d3a16378a9e0b3",
-        "text": "[[Ultimate Reality conference]] · [[My Story]] · [[Consulting, Shannon Labs, and the Patent]] · [[Welcome Visitors]]"
+        "text": "On 19 November 2006 I started a page called Querk Calculus, my attempt at Wheeler’s challenge of getting *it* from *bit*. A querk is a distinction that always comes with its equal opposite. I wrote them as four pairs: `^` up and `v` down, `>` right and `<` left, `o` away and `.` toward, `/` elsewhere and `\\` otherwise. Each fold was a square root of minus one into an independent dimension, each action was one bit, and the creation operator always made equal and opposite potentials. “It is not a process of finding out what is already true,” I wrote, “it is the process of synthesizing what is becoming.”"
       },
-      "date": 1796170205000,
+      "date": 1796170565000,
       "after": "c9abf17e9d20851a"
+    },
+    {
+      "type": "add",
+      "id": "95d607f2b0dd5a67",
+      "item": {
+        "type": "image",
+        "id": "95d607f2b0dd5a67",
+        "text": "https://jimscarver.com/mystory/Querks2006.gif",
+        "caption": "The querk diagram from WikiWorld, 2006"
+      },
+      "date": 1796170566000,
+      "after": "91d3a16378a9e0b3"
+    },
+    {
+      "type": "add",
+      "id": "d41ce2aa7a888f97",
+      "item": {
+        "type": "markdown",
+        "id": "d41ce2aa7a888f97",
+        "text": "There were no proofs then. The eight twists of today’s [QuCalc](https://github.com/rhovision-org/quantum-logical-framework/blob/main/QuCalc.md) are again four equal and opposite pairs, and now the proofs are checked by machine. The wiki is back on line at [wikiworld.com](https://wikiworld.com/view/querkcalculus/), half-baked ideas and all."
+      },
+      "date": 1796170567000,
+      "after": "95d607f2b0dd5a67"
+    },
+    {
+      "type": "add",
+      "id": "a5772a42fef4898f",
+      "item": {
+        "type": "markdown",
+        "id": "a5772a42fef4898f",
+        "text": "[[Ultimate Reality conference]] · [[My Story]] · [[Half-Baked Ideas]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170568000,
+      "after": "d41ce2aa7a888f97"
     }
   ]
 }

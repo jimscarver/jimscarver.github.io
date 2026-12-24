@@ -1,0 +1,142 @@
+{
+  "title": "An Atheist Meets Jesus",
+  "story": [
+    {
+      "type": "markdown",
+      "id": "f6cb1c477605a936",
+      "text": "When my mother told me what an atheist was, I realized I was one. Until then I had thought I was the only pious person in a church full of hypocrites. I was even president of the youth fellowship in high school. It was a non-denominational church, and the minister did not mind that I was an atheist."
+    },
+    {
+      "type": "markdown",
+      "id": "a8a93ec6bcc547fb",
+      "text": "Living with witches in my hippie years forced spiritualism into my atheism. I experienced ESP, and it was undeniable, though formal experiments always failed. I escaped back to science, but I could not erase the experience of spiritual existence."
+    },
+    {
+      "type": "markdown",
+      "id": "11d0f3827b03218a",
+      "text": "I kept up a Spock-like rationalism, talking with my science and philosophy idols in spirit. One day I was arguing with Socrates about why he chose death over exile. I just didn't get it. Socrates bid me to consult Jesus on the matter. I was in shock."
+    },
+    {
+      "type": "markdown",
+      "id": "18bafc8dad7ef25e",
+      "text": "Boy, was I in for a surprise. Jesus was nothing like what I thought I had been taught. He had a great vision of God's world coming to earth and a path to make it be, and he also really knew how to party. So I decided to devote my life to him. \"Use me,\" I said. \"You don't get it,\" he told me. There wasn't really anything I could do for him at present. I had much to learn. I should live my life and learn all that I could, and someday he would have use for me."
+    },
+    {
+      "type": "markdown",
+      "id": "3b6d89077014e9ba",
+      "text": "It took me twenty years to reconcile science and spirit. I came to see God as whatever creates, and love as action and commitment, not feeling. Then I went back to Jesus about Socrates. Jesus had a prophecy to fulfill, but Socrates didn't, so how could he love life and choose death? If either one of us had not borne his cross, he said, we would not now be alive in you, and we would have missed your pleasant acquaintance. Oh yeah. Duh."
+    },
+    {
+      "type": "markdown",
+      "id": "71d555ed5a70fc19",
+      "text": "I am a mail-order ordained minister. I have called myself a Buddhist and a Christian at once, which is at times confusing. I practiced Zen, fifteen minutes three times a day, and gave it up for science and for other people. I am a doubting Thomas: I don't ever really believe anything, because there are always other possibilities to consider. But being human I have beliefs, over which I have no control."
+    },
+    {
+      "type": "markdown",
+      "id": "21626f1f1ae1500b",
+      "text": "At the solstice I like to send my friends a message. One year it was the parable of the cracked pot. A water bearer had two pots, and one leaked half its water on the way home every day. The cracked pot was ashamed, until the bearer showed it the flowers that grew only on its side of the path. Blessings to all my crackpot friends."
+    },
+    {
+      "type": "markdown",
+      "id": "0854dd4872d25852",
+      "text": "[[I Was the Jerk]] · [[My Story]] · [[Marriage and the Next Chapter]] · [[Welcome Visitors]]"
+    }
+  ],
+  "journal": [
+    {
+      "type": "create",
+      "item": {
+        "title": "An Atheist Meets Jesus",
+        "story": []
+      },
+      "date": 1796170080000
+    },
+    {
+      "type": "add",
+      "id": "f6cb1c477605a936",
+      "item": {
+        "type": "markdown",
+        "id": "f6cb1c477605a936",
+        "text": "When my mother told me what an atheist was, I realized I was one. Until then I had thought I was the only pious person in a church full of hypocrites. I was even president of the youth fellowship in high school. It was a non-denominational church, and the minister did not mind that I was an atheist."
+      },
+      "date": 1796170081000
+    },
+    {
+      "type": "add",
+      "id": "a8a93ec6bcc547fb",
+      "item": {
+        "type": "markdown",
+        "id": "a8a93ec6bcc547fb",
+        "text": "Living with witches in my hippie years forced spiritualism into my atheism. I experienced ESP, and it was undeniable, though formal experiments always failed. I escaped back to science, but I could not erase the experience of spiritual existence."
+      },
+      "date": 1796170082000,
+      "after": "f6cb1c477605a936"
+    },
+    {
+      "type": "add",
+      "id": "11d0f3827b03218a",
+      "item": {
+        "type": "markdown",
+        "id": "11d0f3827b03218a",
+        "text": "I kept up a Spock-like rationalism, talking with my science and philosophy idols in spirit. One day I was arguing with Socrates about why he chose death over exile. I just didn't get it. Socrates bid me to consult Jesus on the matter. I was in shock."
+      },
+      "date": 1796170083000,
+      "after": "a8a93ec6bcc547fb"
+    },
+    {
+      "type": "add",
+      "id": "18bafc8dad7ef25e",
+      "item": {
+        "type": "markdown",
+        "id": "18bafc8dad7ef25e",
+        "text": "Boy, was I in for a surprise. Jesus was nothing like what I thought I had been taught. He had a great vision of God's world coming to earth and a path to make it be, and he also really knew how to party. So I decided to devote my life to him. \"Use me,\" I said. \"You don't get it,\" he told me. There wasn't really anything I could do for him at present. I had much to learn. I should live my life and learn all that I could, and someday he would have use for me."
+      },
+      "date": 1796170084000,
+      "after": "11d0f3827b03218a"
+    },
+    {
+      "type": "add",
+      "id": "3b6d89077014e9ba",
+      "item": {
+        "type": "markdown",
+        "id": "3b6d89077014e9ba",
+        "text": "It took me twenty years to reconcile science and spirit. I came to see God as whatever creates, and love as action and commitment, not feeling. Then I went back to Jesus about Socrates. Jesus had a prophecy to fulfill, but Socrates didn't, so how could he love life and choose death? If either one of us had not borne his cross, he said, we would not now be alive in you, and we would have missed your pleasant acquaintance. Oh yeah. Duh."
+      },
+      "date": 1796170085000,
+      "after": "18bafc8dad7ef25e"
+    },
+    {
+      "type": "add",
+      "id": "71d555ed5a70fc19",
+      "item": {
+        "type": "markdown",
+        "id": "71d555ed5a70fc19",
+        "text": "I am a mail-order ordained minister. I have called myself a Buddhist and a Christian at once, which is at times confusing. I practiced Zen, fifteen minutes three times a day, and gave it up for science and for other people. I am a doubting Thomas: I don't ever really believe anything, because there are always other possibilities to consider. But being human I have beliefs, over which I have no control."
+      },
+      "date": 1796170086000,
+      "after": "3b6d89077014e9ba"
+    },
+    {
+      "type": "add",
+      "id": "21626f1f1ae1500b",
+      "item": {
+        "type": "markdown",
+        "id": "21626f1f1ae1500b",
+        "text": "At the solstice I like to send my friends a message. One year it was the parable of the cracked pot. A water bearer had two pots, and one leaked half its water on the way home every day. The cracked pot was ashamed, until the bearer showed it the flowers that grew only on its side of the path. Blessings to all my crackpot friends."
+      },
+      "date": 1796170087000,
+      "after": "71d555ed5a70fc19"
+    },
+    {
+      "type": "add",
+      "id": "0854dd4872d25852",
+      "item": {
+        "type": "markdown",
+        "id": "0854dd4872d25852",
+        "text": "[[I Was the Jerk]] · [[My Story]] · [[Marriage and the Next Chapter]] · [[Welcome Visitors]]"
+      },
+      "date": 1796170088000,
+      "after": "21626f1f1ae1500b"
+    }
+  ]
+}

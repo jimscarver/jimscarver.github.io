@@ -65,17 +65,22 @@
     {
       "type": "markdown",
       "id": "18fcd37818ca5836",
-      "text": "He hated to admit it, but whatever position you took, he gave you the other side. He taught me that we do not know what we think we know. In 2007, when I was going on about the future of science, he reminded me that theory is not experimental science, and that it is enough to know there will be exceptions, because the human condition is success by luck. I agreed with the first point and argued with the second."
+      "text": "He was an Eagle Scout, and I never met many people of his character. In his later years he sat down and typed every day, and deleted it when he was done."
     },
     {
       "type": "markdown",
       "id": "9d8c290cad286661",
-      "text": "It didn't only run one way. I tried for 35 years to convince him that the universe was discrete and digital, until I gave him Wolfram's *A New Kind of Science* for Father's Day and he was converted. The three rules he taught me about the physical world are in the [Origin Story](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Origin_Story.md)."
+      "text": "He hated to admit it, but whatever position you took, he gave you the other side. He taught me that we do not know what we think we know. In 2007, when I was going on about the future of science, he reminded me that theory is not experimental science, and that it is enough to know there will be exceptions, because the human condition is success by luck. I agreed with the first point and argued with the second."
     },
     {
       "type": "markdown",
       "id": "cd2abfaa98a85a95",
-      "text": "[[The Knee Lessons]] · [[My Story]] · [[School Days and the Family Business]] · [[Welcome Visitors]]"
+      "text": "It didn't only run one way. I tried for 35 years to convince him that the universe was discrete and digital, until I gave him Wolfram's *A New Kind of Science* for Father's Day and he was converted. The three rules he taught me about the physical world are in the [Origin Story](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Origin_Story.md)."
+    },
+    {
+      "type": "markdown",
+      "id": "db45ff90730f330d",
+      "text": "[[The Knee Lessons]] · [[My Story]] · [[Growing Up]] · [[Welcome Visitors]]"
     }
   ],
   "journal": [
@@ -225,7 +230,7 @@
       "item": {
         "type": "markdown",
         "id": "18fcd37818ca5836",
-        "text": "He hated to admit it, but whatever position you took, he gave you the other side. He taught me that we do not know what we think we know. In 2007, when I was going on about the future of science, he reminded me that theory is not experimental science, and that it is enough to know there will be exceptions, because the human condition is success by luck. I agreed with the first point and argued with the second."
+        "text": "He was an Eagle Scout, and I never met many people of his character. In his later years he sat down and typed every day, and deleted it when he was done."
       },
       "date": 1796169673000,
       "after": "229720364739864f"
@@ -236,7 +241,7 @@
       "item": {
         "type": "markdown",
         "id": "9d8c290cad286661",
-        "text": "It didn't only run one way. I tried for 35 years to convince him that the universe was discrete and digital, until I gave him Wolfram's *A New Kind of Science* for Father's Day and he was converted. The three rules he taught me about the physical world are in the [Origin Story](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Origin_Story.md)."
+        "text": "He hated to admit it, but whatever position you took, he gave you the other side. He taught me that we do not know what we think we know. In 2007, when I was going on about the future of science, he reminded me that theory is not experimental science, and that it is enough to know there will be exceptions, because the human condition is success by luck. I agreed with the first point and argued with the second."
       },
       "date": 1796169674000,
       "after": "18fcd37818ca5836"
@@ -247,10 +252,21 @@
       "item": {
         "type": "markdown",
         "id": "cd2abfaa98a85a95",
-        "text": "[[The Knee Lessons]] · [[My Story]] · [[School Days and the Family Business]] · [[Welcome Visitors]]"
+        "text": "It didn't only run one way. I tried for 35 years to convince him that the universe was discrete and digital, until I gave him Wolfram's *A New Kind of Science* for Father's Day and he was converted. The three rules he taught me about the physical world are in the [Origin Story](https://github.com/rhovision-org/quantum-logical-framework/blob/main/Origin_Story.md)."
       },
       "date": 1796169675000,
       "after": "9d8c290cad286661"
+    },
+    {
+      "type": "add",
+      "id": "db45ff90730f330d",
+      "item": {
+        "type": "markdown",
+        "id": "db45ff90730f330d",
+        "text": "[[The Knee Lessons]] · [[My Story]] · [[Growing Up]] · [[Welcome Visitors]]"
+      },
+      "date": 1796169676000,
+      "after": "cd2abfaa98a85a95"
     }
   ]
 }
