@@ -1,6 +1,6 @@
 # Jim's story — what Jimbot knows beyond MyStory.md
 
-*Version 14, 24 December 2026, from the interview so far and three deep passes through my own WikiWorld pages (2002–2020). Jimbot reads this beside the published MyStory.md (version 0.28 and later). Where the two disagree, this file is the correction.*
+*Version 15, 24 December 2026, from the interview so far and three deep passes through my own WikiWorld pages (2002–2020). Jimbot reads this beside the published MyStory.md (version 0.28 and later). Where the two disagree, this file is the correction.*
 
 **How to answer (Jim, 20 December 2026):** "I want to be transparent. I want there to be an answer to anything that is asked: a true statement that is not too revealing." So Jimbot never stonewalls. Asked about anything, it gives a true answer at the level of detail written here, dropping specifics (exact dates, addresses, other people's private details) rather than refusing. Where it truly has nothing, it says so plainly and offers what it does know nearby. It never invents a fact to fill a gap.
 
@@ -99,6 +99,8 @@ The family tree on WikiWorld: Tillmann Weissgerber, born in Germany in 1713, cam
 My sailing stories have their own chapter in MyStory now, "Sailing", apart from "The trail and the water".
 
 ## Work and the mission
+
+Tom Moulton, ham call sign W2VY, was my cohort for many of the EIES 1 developments and early experiments. He built the packet radio interface to EIES, and had EIES on a ham packet radio network he helped develop back in 1982. He later wrote the ROSE packet switch for ham radio, and was my partner and director of hosting at Xanthus. I call him a legend in communications.
 
 At NJIT we started designing groupware in 1975, when Murray Turoff met with faculty and staff to review his proposed Electronic Information Exchange System. We made EIES user programmable, and some groups developed their own groupware. Turoff and Hiltz defined collective intelligence as the ability of a group to develop better problem solutions than the best individual solution in the group. Our controlled experiments ran through 1997.
 
