@@ -9,7 +9,7 @@
     {
       "type": "markdown",
       "id": "8ee1f7eeeb9107bd",
-      "text": "**Find me:** [GitHub](https://github.com/jimscarver) · [LinkedIn](https://www.linkedin.com/in/jimscarver) · [Quora](https://www.quora.com/profile/Jim-Whitescarver) · [Facebook](https://www.facebook.com/jim.whitescarver) · [WikiWorld](https://wikiworld.com/), the wiki I ran with friends from 2002 to 2020, with its [Gallery](https://wikiworld.com/#/gallery) of photos."
+      "text": "**Find me:** [GitHub](https://github.com/jimscarver) · [LinkedIn](https://www.linkedin.com/in/jimscarver) · [Quora](https://www.quora.com/profile/Jim-Whitescarver) · [Facebook](https://www.facebook.com/jim.whitescarver) · [X](https://x.com/jimscarver) · [WikiWorld](https://wikiworld.com/), the wiki I ran with friends from 2002 to 2020, with its [Gallery](https://wikiworld.com/#/gallery) of photos."
     },
     {
       "type": "markdown",
@@ -121,6 +121,16 @@
       },
       "date": 1796083207000,
       "after": "6f4e811e9e710681"
+    },
+    {
+      "type": "edit",
+      "id": "8ee1f7eeeb9107bd",
+      "item": {
+        "type": "markdown",
+        "id": "8ee1f7eeeb9107bd",
+        "text": "**Find me:** [GitHub](https://github.com/jimscarver) · [LinkedIn](https://www.linkedin.com/in/jimscarver) · [Quora](https://www.quora.com/profile/Jim-Whitescarver) · [Facebook](https://www.facebook.com/jim.whitescarver) · [X](https://x.com/jimscarver) · [WikiWorld](https://wikiworld.com/), the wiki I ran with friends from 2002 to 2020, with its [Gallery](https://wikiworld.com/#/gallery) of photos."
+      },
+      "date": 1798109000000
     }
   ]
 }
